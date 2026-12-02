@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>ND Medicaid Work Requirements Caseworker Reference Guide 12-1-26 230pm</title>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>ND Medicaid Work Requirements Caseworker Reference Guide 12-2-26 1201pm</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,8 +75,9 @@ h1{font-size:1.7rem;font-weight:600;margin:0;line-height:1.2;text-wrap:balance;c
 .btn{font:inherit;font-weight:600;border:1px solid var(--navy);background:var(--surface);color:var(--ink);border-radius:6px;padding:8px 14px;cursor:pointer}
 .htext{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 .btn.reset{background:var(--rust);border-color:var(--rust);color:var(--rust-ink);margin-top:6px}
-#topReset.floating{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:max(16px,env(safe-area-inset-left,0px));z-index:20;margin:0;box-shadow:0 2px 8px rgba(0,0,0,.25)}
-.resetspacer{display:none}.resetspacer.on{display:block}
+.stickybar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.08);padding-top:env(safe-area-inset-top,0px)}
+.stickybar .in{max-width:1180px;margin:0 auto;display:flex;justify-content:flex-end;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
+.stickybar .btn.reset{margin:0}
 .btn.primary{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
 .btn[aria-pressed="true"]{background:var(--navy);color:var(--navy-ink)}
 .btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.choice:focus-within{outline:2px solid var(--focus);outline-offset:2px}
@@ -122,7 +123,7 @@ details.policy ul{margin:8px 0 4px;padding-left:20px}
 .r-ok{background:var(--ok);border-color:var(--ok-edge);color:var(--ok-ink)}
 .r-warn{background:var(--warn);border-color:var(--warn-edge);color:var(--warn-ink)}
 .r-bad{background:var(--bad);border-color:var(--bad-edge);color:var(--bad-ink)}
-.notes{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);background:var(--beige);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.notes{position:sticky;top:calc(env(safe-area-inset-top,0px) + 68px);background:var(--beige);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .notes h2{margin:0;font-size:1rem}
 .notes textarea{display:block;width:100%;resize:vertical;color:var(--ink);height:max(240px,calc(100vh - 400px));margin:0;font-family:var(--font-mono);font-size:.8rem;line-height:1.55;white-space:pre-wrap;word-break:break-word;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px;overflow:auto}
 .editnote{font-size:.82rem;background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
@@ -151,14 +152,14 @@ details.policy[open]{padding-bottom:10px}
 .srcrow{padding:0 12px 10px 44px;background:inherit}
 .srcrow label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.85rem;font-weight:600}
 .srcrow select{width:auto;min-width:0;max-width:100%;font-size:.88rem;padding:4px 8px}
-.sub .srcrow{padding-left:32px}
+.subl .srcrow{padding-left:32px}
 .opt .srcrow{padding:8px 0 0}
 .tip-in{margin:0 12px 10px 44px;font-size:.82rem}
 .srcnote{font-size:.8rem;margin:0}
 .subhead{padding:10px 12px 2px;border-top:1px solid var(--line);font-size:.95rem}
-.sub{padding:2px 12px 8px 36px;background:var(--surface)}
-.sub .choice{padding:6px 0;border-top:0}
-.sub .hint{margin:4px 0}
+.subl{padding:2px 12px 8px 36px;background:var(--surface)}
+.subl .choice{padding:6px 0;border-top:0}
+.subl .hint{margin:4px 0}
 .lbl-hint{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
 .cnote{display:block;font-size:.8rem;margin-top:3px}
 .ptable{border-collapse:collapse;width:100%;min-width:560px;font-size:.84rem;line-height:1.4}
@@ -176,14 +177,15 @@ details.policy .plabel{margin:6px 0 0;font-size:.78rem;text-transform:uppercase;
 
 </style></head><body>
 
+<div class="stickybar" id="stickyBar" hidden><div class="in"><button class="btn reset" id="barReset" type="button">&#8634; Start over (new case)</button></div></div>
 <div class="wrap">
   <header>
     <div class="htext">
       <h1>ND Medicaid Work Requirements Caseworker Reference Guide</h1>
       <p class="sub">Caseworker guide. Answer each step, and the case narrative writes itself as you go.</p>
-      <button class="btn reset" id="topReset" type="button">&#8634; Start over (new case)</button><span class="resetspacer" id="resetSpacer"></span>
+      <button class="btn reset" id="topReset" type="button">&#8634; Start over (new case)</button>
     </div>
-    <span class="draft">Draft for review &middot; Updated 12-1-26 2:30pm</span>
+    <span class="draft">Draft for review &middot; Updated 12-2-26 12:01pm</span>
   </header>
 
   <section class="howto" aria-labelledby="howtoH">
@@ -318,15 +320,15 @@ function switchMonth(v){let sw=false;
  S.renewMonth=v;return sw;}
 const fmtDay=v=>{const[y,m,d]=v.split('-').map(Number);return MONTHS[m-1]+' '+d+', '+y;};
 const addDays=(v,n)=>{const[y,m,d]=v.split('-').map(Number);const t=new Date(Date.UTC(y,m-1,d+n));return t.toISOString().slice(0,10);};
-const DAYS=35;const DN=`<span class="nd">35</span>`;
-const DAYNOTE=`<p class="nd small" style="margin:0">[35 days is pending Medicaid Policy approval.]</p><p class="nd small" style="margin:0">[ND to confirm: call this the &ldquo;RFV notice&rdquo; or the &ldquo;RFV-noncompliance notice&rdquo;?]</p>`;
+const days=()=>S.type==='review'?30:35;const notice=()=>S.type==='review'?'RFV notice':'RFV-noncompliance notice';
+const DAYNOTE=``;
 const RES={
  notsub1:['r-notsub','Person is NOT subject to Medicaid work requirements','Not in Medicaid Expansion (ages 19 to 64). No further steps.'],
  notsub2:['r-notsub','Person is NOT subject to Medicaid work requirements','An exclusion is true for the application or review month. No further steps.'],
  notsub5:['r-notsub','Person is NOT subject to Medicaid work requirements','The exclusion was verified. No further steps.'],
  deemed:['r-ok','Person is deemed compliant with work requirements','A mandatory exception was true in the lookback period. No verification of activities needed.'],
  deemed5:['r-ok','Person is deemed compliant with work requirements','The exception was verified. No further steps.'],
- pendX:['r-warn','Needs verification','Verification is pending. Send an RFV notice (Step 5).'],
+ pendX:['r-warn','Needs verification','Verification is pending. Go to Step 5.'],
  meets:['r-ok','Person meets the work requirements','At least one requirement was met in the lookback period.'],
  meets5:['r-ok','Person meets the work requirements','Verification received, and the person met a requirement.'],
  unmet4:['r-bad','Person did not meet a work requirement in this lookback month','Verification shows the person did not meet a requirement. For reviews, you can check another month in the lookback period. <span class="nd">[ND to confirm the next step: is a noncompliance notice still needed?]</span>'],
@@ -340,7 +342,7 @@ const badge=(met,detail,goal)=>met?`<span class="badge yes">&#10003; Meets${deta
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const policy=(items,topic,tbl,done)=>{const ready=tbl||done;return`<details class="policy"><summary>Policy details for this step: ${topic}${ready?'':' <span class="nd">(to be added)</span>'}</summary>${ready?'':'<p class="nd pnote">[Policy details and manual references (with links) to be added. Examples of what could go here:]</p>'}${items.length?`<ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul>`:''}${tbl||''}</details>`;};
 const ptable=(heads,rows)=>`<div class="ptwrap"><table class="ptable"><thead><tr>${heads.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-const LINK=t=>`${t} <span class="nd">[link to be added]</span>`;
+const LINK=t=>t;
 const T_EXCL=ptable(['Exclusion','Definition','How to verify','Resources'],[
  ['American Indians and Alaska Natives','Indians, Urban Indians, California Indians, and other Indians who are eligible for Indian Health Services as determined by the HHS Secretary&rsquo;s regulations.','Information from the application, tribal enrollment number, or a letter from the person&rsquo;s tribe.',''],
  ['Parent, guardian, caretaker relative, or family caregiver of a child under 14 or a disabled person','<p><b>Family caregiver:</b> Adult family member or other person who has a significant relationship with, and who provides a broad range of assistance to, an individual with a chronic or other health condition, disability, or functional limitation.</p><p><b>Guardian:</b> Adult appointed by a court to care for and make personal decisions on behalf of a person who cannot care for themselves.</p><p><b>Parent/caretaker relative:</b> Parent or other relative primarily responsible for a dependent child.</p><p>A parent, guardian, or caretaker relative is exempt from the requirements if there is a child under age 14 living in their home. Multiple adults can use this exclusion if it applies.</p>','<p>Three pathways to family caregiver:</p><ol><li>The person resides with a dependent child or disabled person and provides assistance on a regular basis.</li><li>The person is a relative of a dependent child or disabled individual and provides assistance on a regular basis but does not live with the person they&rsquo;re caring for.</li><li>The person does not reside with and is not a relative of the dependent child or disabled person. They need to provide a written statement or schedule showing that they provide at least 80 hours of care a month.</li></ol>',''],
@@ -372,7 +374,7 @@ const srcSel=(id,val)=>`<label class="f" for="${id}">How do you know?<select id=
 const noteBox=(n)=>`<label class="f" for="note${n}">Your notes for this step (added to the narrative on the right)<textarea id="note${n}" data-note="${n}" placeholder="Optional. Don&rsquo;t include names, case numbers, or other identifying information.">${esc(S.notes[n]||'')}</textarea></label>`;
 const step=(n,label,q,body)=>{const m=body.match(/<details class="policy">[\s\S]*?<\/details>/);const pol=m?m[0]:'';if(m)body=body.replace(pol,'');return`<section class="step" aria-labelledby="h${n}"><div class="step-h"><span class="n">${label}</span><h2 id="h${n}">${q}</h2></div>${pol?`<div class="step-p">${pol}</div>`:''}<div class="step-b">${body}</div></section>`;};
 
-const POL={start:()=>policy(['Application: the lookback period is the calendar month before they applied. Example: if they applied on July 4 or July 28, the lookback period is June 1&ndash;30.','Review: any one calendar month since the person was last certified. That&rsquo;s 6 months if they were certified on or after January 1, 2027, and 12 months if they were certified before.','If the person meets an exclusion, exception, or requirement for even one day of a month, it counts for that month.'],'Lookback period','',true),s1:()=>policy(['ACA Adult Expansion covers adults 19 to 64 who are not pregnant and not entitled to or enrolled in Medicare.','ACA Adult 19&ndash;20 is part of Expansion.'],'Medicaid Expansion','',true),s2:()=>policy([],'Exclusions',T_EXCL),s3:()=>policy(['Exceptions are checked for the lookback period, not the application or review month. Example: a person who was 18 in the lookback month counts, even if they are 19 now.'],'Mandatory exceptions',T_EXC),s4:()=>policy(['80 hours: any mix of work, community service, work program, and education.'],'Work requirements',T_INC+T_WR),s5:()=>policy(['The person has '+DN+' days to show they met a requirement or have an exception. <span class="nd">[ND Policy to check.]</span>','If they don’t: deny the application, or end coverage at the end of the month after the '+DN+' days.'],'Noncompliance and verification','',true)};
+const POL={start:()=>policy(['Application: the lookback period is the calendar month before they applied. Example: if they applied on July 4 or July 28, the lookback period is June 1&ndash;30.','Review: any one calendar month since the person was last certified. That&rsquo;s 6 months if they were certified on or after January 1, 2027, and 12 months if they were certified before.','If the person meets an exclusion, exception, or requirement for even one day of a month, it counts for that month.'],'Lookback period','',true),s1:()=>policy(['ACA Adult Expansion covers adults 19 to 64 who are not pregnant and not entitled to or enrolled in Medicare.','ACA Adult 19&ndash;20 is part of Expansion.'],'Medicaid Expansion','',true),s2:()=>policy([],'Exclusions',T_EXCL),s3:()=>policy(['Exceptions are checked for the lookback period, not the application or review month. Example: a person who was 18 in the lookback month counts, even if they are 19 now.'],'Mandatory exceptions',T_EXC),s4:()=>policy(['80 hours: any mix of work, community service, work program, and education.'],'Work requirements',T_INC+T_WR),s5:()=>policy(['The person has 35 days at application, or 30 days at review, to show they met a requirement or have an exception. <span class="nd">[ND Policy to check.]</span>','If they don’t: deny the application, or end coverage at the end of the month after those days.'],'Noncompliance and verification','',true)};
 let VIEW='case';
 function overview(){let h='';const ul=a=>`<ul class="ovlist">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;const go=t=>`<p class="ovgo">${t}</p>`;
  h+=step(0,'Start','Is this an application or a review?',ul(['<b>Application (new applicant):</b> the lookback period is the calendar month before they applied.','<b>Review (existing member):</b> any one calendar month since the person was last certified (6 months if certified on or after January 1, 2027; 12 months if before).','<b>Desk review (acting on a change):</b> the worker enters the lookback months.'])+POL.start());
@@ -380,7 +382,7 @@ function overview(){let h='';const ul=a=>`<ul class="ovlist">${a.map(x=>`<li>${x
  h+=step(2,'Step 2','Is any exclusion true for the application or review month? (List 1)',SNAPTIP+ul(EXCL.map(e=>e[1]))+go('<b>If any are true:</b> not subject to work requirements. <b>If none:</b> go to Step 3.')+POL.s2());
  h+=step(3,'Step 3','Was any mandatory exception true in the lookback period? (List 2)',ul(EXC.map(e=>e[0]==='pastexcl'?e[1]+', even if it&rsquo;s no longer true':e[1]))+go('<b>If any were true:</b> deemed compliant. <b>If none:</b> go to Step 4.')+POL.s3());
  h+=step(4,'Step 4','Did the person meet ONE of these requirements in the lookback period?',ul(['<b>Income Test:</b> $580 or more monthly ACA household countable income (seasonal workers: average of $580 a month over the last 6 months)','<b>Student Test:</b> enrolled in school at least half-time','<b>80-Hour Test:</b> 80 hours combined (work, work program, education or training, community service)'])+go('<b>If one is met:</b> meets work requirements. <b>If none are met:</b> the person does not meet work requirements. <b>If verification is pending:</b> go to Step 5.')+POL.s4());
- h+=step(5,'Step 5',`Send an RFV notice. Was verification received within ${DN} days?`,go('Use this step when verification is <b>pending</b> for an exclusion (Step 2), an exception (Step 3), or a work requirement (Step 4). For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form SFN 120.')+DAYNOTE+go('<b>Verification received, MET:</b> the exclusion or exception applies, or the person meets work requirements.')+go('<b>Verification received, UNMET:</b> for Steps 2 and 3, continue to the next step. For Step 4, deny or end coverage, with appeal rights.')+go('<b>No response:</b> deny the application or end coverage, with appeal rights.')+POL.s5());
+ h+=step(5,'Step 5','Send an RFV-noncompliance notice (application) or RFV notice (review). Was verification received in time?',go('Use this step when verification is <b>pending</b> for an exclusion (Step 2), an exception (Step 3), or a work requirement (Step 4). For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form SFN 120.')+DAYNOTE+go('<b>Verification received, MET:</b> the exclusion or exception applies, or the person meets work requirements.')+go('<b>Verification received, UNMET:</b> for Steps 2 and 3, continue to the next step. For Step 4, deny or end coverage, with appeal rights.')+go('<b>No response:</b> deny the application or end coverage, with appeal rights.')+POL.s5());
  return h;}
 function render(){
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===VIEW)));
@@ -388,18 +390,18 @@ function render(){
  if(VIEW==='all'){document.getElementById('steps').innerHTML=overview();document.querySelectorAll('#steps details.policy').forEach(d=>d.open=false);return;}
  const o=outcome(); let h='';
  const inl=n=>{
-  if(o.res==='pendX'&&n===o.pendFrom)return`<div class="result inline r-warn" role="status"><p><b>&rarr; Needs verification.</b> Send an RFV notice. Go to Step 5 below.</p></div>`;
+  if(o.res==='pendX'&&n===o.pendFrom)return`<div class="result inline r-warn" role="status"><p><b>&rarr; Needs verification.</b> Send an ${notice()}. Go to Step 5 below.</p></div>`;
   if(o.stop!==n)return'';
   if(o.res&&o.res!=='pendX'){const[c,t,d]=RES[o.res];return`<div class="result inline ${c}" role="status"><p><b>&rarr; ${t}.</b> ${d}</p><p class="small">${o.res==='noteligible'||o.res==='unmet4'||d.includes('No further steps')?'':'No more steps. '}Complete the &ldquo;How do you know?&rdquo; and &ldquo;Your notes&rdquo; sections for this step, then copy the narrative.</p></div>`;}
   return'';};
  const rfvCard=st=>{const r=S.rfv[st],dt=S.rfvDate[st],last=st===o.rfv[o.rfv.length-1];
   const frail=(st===2&&S.excl.includes('frail'))||(st===3&&S.pastWhich.includes('frail'));
   const what=st===2?'the exclusion':st===3?'the exception':'the work requirement';
-  return step('5-'+st,'Step 5',`Send an RFV notice. Was verification received within ${DN} days?`,`
-   <p class="hint">Verification is pending for ${what}. Send an RFV notice. The system will automatically attach the noncompliance notice to the RFV.${frail?' <b>For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form SFN 120 for a medical frailty decision.</b>':''}</p>
+  return step('5-'+st,'Step 5',`Send an ${notice()}. Was verification received within ${days()} days?`,`
+   <p class="hint">Verification is pending for ${what}. ${S.type==='review'?'Send an RFV notice. The noncompliance notice was already mailed with the pre-populated review form, so it won&rsquo;t be sent again.':'Send an RFV-noncompliance notice. The system will automatically attach the noncompliance notice to the RFV.'}${frail?' <b>For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form SFN 120 for a medical frailty decision.</b>':''}</p>
    ${DAYNOTE}
-   <label class="f" for="rfvDate${st}" style="max-width:220px">Verification request date (RFV sent)<input type="date" id="rfvDate${st}" data-rfvd="${st}" value="${esc(dt)}" min="2026-12-01" max="2035-12-31"></label>${dt?`<p class="hint">Due date (${DN} calendar days from the verification request date): <strong>${esc(fmtDay(addDays(dt,DAYS)))}</strong></p>`:''}
-   <p class="hint">${S.type==='review'?`At review, the person keeps coverage during the ${DN} days.`:'At application, the person is not enrolled while they respond.'}</p>
+   <label class="f" for="rfvDate${st}" style="max-width:220px">Verification request date (RFV sent)<input type="date" id="rfvDate${st}" data-rfvd="${st}" value="${esc(dt)}" min="2026-12-01" max="2035-12-31"></label>${dt?`<p class="hint">Due date (${days()} calendar days from the verification request date): <strong>${esc(fmtDay(addDays(dt,days())))}</strong></p>`:''}
+   <p class="hint">${S.type==='review'?`At review, the person keeps coverage during the ${days()} days.`:'At application, the person is not enrolled while they respond.'}</p>
    <div class="row"><button type="button" class="btn" data-rfv="${st}:met" aria-pressed="${r==='met'}">Verification received <span class="btn-sub">MET</span></button><button type="button" class="btn" data-rfv="${st}:unmet" aria-pressed="${r==='unmet'}">Verification received <span class="btn-sub">UNMET</span></button><button type="button" class="btn" data-rfv="${st}:none" aria-pressed="${r==='none'}">No response</button></div>
    ${r==='unmet'&&st<4?`<div class="result inline r-warn" role="status"><p><b>&rarr; Not verified.</b> Continue to Step ${st+1}.</p></div>`:''}${last?inl(5):''}
    ${POL.s5()}
@@ -412,11 +414,11 @@ function render(){
    ${S.rvKind==='regular'&&!S.manual?`
     <p class="sechead">Figure out the lookback period</p><label class="f" for="lastCert_m">Month and year this person was last certified <span class="lbl-hint">Certified means approved for their current coverage period, at application or their last review.</span>${mp("lastCert")}</label>
     <button type="button" class="linkbtn" data-manual="1">Enter the lookback months manually instead</button>`:''}
-   ${rvManual()&&S.rvKind?`<p class="sechead">Choose the lookback period</p><p class="hint">${S.rvKind==='desk'?'For a desk review, enter the first and last month of the lookback period (for example, from the start of the review period through the month of the change).':'Enter the first and last month of the lookback period.'}</p>
+   ${rvManual()&&S.rvKind?`<p class="sechead">Choose the lookback period</p><p class="hint">${S.rvKind==='desk'?'For a desk review, enter the first and last month of the lookback period: from the month the person was last certified through the month before the change is acted on. This can be 1 to 11 months if certified before January 1, 2027, or 1 to 5 months if certified on or after.':'Enter the first and last month of the lookback period.'}</p>
     <div class="row" style="align-items:flex-start"><label class="f" for="certStart_m">First month of lookback period${mp("certStart")}</label><label class="f" for="certEnd_m">Last month of lookback period${mp("certEnd")}</label></div>
     ${S.rvKind==='regular'?`<button type="button" class="linkbtn" data-manual="0">Calculate the lookback months instead</button>`:''}
     ${!W.length&&S.certStart&&S.certEnd?`<p class="hint nd">The last month should be the same as or after the first month.</p>`:''}`:''}
-   ${W.length?`<div class="look"><b class="k">Months you can check</b><span class="m">${esc(fmtMonth(W[0]))} through ${esc(fmtMonth(W[W.length-1]))}</span> (${W.length} months${rvManual()?'':', because they were certified '+(rvLen()===6?'on or after':'before')+' January 1, 2027'}). Only one month needs to meet a requirement or exception.${rvManual()?' <span class="nd">[ND to confirm which months count.]</span>':`<p class="nd" style="margin:6px 0 0;font-weight:600">[ND to confirm: we&rsquo;re assuming the lookback months are the months since the person was last certified: 6 months if certified on or after January 1, 2027, and 12 months if certified before.]</p>`}</div>
+   ${W.length?`<div class="look"><b class="k">Months you can check</b><span class="m">${esc(fmtMonth(W[0]))} through ${esc(fmtMonth(W[W.length-1]))}</span> (${W.length} months${rvManual()?'':', because they were certified '+(rvLen()===6?'on or after':'before')+' January 1, 2027'}). Only one month needs to meet a requirement or exception.${rvManual()?'':`<p class="nd" style="margin:6px 0 0;font-weight:600">[ND to confirm: we&rsquo;re assuming the lookback months are the months since the person was last certified: 6 months if certified on or after January 1, 2027, and 12 months if certified before.]</p>`}</div>
    <p class="hint">Do data checks before requesting verification.</p>
    <label class="f" for="renewMonth">${S.tried.length?'Which month are you checking now?':'Which month are you checking first?'} <span class="lbl-hint">If the person doesn&rsquo;t meet a requirement or exception in this month, choose another month. Steps 3 and 4 will clear for the new month. This month&rsquo;s results stay in the narrative and show under &ldquo;Already checked.&rdquo;</span><select id="renewMonth" data-k="renewMonth"><option value="">Choose a month</option>${W.map(v=>{const t=S.tried.find(x=>x.m===v);return`<option value="${v}" ${v===S.renewMonth?'selected':''}>${fmtMonth(v)}${t&&v!==S.renewMonth?' (already checked)':''}</option>`;}).join('')}</select></label>
    ${['notsub1','notsub2'].includes(outcome().res)?`<p class="hint"><b>This person isn&rsquo;t subject to work requirements, so you don&rsquo;t need to check any lookback months.</b></p>`:''}
@@ -444,7 +446,7 @@ function render(){
   h+=step(3,'Step 3','Was any mandatory exception true in the lookback period? (List 2)',`
    ${lookBox()}
    <p class="hint">Check all that were true during the lookback period. If any were true, the person is deemed compliant.</p>
-   <div class="choices">${EXC.map(([k,t,n])=>k==='pastexcl'?`<div class="subhead"><b>${t}${lookback()?' ('+esc(lookback())+')':''}</b>, even if it&rsquo;s no longer true. Check any that apply:</div><div class="sub">${EXCL.map(([k2,t2])=>`<label class="choice"><input type="checkbox" data-pw="${k2}" ${S.pastWhich.includes(k2)?'checked':''}><span>${t2}</span></label>${S.pastWhich.includes(k2)?srcRow('pw-'+k2):''}`).join('')}</div>`:`<label class="choice"><input type="checkbox" data-exc="${k}" ${S.exc.includes(k)?'checked':''}><span>${t}${n?`<span class="nd cnote">${n}</span>`:''}</span></label>${S.exc.includes(k)?srcRow('exc-'+k):''}`).join('')}
+   <div class="choices">${EXC.map(([k,t,n])=>k==='pastexcl'?`<div class="subhead"><b>${t}${lookback()?' ('+esc(lookback())+')':''}</b>, even if it&rsquo;s no longer true. Check any that apply:</div><div class="subl">${EXCL.map(([k2,t2])=>`<label class="choice"><input type="checkbox" data-pw="${k2}" ${S.pastWhich.includes(k2)?'checked':''}><span>${t2}</span></label>${S.pastWhich.includes(k2)?srcRow('pw-'+k2):''}`).join('')}</div>`:`<label class="choice"><input type="checkbox" data-exc="${k}" ${S.exc.includes(k)?'checked':''}><span>${t}${n?`<span class="nd cnote">${n}</span>`:''}</span></label>${S.exc.includes(k)?srcRow('exc-'+k):''}`).join('')}
    <label class="choice none"><input type="checkbox" id="excNone" data-none="exc" ${S.excNone?'checked':''}><span>None of these were true</span></label></div>${S.exc.length?srcNote:''}${inl(3)}
    ${POL.s3()}
    ${noteBox(3)}`);
@@ -480,8 +482,8 @@ function render(){
  writeNotes(o);
 }
 
-(function(){const b=document.getElementById('topReset'),sp=document.getElementById('resetSpacer');let home=0;
- const upd=()=>{if(!b.classList.contains('floating'))home=b.getBoundingClientRect().top+scrollY;const f=scrollY>home+10;if(f&&!b.classList.contains('floating')){sp.style.height=b.offsetHeight+'px';sp.classList.add('on');b.classList.add('floating');}else if(!f&&b.classList.contains('floating')){b.classList.remove('floating');sp.classList.remove('on');}};
+(function(){const b=document.getElementById('topReset'),bar=document.getElementById('stickyBar');
+ const upd=()=>{const r=b.getBoundingClientRect();bar.hidden=r.bottom>0;};
  addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);})();
 let EDITED=false;let LASTP=[];let LASTKEYS=new Set();
 function setEdited(v){EDITED=v;document.getElementById('editNote').hidden=!v;}
@@ -493,7 +495,7 @@ function writeNotes(o){
  if(!S.type){if(!EDITED)document.getElementById('notesOut').value='Choose application or review to start.';return;}
  let sec='head';const PP=t=>P.push({k:sec,t});
  const rfvLines=st=>{if(!o.rfv.includes(st))return;const dt=S.rfvDate[st],r=S.rfv[st];if(!dt&&!r)return;
-  sec='rfv'+st;PP('RFV notice sent'+(dt?' on '+fmtDay(dt):'')+', with noncompliance notice attached; verification due'+(dt?' '+fmtDay(addDays(dt,DAYS)):' within '+DAYS+' calendar days')+'.');
+  sec='rfv'+st;PP(notice().replace(/^r/,'R')+' sent'+(dt?' on '+fmtDay(dt):'')+'; verification due'+(dt?' '+fmtDay(addDays(dt,days())):' within '+days()+' calendar days')+'.');
   sec='rfv'+st+':'+r;const nm=st===2?'exclusion':st===3?'exception':'work requirement';
   if(r==='met')PP('Verification received; '+(st===4?'person meets work requirements.':nm+' verified.')+(st===S.lastRfvNote?'':'')+(st===o.rfv[o.rfv.length-1]?w(5):''));
   else if(r==='unmet')PP('Verification received; '+(st===4?'person does not meet work requirements. '+(S.type==='application'?'Application denied':'Coverage ends')+', with appeal rights.':nm+' not verified.')+(st===o.rfv[o.rfv.length-1]?w(5):''));
@@ -542,7 +544,7 @@ document.addEventListener('click',e=>{const vb=e.target.closest('[data-view]');i
  else if(b.id==='testAnother'){const sel=document.getElementById('renewMonth');if(sel){sel.scrollIntoView({behavior:'smooth',block:'center'});sel.focus();sel.classList.add('flash');setTimeout(()=>sel.classList.remove('flash'),1600);}}
  else if(b.dataset.rfv){touch();const[st,v]=b.dataset.rfv.split(':');S.rfv[st]=v;render();}
  else if(b.id==='regenBtn'){setEdited(false);writeNotes(outcome());}
- else if(b.id==='newCase'||b.id==='resetBtn'||b.id==='topReset'){setEdited(false);S=blank();isExample=false;render();document.getElementById('copyStatus').textContent='';window.scrollTo({top:0});}
+ else if(b.id==='newCase'||b.id==='resetBtn'||b.id==='topReset'||b.id==='barReset'){setEdited(false);S=blank();isExample=false;render();document.getElementById('copyStatus').textContent='';window.scrollTo({top:0});}
  else if(b.id==='copyBtn'){const txt=document.getElementById('notesOut').value;const st=document.getElementById('copyStatus');
   try{navigator.clipboard.writeText(txt).then(()=>{st.textContent='Copied. Paste into the system narrative.';},()=>fallback());}catch(err){fallback();}
   function fallback(){const ta=document.getElementById('notesOut');ta.focus();ta.select();st.textContent='Narrative selected. Press Ctrl+C (or Cmd+C) to copy.';}}

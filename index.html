@@ -1,11 +1,18 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>ND Medicaid Work Requirements Caseworker Reference Guide 12-2-26 1201pm</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width" /><title>ND Medicaid Work Requirements Caseworker Reference Guide</title>
+<style>html,body{margin:0;padding:0;background:#FFFFFF}</style>
+</head><body>
+<script type="text/javascript">
+/*<![CDATA[*/
+/* Adds the guide's styles and fonts when the page opens. Standalone version of the SPACES Online Help Manual topic. */
+(function(){var d=document,h=d.head||d.getElementsByTagName('head')[0];
+var f=d.createElement('link');f.rel='stylesheet';f.href='https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap';h.appendChild(f);
+var s=d.createElement('style');s.id='ndwr-styles';s.textContent=`
 /* Layout: caseworker tool. Steps on the left, live narrative pinned on the right; stacks on phones. Colors follow ND HHS (navy, rust, link blue, warm gray). */
-:root{
+#ndwr{
   --bg:#FFFFFF; --beige:#EFEDE8; --surface:#FFFFFF; --ink:#1F2328; --muted:#555A60; --line:#DDDDD6;
   --navy:#1E3F67; --navy-ink:#FFFFFF; --rust:#BF4F33; --rust-ink:#FFFFFF; --band:#BFE0E3;
   --look:#E8F1F7; --look-edge:#377DAA;
@@ -17,7 +24,7 @@
   --font-body:"Open Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --font-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #ndwr{
   --bg:#14181D; --beige:#242A31; --surface:#1C2228; --ink:#E8EAEC; --muted:#A8AFB6; --line:#343B43;
   --navy:#3C6597; --navy-ink:#FFFFFF; --rust:#D0674B; --rust-ink:#1A0E09; --band:#2C4A4D;
   --look:#1B2E3C; --look-edge:#6FA8D2;
@@ -26,7 +33,7 @@
   --warn:#352B18; --warn-edge:#C9A14F; --warn-ink:#F0D79F;
   --bad:#3A221C; --bad-edge:#D0674B; --bad-ink:#F3C8BC;
   --nd:#E0A050; --focus:#6FA8D2; color-scheme:dark}}
-:root[data-theme="dark"]{
+:root[data-theme="dark"] #ndwr{
   --bg:#14181D; --beige:#242A31; --surface:#1C2228; --ink:#E8EAEC; --muted:#A8AFB6; --line:#343B43;
   --navy:#3C6597; --navy-ink:#FFFFFF; --rust:#D0674B; --rust-ink:#1A0E09; --band:#2C4A4D;
   --look:#1B2E3C; --look-edge:#6FA8D2;
@@ -35,157 +42,285 @@
   --warn:#352B18; --warn-edge:#C9A14F; --warn-ink:#F0D79F;
   --bad:#3A221C; --bad-edge:#D0674B; --bad-ink:#F3C8BC;
   --nd:#E0A050; --focus:#6FA8D2; color-scheme:dark}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;
+#ndwr,#ndwr *{box-sizing:border-box}
+#ndwr [hidden]{display:none!important}
+#ndwr{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
-.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
-header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
-body::after{content:"";position:fixed;inset:0 0 auto;height:calc(6px + env(safe-area-inset-top,0px));background:var(--band);z-index:5}
-h1{font-size:1.7rem;font-weight:600;margin:0;line-height:1.2;text-wrap:balance;color:var(--ink)}
-.sub{margin:4px 0 0;color:var(--muted)}
-.draft{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--nd);border:1px solid var(--nd);border-radius:4px;padding:3px 8px}
-.privacy{background:var(--beige);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:.88rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.privacy strong{color:var(--ink)}
-.howto{background:var(--beige);border:1px solid var(--line);border-radius:8px;padding:12px 16px;font-size:.9rem;display:flex;flex-direction:column;gap:6px}
-.howto h2{margin:0;font-size:1rem}
-.howto p,.howto ol{margin:0}.howto ol{padding-left:20px;display:flex;flex-direction:column;gap:2px}
-.howto-warn{border-top:1px solid var(--line);padding-top:8px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
-@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
-.steps{display:flex;flex-direction:column;gap:14px;min-width:0}
-.step{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.step-h{background:var(--navy);color:var(--navy-ink);padding:10px 16px;display:flex;gap:12px;align-items:baseline}
-.step-h .n{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85;white-space:nowrap}
-.step-h h2{font-size:1.02rem;margin:0;line-height:1.35;text-wrap:balance}
-.step-p{background:var(--look);border-bottom:1px solid var(--line);padding:8px 16px}
-.step-p details.policy{border:0;padding:0;border-radius:0}
-.step-p details.policy[open]{padding-bottom:6px}
-.step-p details.policy summary{font-size:.86rem}
-.step-b{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
-.hint{font-size:.85rem;color:var(--muted);margin:0}
-.choices{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.choice{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-top:1px solid var(--line);cursor:pointer}
-.choice:first-child{border-top:0}
-.choice:hover{background:var(--beige)}
-.choice input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--navy)}
-.choice span{min-width:0}
-.choice.none{background:var(--beige);font-weight:600}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.btn{font:inherit;font-weight:600;border:1px solid var(--navy);background:var(--surface);color:var(--ink);border-radius:6px;padding:8px 14px;cursor:pointer}
-.htext{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-.btn.reset{background:var(--rust);border-color:var(--rust);color:var(--rust-ink);margin-top:6px}
-.stickybar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.08);padding-top:env(safe-area-inset-top,0px)}
-.stickybar .in{max-width:1180px;margin:0 auto;display:flex;justify-content:flex-end;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px))}
-.stickybar .btn.reset{margin:0}
-.btn.primary{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
-.btn[aria-pressed="true"]{background:var(--navy);color:var(--navy-ink)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.choice:focus-within{outline:2px solid var(--focus);outline-offset:2px}
-label.f{display:flex;flex-direction:column;gap:4px;font-size:.88rem;font-weight:600}
-label.f:has(.mp),label.f:has(#renewMonth){max-width:420px}
-.mp{display:flex;gap:8px;flex-wrap:wrap}
-.mp select{min-width:0}
-input[type=number],input[type=month],select,textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 9px}
-input[type=number]{width:110px;font-variant-numeric:tabular-nums}
-textarea{width:100%;min-height:58px;resize:vertical}
-.look{background:var(--look);border-left:4px solid var(--look-edge);border-radius:4px;padding:8px 12px;font-size:.88rem}
-.look b.k{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--look-edge)}
-.look .m{font-weight:700}
-.wr{display:flex;flex-direction:column;gap:8px}
-.wr .opt{border:1px solid var(--warn-edge);background:var(--warn);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
-.wr .opt>label{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--warn-ink);cursor:pointer}
-.wr .opt>label input{width:20px;height:20px;accent-color:var(--navy)}
-.opthead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
-.opthead label{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--warn-ink);cursor:pointer}
-.opthead input{width:20px;height:20px;accent-color:var(--navy)}
-.badge{font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
-.badge.yes{background:var(--ok);color:var(--ok-ink);border:1px solid var(--ok-edge)}
-.badge.no{background:var(--surface);color:var(--muted);border:1px solid var(--line)}
-.wr .or{text-align:center;font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--warn-ink)}
-.hours{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.hours label{font-size:.82rem;font-weight:600;display:flex;flex-direction:column;gap:3px}
-.hours input{width:100%}
-.total{font-variant-numeric:tabular-nums;font-weight:700}
-details.policy{border:1px dashed var(--line);border-radius:8px;padding:6px 12px;font-size:.88rem}
-details.policy summary{cursor:pointer;font-weight:600;color:var(--navy)}
-:root[data-theme="dark"] details.policy summary{color:var(--look-edge)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) details.policy summary{color:var(--look-edge)}}
-details.policy ul{margin:8px 0 4px;padding-left:20px}
-.plink{margin:4px 0 6px;font-weight:600}
-.plink a{color:inherit}
-.nd{color:var(--nd);font-weight:600}
-.result{border-radius:10px;padding:14px 16px;border:2px solid;display:flex;flex-direction:column;gap:6px}
-.result h2{margin:0;font-size:1.1rem}
-.result p{margin:0}
-.result.inline{padding:10px 12px;border-width:1px;font-size:.92rem;gap:4px}
-.result.inline .small{font-size:.85rem;opacity:.9}
-.r-notsub{background:var(--notsub);border-color:var(--notsub-edge);color:var(--notsub-ink)}
-.r-ok{background:var(--ok);border-color:var(--ok-edge);color:var(--ok-ink)}
-.r-warn{background:var(--warn);border-color:var(--warn-edge);color:var(--warn-ink)}
-.r-bad{background:var(--bad);border-color:var(--bad-edge);color:var(--bad-ink)}
-.notes{position:sticky;top:calc(env(safe-area-inset-top,0px) + 68px);background:var(--beige);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.notes h2{margin:0;font-size:1rem}
-.notes textarea{display:block;width:100%;resize:vertical;color:var(--ink);height:max(240px,calc(100vh - 400px));margin:0;font-family:var(--font-mono);font-size:.8rem;line-height:1.55;white-space:pre-wrap;word-break:break-word;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px;overflow:auto}
-.editnote{font-size:.82rem;background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
-.status{font-size:.82rem;color:var(--ok-ink);min-height:1.2em}
-.policybar{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:.88rem;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.policybar a{text-decoration:none}
-.tip{background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:.85rem}
-.tip b{color:var(--ink)}
-details.policy[open]{padding-bottom:10px}
-.ptwrap{overflow-x:auto;margin-top:8px}
-.btn-sub{display:block;font-size:.75rem;font-weight:400;opacity:.85}
-.flash{outline:3px solid var(--look-edge);outline-offset:2px}
-.tried{background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:.88rem}
-.tried ul{margin:4px 0 0;padding-left:18px}
-.grid.allview{grid-template-columns:minmax(0,1fr)}
-.grid.allview .notes{display:none}
-.viewbar{margin:4px 0 0}
-.ovlist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
-.ovgo{margin:0}
-.seg{align-items:center;flex-wrap:nowrap}
-.seg .btn{flex:1 1 0;max-width:200px;text-align:center}
-.seg .or{font-size:.9rem;color:var(--muted);font-style:italic}
-.sechead{margin:6px 0 -4px;font-weight:700;font-size:1rem;color:var(--navy)}
-.flabel{font-weight:600;font-size:.9rem}
-.linkbtn{background:none;border:0;padding:0;color:var(--look-edge);text-decoration:underline;cursor:pointer;font:inherit;font-size:.88rem;align-self:flex-start}
-.srcrow{padding:0 12px 10px 44px;background:inherit}
-.srcrow label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.85rem;font-weight:600}
-.srcrow select{width:auto;min-width:0;max-width:100%;font-size:.88rem;padding:4px 8px}
-.subl .srcrow{padding-left:32px}
-.opt .srcrow{padding:8px 0 0}
-.tip-in{margin:0 12px 10px 44px;font-size:.82rem}
-.srcnote{font-size:.8rem;margin:0}
-.subhead{padding:10px 12px 2px;border-top:1px solid var(--line);font-size:.95rem}
-.subl{padding:2px 12px 8px 36px;background:var(--surface)}
-.subl .choice{padding:6px 0;border-top:0}
-.subl .hint{margin:4px 0}
-.lbl-hint{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
-.cnote{display:block;font-size:.8rem;margin-top:3px}
-.ptable{border-collapse:collapse;width:100%;min-width:560px;font-size:.84rem;line-height:1.4}
-.ptable th,.ptable td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
-.ptable thead th{background:var(--navy);color:var(--navy-ink);font-weight:600}
-.ptable tbody th{font-weight:600;background:var(--beige)}
-.ptable td{background:var(--surface)}
-.ptable p{margin:0 0 6px}.ptable p:last-child{margin:0}.ptable ol{margin:4px 0 0;padding-left:18px}
-.ptwrap+.ptwrap{margin-top:12px}
-details.policy .pnote{margin:8px 0 4px}
-details.policy .plabel{margin:6px 0 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.chipnone{font-weight:400;font-style:italic}
-.chip{display:inline-block;background:var(--look);border-left:4px solid var(--look-edge);border-radius:4px;padding:4px 10px;font-size:.85rem;font-weight:600}
-.example{background:var(--warn);border:1px solid var(--warn-edge);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:.88rem;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#ndwr .wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+#ndwr header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+#ndwr::after{content:"";position:fixed;inset:0 0 auto;height:calc(6px + env(safe-area-inset-top,0px));background:var(--band);z-index:5}
+#ndwr h1{font-size:1.7rem;font-weight:600;margin:0;line-height:1.2;text-wrap:balance;color:var(--ink)}
+#ndwr .sub{margin:4px 0 0;color:var(--muted)}
+#ndwr .draft{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--nd);border:1px solid var(--nd);border-radius:4px;padding:3px 8px}
+#ndwr .privacy{background:var(--beige);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:.88rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+#ndwr .privacy strong{color:var(--ink)}
+#ndwr .howto{background:var(--beige);border:1px solid var(--line);border-radius:8px;padding:12px 16px;font-size:.9rem;display:flex;flex-direction:column;gap:6px}
+#ndwr .howto h2{margin:0;font-size:1rem}
+#ndwr .howto p,#ndwr .howto ol{margin:0}#ndwr .howto ol{padding-left:20px;display:flex;flex-direction:column;gap:2px}
+#ndwr .howto-warn{border-top:1px solid var(--line);padding-top:8px}
+#ndwr .grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
+@media (max-width:900px){#ndwr .grid{grid-template-columns:minmax(0,1fr)}}
+#ndwr .steps{display:flex;flex-direction:column;gap:14px;min-width:0}
+#ndwr .step{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#ndwr .step-h{background:var(--navy);color:var(--navy-ink);padding:10px 16px;display:flex;gap:12px;align-items:baseline}
+#ndwr .step-h .n{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85;white-space:nowrap}
+#ndwr .step-h h2{font-size:1.02rem;margin:0;line-height:1.35;text-wrap:balance}
+#ndwr .step-p{background:var(--look);border-bottom:1px solid var(--line);padding:8px 16px}
+#ndwr .step-p details.policy{border:0;padding:0;border-radius:0}
+#ndwr .step-p details.policy[open]{padding-bottom:6px}
+#ndwr .step-p details.policy summary{font-size:.86rem}
+#ndwr .step-b{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+#ndwr .hint{font-size:.85rem;color:var(--muted);margin:0}
+#ndwr .choices{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#ndwr .choice{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-top:1px solid var(--line);cursor:pointer}
+#ndwr .choice:first-child{border-top:0}
+#ndwr .choice:hover{background:var(--beige)}
+#ndwr .choice input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--navy)}
+#ndwr .choice span{min-width:0}
+#ndwr .choice.none{background:var(--beige);font-weight:600}
+#ndwr .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#ndwr .btn{font:inherit;font-weight:600;border:1px solid var(--navy);background:var(--surface);color:var(--ink);border-radius:6px;padding:8px 14px;cursor:pointer}
+#ndwr .htext{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+#ndwr .btn.reset{background:var(--rust);border-color:var(--rust);color:var(--rust-ink);margin-top:6px}
+#ndwr #topReset.floating{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:max(16px,env(safe-area-inset-left,0px));z-index:20;margin:0;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#ndwr .resetbar{display:none}#ndwr .resetbar.on{display:block;position:fixed;left:0;right:0;top:0;height:calc(58px + env(safe-area-inset-top,0px));background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.12);z-index:19}#ndwr .resetspacer{display:none}#ndwr .resetspacer.on{display:block}
+#ndwr .btn.primary{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
+#ndwr .btn[aria-pressed="true"]{background:var(--navy);color:var(--navy-ink)}
+#ndwr .btn:focus-visible,#ndwr input:focus-visible,#ndwr select:focus-visible,#ndwr textarea:focus-visible,#ndwr summary:focus-visible,#ndwr .choice:focus-within{outline:2px solid var(--focus);outline-offset:2px}
+#ndwr label.f{display:flex;flex-direction:column;gap:4px;font-size:.88rem;font-weight:600}
+#ndwr label.f:has(.mp),#ndwr label.f:has(#renewMonth){max-width:420px}
+#ndwr .mp{display:flex;gap:8px;flex-wrap:wrap}
+#ndwr .mp select{min-width:0}
+#ndwr input[type=number],#ndwr input[type=month],#ndwr select,#ndwr textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 9px}
+#ndwr input[type=number]{width:110px;font-variant-numeric:tabular-nums}
+#ndwr textarea{width:100%;min-height:58px;resize:vertical}
+#ndwr .look{background:var(--look);border-left:4px solid var(--look-edge);border-radius:4px;padding:8px 12px;font-size:.88rem}
+#ndwr .look b.k{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--look-edge)}
+#ndwr .look .m{font-weight:700}
+#ndwr .wr{display:flex;flex-direction:column;gap:8px}
+#ndwr .wr .opt{border:1px solid var(--warn-edge);background:var(--warn);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+#ndwr .wr .opt>label{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--warn-ink);cursor:pointer}
+#ndwr .wr .opt>label input{width:20px;height:20px;accent-color:var(--navy)}
+#ndwr .opthead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+#ndwr .opthead label{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--warn-ink);cursor:pointer}
+#ndwr .opthead input{width:20px;height:20px;accent-color:var(--navy)}
+#ndwr .badge{font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+#ndwr .badge.yes{background:var(--ok);color:var(--ok-ink);border:1px solid var(--ok-edge)}
+#ndwr .badge.no{background:var(--surface);color:var(--muted);border:1px solid var(--line)}
+#ndwr .wr .or{text-align:center;font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--warn-ink)}
+#ndwr .hours{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+#ndwr .hours label{font-size:.82rem;font-weight:600;display:flex;flex-direction:column;gap:3px}
+#ndwr .hours input{width:100%}
+#ndwr .edu{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+#ndwr .reslist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+#ndwr .endrow{margin-top:4px}
+#ndwr .total{font-variant-numeric:tabular-nums;font-weight:700}
+#ndwr details.policy{border:1px dashed var(--line);border-radius:8px;padding:6px 12px;font-size:.88rem}
+#ndwr details.policy summary{cursor:pointer;font-weight:600;color:var(--navy)}
+:root[data-theme="dark"] #ndwr details.policy summary{color:var(--look-edge)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #ndwr details.policy summary{color:var(--look-edge)}}
+#ndwr details.policy ul{margin:8px 0 4px;padding-left:20px}
+#ndwr .plink{margin:4px 0 6px;font-weight:600}
+#ndwr .plink a{color:inherit}
+#ndwr .nd{color:var(--nd);font-weight:600}
+#ndwr .result{border-radius:10px;padding:14px 16px;border:2px solid;display:flex;flex-direction:column;gap:6px}
+#ndwr .result h2{margin:0;font-size:1.1rem}
+#ndwr .result p{margin:0}
+#ndwr .result.inline{padding:10px 12px;border-width:1px;font-size:.92rem;gap:4px}
+#ndwr .result.inline .small{font-size:.85rem;opacity:.9}
+#ndwr .r-notsub{background:var(--notsub);border-color:var(--notsub-edge);color:var(--notsub-ink)}
+#ndwr .r-ok{background:var(--ok);border-color:var(--ok-edge);color:var(--ok-ink)}
+#ndwr .r-warn{background:var(--warn);border-color:var(--warn-edge);color:var(--warn-ink)}
+#ndwr .r-bad{background:var(--bad);border-color:var(--bad-edge);color:var(--bad-ink)}
+#ndwr .notes{position:relative;background:var(--beige);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+#ndwr .notes h2{margin:0;font-size:1rem}
+#ndwr .notes textarea{display:block;width:100%;resize:vertical;color:var(--ink);height:max(240px,calc(100vh - 400px));margin:0;font-family:var(--font-mono);font-size:.8rem;line-height:1.55;white-space:pre-wrap;word-break:break-word;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px;overflow:auto}
+#ndwr .editnote{font-size:.82rem;background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+#ndwr .status{font-size:.82rem;color:var(--ok-ink);min-height:1.2em}
+#ndwr .policybar{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:.88rem;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+#ndwr .policybar a{text-decoration:none}
+#ndwr .tip{background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:.85rem}
+#ndwr .tip b{color:var(--ink)}
+#ndwr details.policy[open]{padding-bottom:10px}
+#ndwr .ptwrap{overflow-x:auto;margin-top:8px}
+#ndwr .btn-sub{display:block;font-size:.75rem;font-weight:400;opacity:.85}
+#ndwr .flash{outline:3px solid var(--look-edge);outline-offset:2px}
+#ndwr .tried{background:var(--beige);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:.88rem}
+#ndwr .tried ul{margin:4px 0 0;padding-left:18px}
+#ndwr .grid.allview{grid-template-columns:minmax(0,1fr)}
+#ndwr .grid.allview .notes,#ndwr .grid.allview .notes-col{display:none}
+#ndwr .notes-col{min-width:0;position:relative}
+#ndwr .notes.pinned{position:fixed;z-index:15;margin:0}
+#ndwr #ndwrDiag{position:fixed;right:10px;bottom:10px;z-index:99999;max-width:520px;max-height:70vh;overflow:auto;background:#fff;color:#000;border:2px solid #BF4F33;border-radius:6px;padding:10px;font:12px/1.4 Consolas,monospace;white-space:pre-wrap}
+#ndwr .viewbar{margin:4px 0 0}
+#ndwr .ovlist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+#ndwr .ovgo{margin:0}
+#ndwr .seg{align-items:center;flex-wrap:nowrap}
+#ndwr .seg .btn{flex:1 1 0;max-width:200px;text-align:center}
+#ndwr .seg .or{font-size:.9rem;color:var(--muted);font-style:italic}
+#ndwr .sechead{margin:6px 0 -4px;font-weight:700;font-size:1rem;color:var(--navy)}
+#ndwr .flabel{font-weight:600;font-size:.9rem}
+#ndwr .linkbtn{background:none;border:0;padding:0;color:var(--look-edge);text-decoration:underline;cursor:pointer;font:inherit;font-size:.88rem;align-self:flex-start}
+#ndwr .srcrow{padding:0 12px 10px 44px;background:inherit}
+#ndwr .srcrow label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.85rem;font-weight:600}
+#ndwr .srcrow select{width:auto;min-width:0;max-width:100%;font-size:.88rem;padding:4px 8px}
+#ndwr .sub .srcrow{padding-left:32px}
+#ndwr .opt .srcrow{padding:8px 0 0}
+#ndwr .tip-in{margin:0 12px 10px 44px;font-size:.82rem}
+#ndwr .srcnote{font-size:.8rem;margin:0}
+#ndwr .subhead{padding:10px 12px 2px;border-top:1px solid var(--line);font-size:.95rem}
+#ndwr .sub{padding:2px 12px 8px 36px;background:var(--surface)}
+#ndwr header .sub{padding:0;background:none}
+#ndwr .sub .choice{padding:6px 0;border-top:0}
+#ndwr .sub .hint{margin:4px 0}
+#ndwr .lbl-hint{display:block;font-weight:400;font-size:.85rem;color:var(--muted)}
+#ndwr .cnote{display:block;font-size:.8rem;margin-top:3px}
+#ndwr .ptable{border-collapse:collapse;width:100%;min-width:560px;font-size:.84rem;line-height:1.4}
+#ndwr .ptable th,#ndwr .ptable td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+#ndwr .ptable thead th{background:var(--navy);color:var(--navy-ink);font-weight:600}
+#ndwr .ptable tbody th{font-weight:600;background:var(--beige)}
+#ndwr .ptable td{background:var(--surface)}
+#ndwr .ptable p{margin:0 0 6px}#ndwr .ptable p:last-child{margin:0}#ndwr .ptable ol{margin:4px 0 0;padding-left:18px}
+#ndwr .ptwrap+.ptwrap{margin-top:12px}
+#ndwr details.policy .pnote{margin:8px 0 4px}
+#ndwr details.policy .plabel{margin:6px 0 0;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+#ndwr .chipnone{font-weight:400;font-style:italic}
+#ndwr .chip{display:inline-block;background:var(--look);border-left:4px solid var(--look-edge);border-radius:4px;padding:4px 10px;font-size:.85rem;font-weight:600}
+#ndwr .example{background:var(--warn);border:1px solid var(--warn-edge);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:.88rem;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 
-</style></head><body>
+/* Training mode: tabs, progress cart, scenario card, medical notepad, worksheet */
+#ndwr .tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:3px solid var(--navy);margin-top:4px;padding:0}
+#ndwr .tab{font:inherit;flex:1 1 auto;display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;cursor:pointer;background:var(--beige);color:var(--ink);border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;padding:6px 12px 7px;min-width:0;line-height:1.25}
+#ndwr .tab:hover{background:var(--look)}
+#ndwr .tab .tk{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+#ndwr .tab .tn{font-size:.86rem;font-weight:600;white-space:nowrap}
+#ndwr .tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
+#ndwr .tab[aria-selected="true"] .tk{color:var(--navy-ink);opacity:.85}
+#ndwr .tab .tdone{display:none;font-size:.7rem;font-weight:700;color:var(--ok-ink);background:var(--ok);border-radius:999px;padding:0 6px;margin-left:4px;letter-spacing:0;text-transform:none}
+#ndwr .tab.done .tdone{display:inline-block}
+#ndwr .tab:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+#ndwr .track{position:relative;padding:30px 14px 0;margin:0 0 2px}
+#ndwr .trk-line{position:absolute;left:14px;right:14px;top:42px;height:4px;border-radius:2px;background:var(--line)}
+#ndwr .trk-fill{height:100%;width:0;border-radius:2px;background:var(--navy);transition:width .7s ease}
+#ndwr .trk-cart{position:absolute;top:0;left:14px;width:34px;height:28px;margin-left:-17px;color:var(--navy);transition:left .7s cubic-bezier(.4,.1,.3,1);pointer-events:none}
+#ndwr .trk-cart svg{display:block;width:34px;height:28px}
+#ndwr .trk-cart.arrived svg{animation:ndwrBump .45s ease}
+@keyframes ndwrBump{0%{transform:translateY(0)}40%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+#ndwr .trk-st{position:relative;list-style:none;margin:0;padding:0;height:36px}
+#ndwr .trk-st li{position:absolute;top:6px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+#ndwr .trk-st button{font:inherit;background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted)}
+#ndwr .trk-st .dot{width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--line);display:block}
+#ndwr .trk-st .lb{font-size:.68rem;font-weight:600;white-space:nowrap}
+#ndwr .trk-st li.done .dot{background:var(--navy);border-color:var(--navy)}
+#ndwr .trk-st li.cur .dot{background:var(--surface);border-color:var(--rust);box-shadow:0 0 0 3px var(--bad)}
+#ndwr .trk-st li.cur .lb{color:var(--ink)}
+#ndwr .trk-st li.skip .dot{border-style:dashed;background:var(--beige)}
+#ndwr .trk-st li.fin .dot{background:var(--ok-edge);border-color:var(--ok-edge)}
+#ndwr .trk-st button:disabled{cursor:default}
+#ndwr .trk-msg{margin:0;font-size:.82rem;color:var(--muted);min-height:1.2em}
+#ndwr .trk-msg b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){#ndwr .trk-fill,#ndwr .trk-cart{transition:none}#ndwr .trk-cart.arrived svg{animation:none}}
+#ndwr .scen{background:var(--surface);border:1px solid var(--look-edge);border-left:5px solid var(--look-edge);border-radius:8px;font-size:.86rem}
+#ndwr .scen>summary{cursor:pointer;padding:8px 12px;display:flex;flex-direction:column;gap:0;list-style:none}
+#ndwr .scen>summary::-webkit-details-marker{display:none}
+#ndwr .scen>summary .sk{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--look-edge)}
+#ndwr .scen>summary .sn{font-weight:700;font-size:.98rem}
+#ndwr .scen>summary .sx{font-size:.75rem;color:var(--muted);font-weight:400}
+#ndwr .scen-b{padding:0 12px 10px;max-height:min(24vh,260px);overflow:auto;display:flex;flex-direction:column;gap:6px}
+#ndwr .scen-b p{margin:0}
+#ndwr .scen-b ul{margin:0;padding-left:18px}
+#ndwr .scen-b table{border-collapse:collapse;font-size:.8rem;width:100%}
+#ndwr .scen-b th,#ndwr .scen-b td{border:1px solid var(--line);padding:3px 6px;text-align:left}
+#ndwr .scen-b thead th{background:var(--beige)}
+#ndwr .scen-ass{font-style:italic;color:var(--muted)}
+#ndwr .nudges{border-top:1px dashed var(--line);padding-top:6px;display:flex;flex-direction:column;gap:6px}
+#ndwr .nudge{background:var(--ok);border-left:4px solid var(--ok-edge);color:var(--ok-ink);border-radius:4px;padding:5px 8px}
+#ndwr .scen-inline{display:none}
+#ndwr details.akey{background:var(--ok);border:1px solid var(--ok-edge);border-radius:10px;padding:10px 16px;color:var(--ink)}
+#ndwr details.akey>summary{cursor:pointer;font-weight:700;color:var(--ok-ink)}
+#ndwr details.akey>summary .lbl-hint{font-weight:400}
+#ndwr .akey-b{margin-top:8px;display:flex;flex-direction:column;gap:8px;font-size:.9rem}
+#ndwr .akey-b table{border-collapse:collapse;width:100%;background:var(--surface)}
+#ndwr .akey-b th,#ndwr .akey-b td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+#ndwr .akey-b thead th{background:var(--navy);color:var(--navy-ink)}
+#ndwr .akey-b p{margin:0}
+#ndwr .akey-b pre{white-space:pre-wrap;font-family:var(--font-mono);font-size:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:0}
+#ndwr .notes.has-scen>p.hint{display:none}
+#ndwr .notes.has-scen textarea#notesOut{height:max(150px,calc(100vh - 640px))}
+#ndwr .notes textarea#notesOut{height:max(220px,calc(100vh - 470px))}
+@media (max-width:900px){#ndwr .scen-inline{display:block}#ndwr .notes .scen{display:none}}
+#ndwr .grid{grid-template-rows:auto auto}
+#ndwr #steps{grid-column:1;grid-row:1}
+#ndwr .notes-col{grid-column:2;grid-row:1 / span 2}
+#ndwr #extra{grid-column:1;grid-row:2;display:flex;flex-direction:column;gap:14px;min-width:0}
+@media (max-width:900px){#ndwr #steps,#ndwr .notes-col,#ndwr #extra{grid-column:1;grid-row:auto}}
+#ndwr .grid.allview #extra{display:none}
+#ndwr label.f.disc{background:var(--warn);border:1px dashed var(--warn-edge);border-radius:8px;padding:8px 10px;color:var(--warn-ink)}
+#ndwr label.f.disc textarea{min-height:70px}
+#ndwr label.f.disc .lbl-hint{color:var(--warn-ink);opacity:.9}
+#ndwr .pad{position:relative;background:#FFFEF8;color:#1F2328;border:1px solid #D8D2BE;border-radius:4px 4px 10px 10px;box-shadow:0 3px 0 -1px #F4F0E2,0 3px 0 0 #D8D2BE,0 6px 0 -1px #F4F0E2,0 6px 0 0 #D8D2BE,0 10px 18px rgba(0,0,0,.10);overflow:hidden;margin-bottom:8px}
+#ndwr .pad-top{background:#1E3F67;color:#FFFFFF;padding:10px 16px;display:flex;align-items:center;gap:12px;border-bottom:3px dotted #FFFEF8}
+#ndwr .pad-top svg{flex:none;width:30px;height:30px}
+#ndwr .pad-top .pt{font-weight:700;font-size:1.02rem;line-height:1.2}
+#ndwr .pad-top .ps{font-size:.78rem;opacity:.85}
+#ndwr .pad-body{padding:8px 18px 4px 64px;font-family:var(--font-mono);font-size:.84rem;line-height:28px;background-image:linear-gradient(to right,transparent 50px,#E6A79C 50px,#E6A79C 51px,transparent 51px),repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#D3E3EF 27px,#D3E3EF 28px);background-position:0 8px}
+#ndwr .pl{margin:0;color:#1F2328;display:flex;gap:0}
+#ndwr .pl>.pv{flex:1;min-width:0}
+#ndwr .pk{flex:none;display:inline-block;width:112px;font-family:var(--font-body);font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#555A60}
+#ndwr .pad-res{margin:10px 18px 4px 64px;border:2px solid;border-radius:6px;padding:8px 12px;font-family:var(--font-body);line-height:1.4}
+#ndwr .pad-res b{display:block;font-size:1.02rem}
+#ndwr .pad-res.r-ok{background:#E3F0DA;border-color:#5B8C3A;color:#24501A}
+#ndwr .pad-res.r-notsub{background:#E1E8F0;border-color:#1E3F67;color:#1E3F67}
+#ndwr .pad-res.r-warn{background:#FBF0DD;border-color:#B08A3E;color:#6B4E12}
+#ndwr .pad-res.r-bad{background:#F6DAD3;border-color:#BF4F33;color:#7A2A17}
+#ndwr .pad-cheer{margin:8px 18px 12px 64px;font-family:var(--font-body);font-size:.88rem;line-height:1.45;color:#24501A}
+#ndwr .pad-cheer .linkbtn{color:#1E3F67}
+#ndwr .ws{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#ndwr .ws-h{background:var(--rust);color:var(--rust-ink);padding:10px 16px}
+#ndwr .ws-h h2{margin:0;font-size:1.02rem}
+#ndwr .ws-b{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+#ndwr .ws-b h3{margin:4px 0 -4px;font-size:.95rem;color:var(--navy)}
+#ndwr .ws-b input[type=text]{font:inherit;font-weight:400;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 10px;max-width:320px}
+#ndwr .ws-b textarea{min-height:64px}
+#ndwr .printbar{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;background:var(--beige);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+#ndwr .printbar label.f{max-width:260px}
 
-<div class="stickybar" id="stickyBar" hidden><div class="in"><button class="btn reset" id="barReset" type="button">&#8634; Start over (new case)</button></div></div>
+#ndwr .resume{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+#ndwr .resume-btns{gap:8px}
+#ndwr .resume-lbl{font-size:.88rem;font-weight:600;color:var(--muted)}
+#ndwr .resume-btns .btn{padding:5px 12px;font-size:.88rem}
+#ndwr .resume-p{background:var(--surface);border:1px solid var(--look-edge);border-left:5px solid var(--look-edge);border-radius:8px;padding:10px 14px;display:flex;flex-direction:column;gap:8px}
+#ndwr .resume-p textarea{font-family:var(--font-mono);font-size:.78rem;word-break:break-all;min-height:70px}
+#ndwr .status.soft{color:var(--warn-ink)}
+#ndwr .certbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:var(--beige);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+#ndwr .certbar svg{flex:none}
+#ndwr .certbar .cb-t{display:flex;flex-direction:column;flex:1 1 300px;min-width:0;font-size:.9rem}
+#ndwr .certbar .cb-s{font-size:.82rem;color:var(--muted)}
+#ndwr .certbar.earned{background:var(--ok);border-color:var(--ok-edge)}
+#ndwr .certbar.earned .cb-t b{color:var(--ok-ink)}
+#ndwr .certbar.earned .cb-s{color:var(--ok-ink)}
+#ndwr .cdots{display:flex;gap:5px}
+#ndwr .cdot{width:13px;height:13px;border-radius:50%;border:2px solid var(--line);background:var(--surface)}
+#ndwr .cdot.on{background:var(--ok-edge);border-color:var(--ok-edge)}
+#ndwr .certpanel{margin-top:10px;background:var(--surface);border:2px solid var(--ok-edge);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+#ndwr .certpanel h2{margin:0;font-size:1.1rem}
+#ndwr .certpanel input[type=text]{font:inherit;font-weight:400;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 10px}
+#ndwr .certprev{border:1px solid var(--line);border-radius:6px;overflow:hidden;max-width:900px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+#ndwr .certprev svg{display:block;width:100%;height:auto}
+`;h.appendChild(s);})();
+/*]]>*/
+</script>
+
+<div id="ndwr">
 <div class="wrap">
   <header>
     <div class="htext">
       <h1>ND Medicaid Work Requirements Caseworker Reference Guide</h1>
       <p class="sub">Caseworker guide. Answer each step, and the case narrative writes itself as you go.</p>
-      <button class="btn reset" id="topReset" type="button">&#8634; Start over (new case)</button>
+      <button class="btn reset" id="topReset" type="button">&#8634; Start over (new case)</button><span class="resetspacer" id="resetSpacer">
+</span><span class="resetbar" id="resetBar">
+</span>
     </div>
-    <span class="draft">Draft for review &middot; Updated 12-2-26 12:01pm</span>
   </header>
 
   <section class="howto" aria-labelledby="howtoH">
@@ -196,26 +331,54 @@ details.policy .plabel{margin:6px 0 0;font-size:.78rem;text-transform:uppercase;
     <li>Answer one step at a time. When a step gives a result, you can stop there.</li>
     <li>The narrative on the right writes itself as you go. Copy it and paste it into the eligibility system.</li>
     <li>Click <b>Start over</b> before the next case.</li>
+    <li><b>Training:</b> use the tabs to switch between your own case, the group walkthrough (Tessa, with an answer key), and the 9 practice scenarios. Each tab keeps its own answers until you close the page. The scenario facts stay in view above the narrative, and the cart shows where you are. When you finish, fill in the group worksheet, then use <b>Print or save as PDF</b> or <b>Save as Word</b> to bring your answers and discussion notes to the group debrief. When all 9 practice scenarios match the training answers, you earn a certificate of completion you can download or print. Need more than one sitting? Choose <b>Get my resume code</b> before you close the page, then <b>Enter a resume code</b> next time to pick up where you left off. The code covers the walkthrough and scenarios only, never the Work through a case tab.</li>
    </ol>
-   <p class="howto-warn"><strong>Nothing you enter is saved or sent.</strong> Close the page and it's gone. Don&rsquo;t enter names or case numbers.</p>
+   <p class="howto-warn"><strong>Nothing you enter is saved or sent.</strong> Close the page and it's gone. Don&#8217;t enter names or case numbers.</p>
   </section>
 
-  <div class="row viewbar" role="group" aria-label="View"><button type="button" class="btn" data-view="case" aria-pressed="true">Work through a case</button><button type="button" class="btn" data-view="all" aria-pressed="false">See all steps</button></div>
+  <section class="howto" aria-labelledby="resH">
+   <h2 id="resH">Resources</h2>
+   <ul class="reslist">
+    <li>Work requirements flowchart <span class="nd">[link to be added: your program&#8217;s work requirements flowchart or decision chart]</span></li>
+    <li>Medically frail exclusion form <span class="nd">[link to be added: your state&#8217;s medical frailty form (ND uses SFN 120)]</span>. Send it with the request for verification when &#8220;Disabled or not able to work due to special health needs&#8221; is pending.</li>
+    <li>Job aid <span class="nd">[link to be added: your eligibility system job aid for work requirements]</span>: how the system determines the status, and the steps for applications, reviews, and desk reviews.</li>
+    <li>Screen videos <span class="nd">[links to be added: videos for the work requirement screens in your eligibility system]</span></li>
+    <li>Screen help topics <span class="nd">[links to be added: help topics for entering exclusions and qualifying activities in your eligibility system]</span></li>
+    <li>Medicaid Work Requirements policy <span class="nd">[link to be added when the policy is published]</span></li>
+   </ul>
+  </section>
+
+  <div class="tabs" id="tabs" role="tablist" aria-label="Choose your own case or a practice scenario">
+</div>
+  <div id="certArea" aria-live="polite">
+</div>
   <div class="grid">
-    <main class="steps" id="steps"></main>
-    <aside class="notes" aria-live="polite">
+    <main class="steps" id="steps">
+</main>
+    <div class="notes-col"><div class="notes" role="complementary" aria-label="Narrative" aria-live="polite">
+      <div id="trackWrap">
+</div>
+      <div id="scenCard" hidden="hidden">
+</div>
       <h2>Narrative</h2>
-      <p class="hint">Updates as you answer. You can edit it before you copy it into the system narrative. Don&rsquo;t include names, case numbers, or other identifying information.</p>
-      <div id="lbChip"></div>
-      <textarea id="notesOut" aria-label="Narrative (you can edit this)" spellcheck="true"></textarea>
-      <div class="editnote" id="editNote" hidden>You edited the narrative. New steps will still be added at the end, but changes to earlier answers won&rsquo;t update what&rsquo;s already there. <button type="button" class="linkbtn" id="regenBtn">Rebuild from my answers</button> (replaces your edits)</div>
-      <div class="row"><button class="btn primary" id="copyBtn" type="button">Copy narrative</button><button class="btn reset" id="resetBtn" type="button">&#8634; Start over (new case)</button></div>
-      <div class="status" id="copyStatus"></div>
-    </aside>
+      <p class="hint">Updates as you answer. You can edit it before you copy it into the system narrative. Don&#8217;t include names, case numbers, or other identifying information.</p>
+      <div id="lbChip">
+</div>
+      <textarea id="notesOut" aria-label="Narrative (you can edit this)" spellcheck="true">Choose application or review to start.</textarea>
+      <div class="editnote" id="editNote" hidden="hidden">You edited the narrative. New steps will still be added at the end, but changes to earlier answers won&#8217;t update what&#8217;s already there. <button type="button" class="linkbtn" id="regenBtn">Rebuild from my answers</button> (replaces your edits)</div>
+      <div class="row"><button class="btn primary" id="copyBtn" type="button">Copy narrative</button></div>
+      <div class="status" id="copyStatus">
+</div>
+    </div></div>
+    <div id="extra">
+</div>
   </div>
+  <div class="row endrow"><button class="btn reset" id="resetBtn" type="button">&#8634; Start over (new case)</button></div>
 </div>
 
-<script>
+</div>
+<script type="text/javascript">
+/*<![CDATA[*/
 const EXCL=[
  ['aian','American Indian/Alaska Native (enrolled member of a federally recognized tribe)'],
  ['vet','Veteran with 100% disability'],
@@ -230,42 +393,54 @@ const EXCL=[
 const EXC=[
  ['u19','Under age 19'],
  ['medicare','Entitled/enrolled in Medicare Part A or B'],
- ['othermed','Eligible under another Medicaid coverage'],
+ ['othermed','Eligible under another Medicaid coverage','For example: Pregnant Women coverage, including the 12 months of postpartum coverage; ACA Parent/Caretaker; or ABD or SSI coverage.'],
  ['jail','Was in jail or prison at any time in the 4 months before the application or review month (for example: applied in June &rarr; check February through May)'],
  ['pastexcl','Any List 1 exclusion that was true for all or part of the lookback period']];
 const SOURCES=['','Client Statement','Collateral Contact','Hard Copy','Interface','Pending'];
 const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
 
-function blank(){return{rfv:{2:'',3:'',4:''},rfvDate:{2:'',3:'',4:''},tried:[],src:{},type:'',rvKind:'',lastCert:'',manual:false,pastWhich:[],appMonth:'',renewMonth:'',certStart:'',certEnd:'',s1:'',excl:[],exclNone:false,exclSrc:'',exc:[],excNone:false,excSrc:'',
- h:{work:'',prog:'',edu:'',comm:''},inc:'',seasonal:false,sm:['','','','','',''],incOk:false,hrsOk:false,school:false,wrNone:false,wrSrc:'',noticeDate:'',s5:'',notes:{}};}
+function blank(){return{rfv:{2:'',3:'',4:''},rfvDate:{2:'',3:'',4:''},tried:[],src:{},type:'',rvKind:'',reviewMonth:'',deskMonth:'',certLen:'',manual:false,pastWhich:[],appMonth:'',renewMonth:'',certStart:'',certEnd:'',s1:'',excl:[],exclNone:false,exclSrc:'',exc:[],excNone:false,excSrc:'',
+ h:{work:'',prog:'',edu:'',comm:''},inc:'',seasonal:false,sm:['','','','','',''],incOk:false,hrsOk:false,school:false,eduMode:'hours',cred:'',wrNone:false,wrSrc:'',noticeDate:'',s5:'',notes:{}};}
 function example(){const s=blank();Object.assign(s,{type:'renewal',lastApproved:'2026-06',renewDue:'2026-12',renewMonth:'2026-08',s1:'yes',exclNone:true,exclSrc:'Data match (ex parte)',excNone:true,excSrc:'Data match (ex parte)',
  h:{work:'60',prog:'',edu:'',comm:'24'},wrSrc:'Proof the person sent'});s.notes={4:'Pay stubs and food pantry volunteer log, both for August.'};return s;}
 let S=blank(), isExample=false;
 
 const fmtMonth=v=>{if(!v)return'';const[y,m]=v.split('-').map(Number);return MONTHS[m-1]+' '+y;};
 const prevMonth=v=>{if(!v)return'';let[y,m]=v.split('-').map(Number);m-=1;if(m===0){m=12;y-=1;}return y+'-'+String(m).padStart(2,'0');};
-const RV6='2027-01';
-function rvLen(){return S.lastCert&&S.lastCert>=RV6?6:12;}
-function rvManual(){return S.rvKind==='desk'||S.manual;}
+
+function rvLen(){return S.certLen==='12'?12:6;}
+function rvManual(){return S.rvKind==='regular'&&S.manual;}
 function span(a,n){const out=[];let[y,m]=a.split('-').map(Number);for(let g=0;g<n;g++){out.push(y+'-'+String(m).padStart(2,'0'));m++;if(m>12){m=1;y++;}}return out;}
 function win(){if(S.type!=='review'||!S.rvKind)return[];
+ if(S.rvKind==='desk')return S.deskMonth?[prevMonth(S.deskMonth)]:[];
  if(rvManual()){if(!S.certStart||!S.certEnd)return[];const out=[];let[y,m]=S.certStart.split('-').map(Number);const[ey,em]=S.certEnd.split('-').map(Number);let g=0;while((y<ey||(y===ey&&m<=em))&&g<36){out.push(y+'-'+String(m).padStart(2,'0'));m++;if(m>12){m=1;y++;}g++;}return out;}
- return S.lastCert?span(S.lastCert,rvLen()):[];}
-const exMonth=()=>S.type==='application'?'application month':'review month';
-const exMonthDate=()=>S.type==='application'?S.appMonth:'';
+ if(!S.reviewMonth||!S.certLen)return[];let st=S.reviewMonth;for(let i=0;i<rvLen();i++)st=prevMonth(st);return span(st,rvLen());}
+const exMonth=()=>S.type==='application'?'application month':S.rvKind==='desk'?'desk review month':'review month';
+const exMonthDate=()=>S.type==='application'?S.appMonth:S.type==='review'&&S.rvKind==='desk'?S.deskMonth:(S.type==='review'&&S.rvKind==='regular'&&!S.manual?S.reviewMonth:'');
 const lastDay=v=>{const[y,m]=v.split('-').map(Number);return new Date(y,m,0).getDate();};
 function lookback(){if(S.type==='application')return S.appMonth?fmtMonth(prevMonth(S.appMonth)):'';if(S.type==='review')return S.renewMonth?fmtMonth(S.renewMonth):'';return'';}
 const num=v=>{const n=parseFloat(v);return isNaN(n)?0:n;};
-const hoursTotal=()=>num(S.h.work)+num(S.h.prog)+num(S.h.edu)+num(S.h.comm);
+const CRED=12.99; /* less than half-time: 1 semester credit hour = 3 hours a week x 4.33 weeks = 12.99 hours a month */
+const r2=x=>Math.round(x*100)/100;
+const eduHrs=()=>S.eduMode==='credits'?r2(num(S.cred)*CRED):num(S.h.edu);
+const hoursTotal=()=>r2(num(S.h.work)+num(S.h.prog)+eduHrs()+num(S.h.comm));
+const fmtHrs=x=>String(r2(x));
+const money=x=>'$'+num(x).toLocaleString(undefined,{maximumFractionDigits:2});
+/* seasonal worker: the 6 months ending with the lookback month (for an application, the 6 months before the application month) */
+const seasMonths=()=>{const lm=S.type==='application'?(S.appMonth?prevMonth(S.appMonth):''):S.renewMonth;if(!lm)return null;const out=[];let v=lm;for(let i=0;i<6;i++){out.unshift(v);v=prevMonth(v);}return out;};
+const seasTotal=()=>S.sm.reduce((a,x)=>a+num(x),0);
+const seasDetail=()=>{const ms=seasMonths();const parts=S.sm.map((x,i)=>(ms?fmtMonth(ms[i]).split(' ')[0]:'Month '+(i+1))+' '+(x===''?'not entered':money(x)));return money(seasTotal())+' total \u00f7 6 months'+(ms?', '+fmtMonth(ms[0])+' through '+fmtMonth(ms[5]):'')+': '+parts.join(', ');};
+const eduDetail=()=>S.eduMode==='credits'?'education '+fmtHrs(eduHrs())+' ('+S.cred+' credit hour'+(num(S.cred)===1?'':'s')+' \u00d7 12.99, enrolled less than half-time)':'education or training '+fmtHrs(num(S.h.edu));
+const hbList=()=>[['work','work'],['prog','work program'],['edu',''],['comm','community service']].filter(([k])=>k==='edu'?eduHrs()>0:num(S.h[k])>0).map(([k,l])=>k==='edu'?eduDetail():`${l} ${fmtHrs(num(S.h[k]))}`);
 function seasAvg(){const v=S.sm.filter(x=>x!=='').map(num);return v.length===6?Math.round(v.reduce((a,b)=>a+b,0)/6):null;}
 function incCalc(){return S.seasonal?(seasAvg()!==null&&seasAvg()>=580):num(S.inc)>=580;}
 const incEntered=()=>S.seasonal?S.sm.some(x=>x!==''):S.inc!=='';
-const hrsEntered=()=>Object.values(S.h).some(v=>v!=='');
+const hrsEntered=()=>['work','prog','comm'].some(k=>S.h[k]!=='')||(S.eduMode==='credits'?S.cred!=='':S.h.edu!=='');
 function incMet(){return incEntered()?incCalc():S.incOk;}
 function hrsMet(){return hrsEntered()?hoursTotal()>=80:S.hrsOk;}
 function metKeys(){const r=[];if(incMet())r.push('wr-inc');if(S.school)r.push('wr-school');if(hrsMet())r.push('wr-hrs');return r;}
 function wrMet(){const r=[];if(hrsMet())r.push(hoursTotal()>=80?'80 hours combined ('+hoursTotal()+' hours)':'80 hours combined (confirmed)');
- if(incMet())r.push(!incCalc()?'$580 or more monthly ACA household income (confirmed)':(S.seasonal?'Seasonal worker: average monthly household income $'+seasAvg().toLocaleString():'Monthly ACA household income $'+num(S.inc).toLocaleString()));
+ if(incMet())r.push(!incCalc()?'$580 or more monthly ACA household income (confirmed)':(S.seasonal?'Seasonal worker: average monthly household income $'+seasAvg().toLocaleString()+' ('+seasDetail()+')':'Monthly ACA household income $'+num(S.inc).toLocaleString()));
  if(S.school)r.push('Enrolled in school at least half-time');return r;}
 
 const exclKeys=()=>S.excl.map(k=>'excl-'+k);
@@ -314,24 +489,27 @@ function monthSummary(){const o=outcome();
 function switchMonth(v){let sw=false;
  if(S.renewMonth&&v!==S.renewMonth&&(S.exc.length||S.excNone||S.wrNone||wrMet().length)){
   S.tried=S.tried.filter(t=>t.m!==S.renewMonth);S.tried.push({m:S.renewMonth,r:monthSummary(),n:LASTP.filter(x=>/^(s3|s4|rfv3|rfv4)/.test(x.k)).map(x=>x.t).join(' ')});
-  Object.assign(S,{exc:[],excNone:false,pastWhich:[],h:{work:'',prog:'',edu:'',comm:''},inc:'',seasonal:false,sm:['','','','','',''],incOk:false,hrsOk:false,school:false,wrNone:false,noticeDate:'',s5:''});S.rfv[3]='';S.rfv[4]='';S.rfvDate[3]='';S.rfvDate[4]='';
+  Object.assign(S,{exc:[],excNone:false,pastWhich:[],h:{work:'',prog:'',edu:'',comm:''},inc:'',seasonal:false,sm:['','','','','',''],incOk:false,hrsOk:false,school:false,eduMode:'hours',cred:'',wrNone:false,noticeDate:'',s5:''});S.rfv[3]='';S.rfv[4]='';S.rfvDate[3]='';S.rfvDate[4]='';
   Object.keys(S.src).forEach(k=>{if(/^(exc-|pw-|wr-|wrNone)/.test(k))delete S.src[k];});
   ['n3','n4','n5',3,4,5].forEach(k=>{if(S.notes)delete S.notes[k];});sw=true;}
  S.renewMonth=v;return sw;}
 const fmtDay=v=>{const[y,m,d]=v.split('-').map(Number);return MONTHS[m-1]+' '+d+', '+y;};
 const addDays=(v,n)=>{const[y,m,d]=v.split('-').map(Number);const t=new Date(Date.UTC(y,m-1,d+n));return t.toISOString().slice(0,10);};
-const days=()=>S.type==='review'?30:35;const notice=()=>S.type==='review'?'RFV notice':'RFV-noncompliance notice';
-const DAYNOTE=``;
+
+const isRv=()=>S.type==='review'; /* regular and desk reviews follow the same rules */
+const NOTICE=()=>isRv()?'RFV notice':'RFV Non-Compliance Notice';
+const NDAYS=()=>isRv()?30:35;
+const DAYNOTE_F=()=>isRv()?`<p class="hint" style="margin:0">At review, the non-compliance notice was already mailed with the pre-populated review form, so it won&rsquo;t be sent again. Send an RFV; the person has 30 days to verify.</p>`:`<p class="hint" style="margin:0">The person has 30 days from the date they receive the notice to verify. 5 days are added for mailing, for a total of 35 days from the date the notice is sent.</p>`;
 const RES={
- notsub1:['r-notsub','Person is NOT subject to Medicaid work requirements','Not in Medicaid Expansion (ages 19 to 64). No further steps.'],
+ notsub1:['r-notsub','Person is NOT subject to Medicaid work requirements','Not on Medicaid Expansion (ages 19 to 64). No further steps.'],
  notsub2:['r-notsub','Person is NOT subject to Medicaid work requirements','An exclusion is true for the application or review month. No further steps.'],
  notsub5:['r-notsub','Person is NOT subject to Medicaid work requirements','The exclusion was verified. No further steps.'],
  deemed:['r-ok','Person is deemed compliant with work requirements','A mandatory exception was true in the lookback period. No verification of activities needed.'],
  deemed5:['r-ok','Person is deemed compliant with work requirements','The exception was verified. No further steps.'],
- pendX:['r-warn','Needs verification','Verification is pending. Go to Step 5.'],
+ pendX:['r-warn','Needs verification','Verification is pending. Send an %N% (Step 5).'],
  meets:['r-ok','Person meets the work requirements','At least one requirement was met in the lookback period.'],
  meets5:['r-ok','Person meets the work requirements','Verification received, and the person met a requirement.'],
- unmet4:['r-bad','Person did not meet a work requirement in this lookback month','Verification shows the person did not meet a requirement. For reviews, you can check another month in the lookback period. <span class="nd">[ND to confirm the next step: is a noncompliance notice still needed?]</span>'],
+ unmet4:['r-bad','Person did not meet a work requirement in this lookback month','Verification shows the person did not meet a requirement. For reviews, you can check another month in the lookback period. <span class="nd">[ND to confirm the next step: is an RFV Non-Compliance Notice still needed?]</span>'],
  noteligible:['r-bad','Person does not meet the work requirements','Deny or end coverage, with appeal rights.']};
 
 const THISYEAR=new Date().getFullYear();
@@ -342,17 +520,8 @@ const badge=(met,detail,goal)=>met?`<span class="badge yes">&#10003; Meets${deta
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const policy=(items,topic,tbl,done)=>{const ready=tbl||done;return`<details class="policy"><summary>Policy details for this step: ${topic}${ready?'':' <span class="nd">(to be added)</span>'}</summary>${ready?'':'<p class="nd pnote">[Policy details and manual references (with links) to be added. Examples of what could go here:]</p>'}${items.length?`<ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul>`:''}${tbl||''}</details>`;};
 const ptable=(heads,rows)=>`<div class="ptwrap"><table class="ptable"><thead><tr>${heads.map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${c}</td>`:`<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-const LINK=t=>t;
-const T_EXCL=ptable(['Exclusion','Definition','How to verify','Resources'],[
- ['American Indians and Alaska Natives','Indians, Urban Indians, California Indians, and other Indians who are eligible for Indian Health Services as determined by the HHS Secretary&rsquo;s regulations.','Information from the application, tribal enrollment number, or a letter from the person&rsquo;s tribe.',''],
- ['Parent, guardian, caretaker relative, or family caregiver of a child under 14 or a disabled person','<p><b>Family caregiver:</b> Adult family member or other person who has a significant relationship with, and who provides a broad range of assistance to, an individual with a chronic or other health condition, disability, or functional limitation.</p><p><b>Guardian:</b> Adult appointed by a court to care for and make personal decisions on behalf of a person who cannot care for themselves.</p><p><b>Parent/caretaker relative:</b> Parent or other relative primarily responsible for a dependent child.</p><p>A parent, guardian, or caretaker relative is exempt from the requirements if there is a child under age 14 living in their home. Multiple adults can use this exclusion if it applies.</p>','<p>Three pathways to family caregiver:</p><ol><li>The person resides with a dependent child or disabled person and provides assistance on a regular basis.</li><li>The person is a relative of a dependent child or disabled individual and provides assistance on a regular basis but does not live with the person they&rsquo;re caring for.</li><li>The person does not reside with and is not a relative of the dependent child or disabled person. They need to provide a written statement or schedule showing that they provide at least 80 hours of care a month.</li></ol>',''],
- ['In foster care at age 18 and now younger than 26','If a person was previously in foster care and is under the age of 26, they should be eligible for COE M091 and do not need to meet work requirements.','Information from the application, available from the state eligibility system or the foster care agency. For out of state placements: a letter from the child welfare agency or court documents from the other state.',LINK('Assigning Category of Eligibility')],
- ['Veteran with a total (100%) disability rating','A veteran with a disability rated as total under 38 U.S.C. &sect; 1155 (Authority for schedule for rating disabilities) is a veteran whose service-connected disability or combination of disabilities is evaluated by the Department of Veterans Affairs (VA) as 100% disabling.','Letter from Veteran Affairs stating client&rsquo;s disability rating. Download this letter from VA.gov.',LINK('Veterans Affairs')],
- ['Disabled or not able to work due to special health needs','This includes people who are blind or who have a substance or alcohol use disorder, a disabling mental disorder, or a physical or intellectual disability that significantly impairs their ability to perform one or more activities of daily living. This definition also includes people with serious or complex medical conditions. The person&rsquo;s disability must impair their ability to work, volunteer, or go to school.','Potential claims data and medical records. The SFN 120, linked under resources, is the Medically Frail Exclusion form. Send completed SFN 120 forms to the medical frailty team for review.',LINK('SFN 120')],
- ['Compliant with TANF work requirements or members of households that receive SNAP benefits who are not exempt from SNAP work requirements','A person who is currently receiving TANF or SNAP benefits.','Review SPACES eligibility and SNAP/TANF compliance; status should be system automated.',''],
- ['Participating in a drug or alcohol treatment program','A person who is a resident of a qualifying facility for the purpose of regular participation in a treatment program.','Letter from facility stating recipient&rsquo;s participation.',LINK('Acceptable programs')],
- ['An inmate at a jail or prison','A person who is an inmate at a jail or prison. <span class="nd">[Note: the federal rule also has a List 2 exception for people released from jail or prison in the past 3 months.]</span>','Interface or third party contact from institution.',''],
- ['Pregnant or entitled to postpartum medical assistance','A person who states they are pregnant or receiving their 12 months of postpartum MA coverage. Most applicants should have MA PW and not have to follow WR because they are not part of the Expansion group.','Self-attestation/information from the application or review, or letter from medical provider.','']]);
+const LINK=t=>`${t} <span class="nd">[link to be added]</span>`;
+const SFNA=t=>`${t} <span class="nd">[link to be added: your medical frailty form]</span>`;
 const T_EXC=ptable(['Expansion exception','Definition','How to verify'],[
  ['Under the age of 19','Person is under the age of 19','Date of birth'],
  ['Entitled to or enrolled in Medicare','Medicare Part A and/or Part B','Interface'],
@@ -369,39 +538,43 @@ const T_WR=ptable(['Expansion work requirement','Definition','How to verify'],[
 const lookBox=()=>{const lb=lookback();return`<div><span class="chip">Lookback period: ${lb?esc(lb):'<span class="chipnone">choose it in Start</span>'}</span></div>`;};
 const srcRow=key=>`<div class="srcrow"><label for="src_${key}">How do you know?<select id="src_${key}" data-src="${key}">${SOURCES.map(o=>`<option ${o===(S.src[key]||'')?'selected':''} value="${esc(o)}">${o||'Choose one'}</option>`).join('')}</select></label></div>`;
 const srcNote='';
-const SNAPTIP=`<div class="tip"><b>Different from SNAP:</b> These exclusions may not be the same as SNAP exemptions. If the person has also applied for SNAP, <a href="https://www.nd.gov/dhs/policymanuals/SNAP/SNAP.htm#301%20Work%20Registration%20Overview.htm?TocPath=300%2520Work%2520Registration%257C_____1" target="_blank" rel="noopener">review the SNAP work requirement policy</a>.</div>`;
+const SNAPTIP=`<div class="tip"><b>Different from SNAP:</b> These exclusions may not be the same as SNAP exemptions. If the person has also applied for SNAP, review the SNAP work requirement policy <span class="nd">[link to be added: your SNAP work requirement policy]</span>.</div>`;
+const TANFTIP=`<div class="tip"><b>TANF and SNAP:</b> Complying with TANF work requirements, or being in a SNAP household subject to SNAP work requirements, does not exempt the person from the Medicaid work requirements until that program has been independently authorized. Once it is authorized, enter the case again using the <b>Continue Previously Selected Case</b> action to apply the Medicaid exemption, as policy requires.</div>`;
+const TANFIN=`<p class="tip tip-in">Only after TANF or SNAP has been independently authorized. Then use <b>Continue Previously Selected Case</b> to apply the Medicaid exemption.</p>`;
+const COVTIP=`<div class="tip"><b>Don&rsquo;t miss: another coverage group.</b> If the person was open in, or eligible for, another Medicaid coverage group at any time in the lookback period, check &ldquo;Eligible under another Medicaid coverage.&rdquo; Look at the case history in SPACES or MMIS. A common one is Pregnant Women postpartum coverage: for example, the 12 months of postpartum coverage are ending and the person is moving to Adult Expansion. Other examples: ACA Parent/Caretaker, or ABD or SSI coverage.</div>`;
 const srcSel=(id,val)=>`<label class="f" for="${id}">How do you know?<select id="${id}" data-k="${id}">${SOURCES.map(o=>`<option ${o===val?'selected':''} value="${esc(o)}">${o||'Choose one'}</option>`).join('')}</select><span class="nd" style="font-size:.8rem">[ND to review/revise the options.]</span></label>`;
-const noteBox=(n)=>`<label class="f" for="note${n}">Your notes for this step (added to the narrative on the right)<textarea id="note${n}" data-note="${n}" placeholder="Optional. Don&rsquo;t include names, case numbers, or other identifying information.">${esc(S.notes[n]||'')}</textarea></label>`;
+const noteBox=(n)=>`<label class="f" for="note${n}">Your notes for this step (added to the narrative on the right)<textarea id="note${n}" data-note="${n}" placeholder="Optional. Don&rsquo;t include names, case numbers, or other identifying information.">${esc(S.notes[n]||'')}</textarea></label>${discBox(n)}`;
 const step=(n,label,q,body)=>{const m=body.match(/<details class="policy">[\s\S]*?<\/details>/);const pol=m?m[0]:'';if(m)body=body.replace(pol,'');return`<section class="step" aria-labelledby="h${n}"><div class="step-h"><span class="n">${label}</span><h2 id="h${n}">${q}</h2></div>${pol?`<div class="step-p">${pol}</div>`:''}<div class="step-b">${body}</div></section>`;};
 
-const POL={start:()=>policy(['Application: the lookback period is the calendar month before they applied. Example: if they applied on July 4 or July 28, the lookback period is June 1&ndash;30.','Review: any one calendar month since the person was last certified. That&rsquo;s 6 months if they were certified on or after January 1, 2027, and 12 months if they were certified before.','If the person meets an exclusion, exception, or requirement for even one day of a month, it counts for that month.'],'Lookback period','',true),s1:()=>policy(['ACA Adult Expansion covers adults 19 to 64 who are not pregnant and not entitled to or enrolled in Medicare.','ACA Adult 19&ndash;20 is part of Expansion.'],'Medicaid Expansion','',true),s2:()=>policy([],'Exclusions',T_EXCL),s3:()=>policy(['Exceptions are checked for the lookback period, not the application or review month. Example: a person who was 18 in the lookback month counts, even if they are 19 now.'],'Mandatory exceptions',T_EXC),s4:()=>policy(['80 hours: any mix of work, community service, work program, and education.'],'Work requirements',T_INC+T_WR),s5:()=>policy(['The person has 35 days at application, or 30 days at review, to show they met a requirement or have an exception. <span class="nd">[ND Policy to check.]</span>','If they don’t: deny the application, or end coverage at the end of the month after those days.'],'Noncompliance and verification','',true)};
+const POL={start:()=>policy(['Medicaid Work Requirements policy: <span class="nd">[link to be added when the policy is published]</span>','Application: the lookback period is the calendar month before they applied. Example: if they applied on July 4 or July 28, the lookback period is June 1&ndash;30.','Review: any one calendar month of the prior certification period: the months before the review month. That&rsquo;s 6 months if they were certified on or after January 1, 2027, and 12 months if they were certified before. Example: an August 2027 review month with a 6-month certification period looks back at February through July 2027.','If the person meets an exclusion, exception, or requirement for even one day of a month, it counts for that month.','Exception: American Indians and Alaska Natives stay on 12-month reviews. They are not moved to 6-month reviews.','Best practice: When using a review lookback period (which can be any ONE month in the last review period), start with the most recent month and work your way backward.','Desk review: desk reviews follow the same rules as other reviews. The lookback period is the calendar month before the desk review month.'],'Lookback period','',true),s1:()=>policy(['ACA Adult Expansion covers adults 19 to 64 who are not pregnant and not entitled to or enrolled in Medicare.','ACA Adult 19&ndash;20 is part of Expansion.'],'Medicaid Expansion','',true),s2:()=>'',s3:()=>policy(['Exceptions are checked for the lookback period, not the application or review month. Example: a person who was 18 in the lookback month counts, even if they are 19 now.'],'Mandatory exceptions',T_EXC),s4:()=>policy(['80 hours: any mix of work, community service, work program, and education.','Enrolled at least half-time (higher education, career and technical education, high school, or GED) meets the Student Test. During a vacation or break, use the enrollment status from before the break.','Enrolled less than half-time: the hours count toward the 80 hours. When credit hours are used, one semester credit hour equals 3 hours of student work a week: 3 hours &#215; 4.33 weeks = 12.99 hours a month (12.99 &#215; the number of credits). When credit hours are not used, count the actual hours in class and educational activities.','Seasonal worker: an average of $580 or more a month over the 6 months before the application month meets the Income Test. Example: applied in February, so use August through January.'],'Work requirements',T_INC+T_WR),s5:()=>policy(['Application: send an RFV Non-Compliance Notice when the person states they are excluded from, or meet, the work requirements, but you are unable to verify it. The person has 30 days from the date they receive the notice to verify. 5 days are added for mailing, for a total of 35 days from the date the notice is sent.','Review: the non-compliance notice was already mailed with the pre-populated review form, so it won&rsquo;t be sent again. Send an RFV; the person has 30 days to verify, and keeps coverage during the 30 days.','If the person does not provide proof in time, advance notice is required to close their Medicaid coverage. At application, deny the application, with appeal rights.','For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also send Form '+SFNA('SFN 120')+' for a medical frailty decision.'],'RFV and verification','',true)};
 let VIEW='case';
 function overview(){let h='';const ul=a=>`<ul class="ovlist">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;const go=t=>`<p class="ovgo">${t}</p>`;
- h+=step(0,'Start','Is this an application or a review?',ul(['<b>Application (new applicant):</b> the lookback period is the calendar month before they applied.','<b>Review (existing member):</b> any one calendar month since the person was last certified (6 months if certified on or after January 1, 2027; 12 months if before).','<b>Desk review (acting on a change):</b> the worker enters the lookback months.'])+POL.start());
- h+=step(1,'Step 1','Is the person in Medicaid Expansion, ages 19 to 64, or likely to qualify?',go('<b>Yes</b> (in Expansion, includes ACA Adult 19&ndash;20): go to Step 2.')+go('<b>No</b> (not in Expansion, for example pregnant or on Medicare): not subject to work requirements. No further steps.')+POL.s1());
- h+=step(2,'Step 2','Is any exclusion true for the application or review month? (List 1)',SNAPTIP+ul(EXCL.map(e=>e[1]))+go('<b>If any are true:</b> not subject to work requirements. <b>If none:</b> go to Step 3.')+POL.s2());
- h+=step(3,'Step 3','Was any mandatory exception true in the lookback period? (List 2)',ul(EXC.map(e=>e[0]==='pastexcl'?e[1]+', even if it&rsquo;s no longer true':e[1]))+go('<b>If any were true:</b> deemed compliant. <b>If none:</b> go to Step 4.')+POL.s3());
+ h+=step(0,'Start','Is this an application or a review?',ul(['<b>Application (new applicant):</b> the lookback period is the calendar month before they applied.','<b>Review (existing member):</b> any one calendar month of the prior certification period: the months before the review month (6 months if certified on or after January 1, 2027; 12 months if before, and always 12 months for American Indians and Alaska Natives). Example: August 2027 review month, 6-month period: February through July 2027.','<b>Desk review (acting on a change):</b> a change that moves the person into a different coverage group. Start it in SPACES with <b>Initiate Review</b> (Case Change is not enough). Desk reviews follow the same rules as other reviews. The lookback period is the calendar month before the desk review month.'])+POL.start());
+ h+=step(1,'Step 1','Is the person on Medicaid Expansion, ages 19 to 64, or likely to qualify?',go('<b>Yes</b> (on Expansion, includes ACA Adult 19&ndash;20): go to Step 2.')+go('<b>No</b> (not on Expansion, for example pregnant or on Medicare): not subject to work requirements. No further steps.')+POL.s1());
+ h+=step(2,'Step 2','Is any exclusion true for the application or review month? (List 1)',SNAPTIP+TANFTIP+ul(EXCL.map(e=>e[1]))+go('<b>If any are true:</b> not subject to work requirements. <b>If none:</b> go to Step 3.')+POL.s2());
+ h+=step(3,'Step 3','Was any mandatory exception true in the lookback period? (List 2)',COVTIP+ul(EXC.map(e=>e[0]==='pastexcl'?e[1]+', even if it&rsquo;s no longer true':e[1]))+go('<b>If any were true:</b> deemed compliant. <b>If none:</b> go to Step 4.')+POL.s3());
  h+=step(4,'Step 4','Did the person meet ONE of these requirements in the lookback period?',ul(['<b>Income Test:</b> $580 or more monthly ACA household countable income (seasonal workers: average of $580 a month over the last 6 months)','<b>Student Test:</b> enrolled in school at least half-time','<b>80-Hour Test:</b> 80 hours combined (work, work program, education or training, community service)'])+go('<b>If one is met:</b> meets work requirements. <b>If none are met:</b> the person does not meet work requirements. <b>If verification is pending:</b> go to Step 5.')+POL.s4());
- h+=step(5,'Step 5','Send an RFV-noncompliance notice (application) or RFV notice (review). Was verification received in time?',go('Use this step when verification is <b>pending</b> for an exclusion (Step 2), an exception (Step 3), or a work requirement (Step 4). For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form SFN 120.')+DAYNOTE+go('<b>Verification received, MET:</b> the exclusion or exception applies, or the person meets work requirements.')+go('<b>Verification received, UNMET:</b> for Steps 2 and 3, continue to the next step. For Step 4, deny or end coverage, with appeal rights.')+go('<b>No response:</b> deny the application or end coverage, with appeal rights.')+POL.s5());
+ h+=step(5,'Step 5',S.type?`Send an ${NOTICE()}. Was verification received within ${NDAYS()} days?`:'Send an RFV Non-Compliance Notice (application) or RFV notice (review). Was verification received within 35 or 30 days?',go('Use this step when verification is <b>pending</b> for an exclusion (Step 2), an exception (Step 3), or a work requirement (Step 4). For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form '+SFNA('SFN 120')+'.')+(S.type?DAYNOTE_F():`<p class="hint" style="margin:0"><b>Application:</b> send an RFV Non-Compliance Notice; 30 days from the date the person receives it, plus 5 days for mailing, for 35 days in all. <b>Review:</b> the non-compliance notice was already mailed with the pre-populated review form, so send an RFV; the person has 30 days.</p>`)+go('<b>Verification received, MET:</b> the exclusion or exception applies, or the person meets work requirements.')+go('<b>Verification received, UNMET:</b> for Steps 2 and 3, continue to the next step. For Step 4, deny or end coverage, with appeal rights.')+go('<b>No response:</b> deny the application or end coverage, with appeal rights.')+POL.s5());
  return h;}
 function render(){
- document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===VIEW)));
- document.querySelector('.grid').classList.toggle('allview',VIEW==='all');
- if(VIEW==='all'){document.getElementById('steps').innerHTML=overview();document.querySelectorAll('#steps details.policy').forEach(d=>d.open=false);return;}
- const o=outcome(); let h='';
+ document.querySelectorAll('#ndwr [data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===VIEW)));
+ document.querySelector('#ndwr .grid').classList.toggle('allview',VIEW==='all');
+ if(VIEW==='all'){document.getElementById('steps').innerHTML=overview();document.querySelectorAll('#steps details.policy').forEach(d=>d.open=false);renderTabs();return;}
+ if(S.type==='review'&&!S.renewMonth){const W0=win();if(W0.length)S.renewMonth=W0[W0.length-1];}
+ const o=outcome(); let h=isScen()?`<div class="scen-inline">${cardHTML(true)}</div>`:'';
  const inl=n=>{
-  if(o.res==='pendX'&&n===o.pendFrom)return`<div class="result inline r-warn" role="status"><p><b>&rarr; Needs verification.</b> Send an ${notice()}. Go to Step 5 below.</p></div>`;
+  if(o.res==='pendX'&&n===o.pendFrom)return`<div class="result inline r-warn" role="status"><p><b>&rarr; Needs verification.</b> Send an ${NOTICE()}. Go to Step 5 below.</p></div>`;
   if(o.stop!==n)return'';
-  if(o.res&&o.res!=='pendX'){const[c,t,d]=RES[o.res];return`<div class="result inline ${c}" role="status"><p><b>&rarr; ${t}.</b> ${d}</p><p class="small">${o.res==='noteligible'||o.res==='unmet4'||d.includes('No further steps')?'':'No more steps. '}Complete the &ldquo;How do you know?&rdquo; and &ldquo;Your notes&rdquo; sections for this step, then copy the narrative.</p></div>`;}
+  if(o.res&&o.res!=='pendX'){const[c,t,d0]=RES[o.res];const d=d0.replace('%N%',NOTICE());return`<div class="result inline ${c}" role="status"><p><b>&rarr; ${t}.</b> ${d}</p><p class="small">${o.res==='noteligible'||o.res==='unmet4'||d.includes('No further steps')?'':'No more steps. '}Complete the &ldquo;How do you know?&rdquo; and &ldquo;Your notes&rdquo; sections for this step, then copy the narrative.</p></div>`;}
   return'';};
  const rfvCard=st=>{const r=S.rfv[st],dt=S.rfvDate[st],last=st===o.rfv[o.rfv.length-1];
   const frail=(st===2&&S.excl.includes('frail'))||(st===3&&S.pastWhich.includes('frail'));
   const what=st===2?'the exclusion':st===3?'the exception':'the work requirement';
-  return step('5-'+st,'Step 5',`Send an ${notice()}. Was verification received within ${days()} days?`,`
-   <p class="hint">Verification is pending for ${what}. ${S.type==='review'?'Send an RFV notice. The noncompliance notice was already mailed with the pre-populated review form, so it won&rsquo;t be sent again.':'Send an RFV-noncompliance notice. The system will automatically attach the noncompliance notice to the RFV.'}${frail?' <b>For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form SFN 120 for a medical frailty decision.</b>':''}</p>
-   ${DAYNOTE}
-   <label class="f" for="rfvDate${st}" style="max-width:220px">Verification request date (RFV sent)<input type="date" id="rfvDate${st}" data-rfvd="${st}" value="${esc(dt)}" min="2026-12-01" max="2035-12-31"></label>${dt?`<p class="hint">Due date (${days()} calendar days from the verification request date): <strong>${esc(fmtDay(addDays(dt,days())))}</strong></p>`:''}
-   <p class="hint">${S.type==='review'?`At review, the person keeps coverage during the ${days()} days.`:'At application, the person is not enrolled while they respond.'}</p>
+  return step('5-'+st,'Step 5',`Send an ${NOTICE()}. Was verification received within ${NDAYS()} days?`,`
+   <p class="hint">Verification is pending for ${what}. Send an ${NOTICE()}.${frail?' <b>For &ldquo;Disabled or not able to work due to special health needs,&rdquo; also attach Form '+SFNA('SFN 120')+' for a medical frailty decision.</b>':''}</p>
+   ${DAYNOTE_F()}
+   <label class="f" for="rfvDate${st}" style="max-width:220px">Date the ${NOTICE()} was sent<input type="date" id="rfvDate${st}" data-rfvd="${st}" value="${esc(dt)}" min="2026-12-01" max="2035-12-31"></label>${dt?`<p class="hint">Due date (${isRv()?'30 calendar days from the date the RFV was sent':'35 calendar days from the date the notice was sent: 30 days to respond plus 5 days for mailing'}): <strong>${esc(fmtDay(addDays(dt,NDAYS())))}</strong></p>`:''}
+   <p class="hint">${S.type==='review'?`At review, the person keeps coverage during the ${NDAYS()} days.`:'At application, the person is not enrolled while they respond.'}</p>
    <div class="row"><button type="button" class="btn" data-rfv="${st}:met" aria-pressed="${r==='met'}">Verification received <span class="btn-sub">MET</span></button><button type="button" class="btn" data-rfv="${st}:unmet" aria-pressed="${r==='unmet'}">Verification received <span class="btn-sub">UNMET</span></button><button type="button" class="btn" data-rfv="${st}:none" aria-pressed="${r==='none'}">No response</button></div>
    ${r==='unmet'&&st<4?`<div class="result inline r-warn" role="status"><p><b>&rarr; Not verified.</b> Continue to Step ${st+1}.</p></div>`:''}${last?inl(5):''}
    ${POL.s5()}
@@ -412,22 +585,25 @@ function render(){
   ${S.type==='application'?`<p class="sechead">Figure out the lookback period</p><label class="f" for="appMonth_m">Month they applied${mp("appMonth")}</label>${S.appMonth?`<div class="look"><b class="k">Lookback period</b><span class="m">${esc(lookback())}</span>, the calendar month before they applied. For example, if they applied on ${MONTHS[+S.appMonth.split('-')[1]-1]} 4 or ${MONTHS[+S.appMonth.split('-')[1]-1]} 28, the lookback period is ${MONTHS[+prevMonth(S.appMonth).split('-')[1]-1]} 1&ndash;${lastDay(prevMonth(S.appMonth))}.</div>`:''}`:''}
   ${S.type==='review'?`<div class="f"><span class="flabel">Type of review</span><div class="row"><button type="button" class="btn" data-rv="regular" aria-pressed="${S.rvKind==='regular'}">Regular review</button><button type="button" class="btn" data-rv="desk" aria-pressed="${S.rvKind==='desk'}">Desk review <span class="btn-sub">Acting on a change</span></button></div></div>
    ${S.rvKind==='regular'&&!S.manual?`
-    <p class="sechead">Figure out the lookback period</p><label class="f" for="lastCert_m">Month and year this person was last certified <span class="lbl-hint">Certified means approved for their current coverage period, at application or their last review.</span>${mp("lastCert")}</label>
+    <p class="sechead">Figure out the lookback period</p><label class="f" for="reviewMonth_m">Review month <span class="lbl-hint">The first month of the new certification period: the month the review decides coverage for. Example: for an August 2027 determination, choose August 2027.</span>${mp("reviewMonth")}</label>${S.reviewMonth?`<p class="hint"><b>Check:</b> the lookback period ends with ${esc(fmtMonth(prevMonth(S.reviewMonth)))}, the month before the ${esc(fmtMonth(S.reviewMonth))} review month.${S.certLen?` It starts with ${esc(fmtMonth(win()[0]))}.`:` Choose the length of the certification period below.`} If that isn&rsquo;t right, change the review month.</p>`:''}<div class="f"><span class="flabel">Length of the certification period that is ending</span><div class="row"><button type="button" class="btn" data-certlen="6" aria-pressed="${S.certLen==='6'}">6 months <span class="btn-sub">Certified on or after January 1, 2027 (not American Indian/Alaska Native)</span></button><button type="button" class="btn" data-certlen="12" aria-pressed="${S.certLen==='12'}">12 months <span class="btn-sub">Certified before January 1, 2027, or American Indian/Alaska Native</span></button></div></div>
     <button type="button" class="linkbtn" data-manual="1">Enter the lookback months manually instead</button>`:''}
-   ${rvManual()&&S.rvKind?`<p class="sechead">Choose the lookback period</p><p class="hint">${S.rvKind==='desk'?'For a desk review, enter the first and last month of the lookback period: from the month the person was last certified through the month before the change is acted on. This can be 1 to 11 months if certified before January 1, 2027, or 1 to 5 months if certified on or after.':'Enter the first and last month of the lookback period.'}</p>
+   ${S.rvKind==='desk'?`<p class="sechead">Figure out the lookback period</p><p class="hint">A desk review is a change that moves the person into a different coverage group. Start it in SPACES with <b>Initiate Review</b>; Case Change is not enough. Desk reviews follow the same rules as other reviews. The lookback period is the calendar month before the desk review month.</p><label class="f" for="deskMonth_m">Desk review month <span class="lbl-hint">The month you act on the change with Initiate Review.</span>${mp("deskMonth")}</label>${S.deskMonth?`<div class="look"><b class="k">Lookback period</b><span class="m">${esc(fmtMonth(prevMonth(S.deskMonth)))}</span>, the calendar month before the ${esc(fmtMonth(S.deskMonth))} desk review month.</div>`:''}`:''}
+   ${rvManual()&&S.rvKind?`<p class="sechead">Choose the lookback period</p><p class="hint">${S.rvKind==='desk'?'A desk review is a change that moves the person into a different coverage group. Start it in SPACES with <b>Initiate Review</b>; Case Change is not enough. For a desk review, enter the first and last month of the lookback period: from the month the person was last certified through the month before the change is acted on. This can be 1 to 11 months if certified before January 1, 2027, or 1 to 5 months if certified on or after.':'Enter the first and last month of the lookback period.'}</p>
     <div class="row" style="align-items:flex-start"><label class="f" for="certStart_m">First month of lookback period${mp("certStart")}</label><label class="f" for="certEnd_m">Last month of lookback period${mp("certEnd")}</label></div>
     ${S.rvKind==='regular'?`<button type="button" class="linkbtn" data-manual="0">Calculate the lookback months instead</button>`:''}
     ${!W.length&&S.certStart&&S.certEnd?`<p class="hint nd">The last month should be the same as or after the first month.</p>`:''}`:''}
-   ${W.length?`<div class="look"><b class="k">Months you can check</b><span class="m">${esc(fmtMonth(W[0]))} through ${esc(fmtMonth(W[W.length-1]))}</span> (${W.length} months${rvManual()?'':', because they were certified '+(rvLen()===6?'on or after':'before')+' January 1, 2027'}). Only one month needs to meet a requirement or exception.${rvManual()?'':`<p class="nd" style="margin:6px 0 0;font-weight:600">[ND to confirm: we&rsquo;re assuming the lookback months are the months since the person was last certified: 6 months if certified on or after January 1, 2027, and 12 months if certified before.]</p>`}</div>
+   ${W.length&&S.rvKind==='regular'?`<div class="look"><b class="k">Months you can check</b><span class="m">${esc(fmtMonth(W[0]))} through ${esc(fmtMonth(W[W.length-1]))}</span> (${rvManual()?W.length+' months':`the ${W.length} months before the ${esc(fmtMonth(S.reviewMonth))} review month`}). Only one month needs to meet a requirement or exception.${rvManual()?'':''}</div>
    <p class="hint">Do data checks before requesting verification.</p>
-   <label class="f" for="renewMonth">${S.tried.length?'Which month are you checking now?':'Which month are you checking first?'} <span class="lbl-hint">If the person doesn&rsquo;t meet a requirement or exception in this month, choose another month. Steps 3 and 4 will clear for the new month. This month&rsquo;s results stay in the narrative and show under &ldquo;Already checked.&rdquo;</span><select id="renewMonth" data-k="renewMonth"><option value="">Choose a month</option>${W.map(v=>{const t=S.tried.find(x=>x.m===v);return`<option value="${v}" ${v===S.renewMonth?'selected':''}>${fmtMonth(v)}${t&&v!==S.renewMonth?' (already checked)':''}</option>`;}).join('')}</select></label>
+   <div class="tip"><b>Best practice:</b> When using a review lookback period (which can be any ONE month in the last review period), start with the most recent month and work your way backward.</div>
+   <label class="f" for="renewMonth">${S.tried.length?'Which month are you checking now?':'Which month are you checking first?'} <span class="lbl-hint">The guide starts with the most recent month; choose another if you need to. If the person doesn&rsquo;t meet a requirement or exception in this month, choose another month. Steps 3 and 4 will clear for the new month. This month&rsquo;s results stay in the narrative and show under &ldquo;Already checked.&rdquo;</span><select id="renewMonth" data-k="renewMonth"><option value="">Choose a month</option>${W.slice().reverse().map(v=>{const t=S.tried.find(x=>x.m===v);return`<option value="${v}" ${v===S.renewMonth?'selected':''}>${fmtMonth(v)}${t&&v!==S.renewMonth?' (already checked)':''}</option>`;}).join('')}</select></label>
    ${['notsub1','notsub2'].includes(outcome().res)?`<p class="hint"><b>This person isn&rsquo;t subject to work requirements, so you don&rsquo;t need to check any lookback months.</b></p>`:''}
    ${S.tried.filter(t=>t.m!==S.renewMonth).length?`<div class="tried"><b>Already checked:</b><ul>${S.tried.filter(t=>t.m!==S.renewMonth).map(t=>`<li>${esc(fmtMonth(t.m))}: ${esc(t.r)}</li>`).join('')}</ul></div>`:''}`:''}`:''}
-  ${POL.start()}`);
+  ${POL.start()}
+  ${noteBox(0)}`);
  if(o.stop>=1){
-  h+=step(1,'Step 1','Is the person in Medicaid Expansion, ages 19 to 64, or likely to qualify?',`
+  h+=step(1,'Step 1','Is the person on Medicaid Expansion, ages 19 to 64, or likely to qualify?',`
    <p class="hint">Medicaid Expansion includes ACA Adult Expansion and ACA Adult 19&ndash;20.</p>
-   <div class="row"><button type="button" class="btn" data-s1="yes" aria-pressed="${S.s1==='yes'}">Yes <span class="btn-sub">In Expansion, 19 to 64<br>(includes ACA Adult 19&ndash;20)</span></button><button type="button" class="btn" data-s1="no" aria-pressed="${S.s1==='no'}">No <span class="btn-sub">Not in Expansion<br>(for example, pregnant or on Medicare)</span></button></div>${inl(1)}
+   <div class="row"><button type="button" class="btn" data-s1="yes" aria-pressed="${S.s1==='yes'}">Yes <span class="btn-sub">On Expansion, 19 to 64<br>(includes ACA Adult 19&ndash;20)</span></button><button type="button" class="btn" data-s1="no" aria-pressed="${S.s1==='no'}">No <span class="btn-sub">Not on Expansion<br>(for example, pregnant or on Medicare)</span></button></div>${inl(1)}
    ${POL.s1()}
    ${noteBox(1)}`);
  }
@@ -435,7 +611,8 @@ function render(){
   h+=step(2,'Step 2',`Is any exclusion true for the ${exMonth()}${exMonthDate()?' ('+esc(fmtMonth(exMonthDate()))+')':''}? (List 1)`,`
    <p class="hint">Check all that are true for the ${exMonth()}. If any are true, the person is not subject to work requirements.</p>
    ${SNAPTIP}
-   <div class="choices">${EXCL.map(([k,t,n])=>`<label class="choice"><input type="checkbox" data-excl="${k}" ${S.excl.includes(k)?'checked':''}><span>${t}${n?`<span class="nd cnote">${n}</span>`:''}</span></label>${S.excl.includes(k)?srcRow('excl-'+k):''}`).join('')}
+   ${TANFTIP}
+   <div class="choices">${EXCL.map(([k,t,n])=>`<label class="choice"><input type="checkbox" data-excl="${k}" ${S.excl.includes(k)?'checked':''}><span>${t}${n?`<span class="nd cnote">${n}</span>`:''}</span></label>${S.excl.includes(k)?srcRow('excl-'+k)+((k==='tanf'||k==='snap')?TANFIN:''):''}`).join('')}
    <label class="choice none"><input type="checkbox" id="exclNone" data-none="excl" ${S.exclNone?'checked':''}><span>None of these are true for the ${exMonth()}</span></label></div>${S.excl.length?srcNote:''}${inl(2)}
    <p class="hint">If any of these are true during the lookback period but not the ${exMonth()} (for example, postpartum coverage ended), check "None" here and mark it in Step 3 (List 2).</p>
    ${POL.s2()}
@@ -445,9 +622,10 @@ function render(){
  if(o.reach[3]){
   h+=step(3,'Step 3','Was any mandatory exception true in the lookback period? (List 2)',`
    ${lookBox()}
+   ${COVTIP}
    <p class="hint">Check all that were true during the lookback period. If any were true, the person is deemed compliant.</p>
-   <div class="choices">${EXC.map(([k,t,n])=>k==='pastexcl'?`<div class="subhead"><b>${t}${lookback()?' ('+esc(lookback())+')':''}</b>, even if it&rsquo;s no longer true. Check any that apply:</div><div class="subl">${EXCL.map(([k2,t2])=>`<label class="choice"><input type="checkbox" data-pw="${k2}" ${S.pastWhich.includes(k2)?'checked':''}><span>${t2}</span></label>${S.pastWhich.includes(k2)?srcRow('pw-'+k2):''}`).join('')}</div>`:`<label class="choice"><input type="checkbox" data-exc="${k}" ${S.exc.includes(k)?'checked':''}><span>${t}${n?`<span class="nd cnote">${n}</span>`:''}</span></label>${S.exc.includes(k)?srcRow('exc-'+k):''}`).join('')}
-   <label class="choice none"><input type="checkbox" id="excNone" data-none="exc" ${S.excNone?'checked':''}><span>None of these were true</span></label></div>${S.exc.length?srcNote:''}${inl(3)}
+   <div class="choices">${EXC.map(([k,t,n])=>k==='pastexcl'?`<div class="subhead"><b>${t}${lookback()?' ('+esc(lookback())+')':''}</b>, even if it&rsquo;s no longer true. Check any that apply:</div><div class="sub">${EXCL.map(([k2,t2])=>`<label class="choice"><input type="checkbox" data-pw="${k2}" ${S.pastWhich.includes(k2)?'checked':''}><span>${t2}</span></label>${S.pastWhich.includes(k2)?srcRow('pw-'+k2):''}`).join('')}</div>`:`<label class="choice"><input type="checkbox" data-exc="${k}" ${S.exc.includes(k)?'checked':''}><span>${t}${n?`<span class="cnote" style="color:var(--muted)">${n}</span>`:''}</span></label>${S.exc.includes(k)?srcRow('exc-'+k):''}`).join('')}
+   <label class="choice none"><input type="checkbox" id="excNone" data-none="exc" ${S.excNone?'checked':''}><span>None of these were true</span></label></div>${S.pastWhich.includes('preg')&&!S.exc.includes('othermed')?`<p class="tip">Postpartum coverage in the lookback period also means the person was eligible under another Medicaid coverage group (Pregnant Women). You can check &ldquo;Eligible under another Medicaid coverage&rdquo; too.</p>`:''}${S.exc.length?srcNote:''}${inl(3)}
    ${POL.s3()}
    ${noteBox(3)}`);
  }
@@ -461,30 +639,78 @@ function render(){
       <p class="hint">Check the box if you already know, or enter the amount and it checks for you.</p>
       <div class="row seg" role="group" aria-label="Type of income"><button type="button" class="btn" data-seas="0" aria-pressed="${!S.seasonal}">Monthly income <span class="btn-sub">One month</span></button><span class="or" aria-hidden="true">or</span><button type="button" class="btn" data-seas="1" aria-pressed="${S.seasonal}">Seasonal worker <span class="btn-sub">6-month average</span></button></div>
       ${S.seasonal?'':`<div class="row"><label class="f" for="inc" style="max-width:220px">Monthly amount ($)<input type="number" id="inc" min="0" step="1" data-k="inc" value="${esc(S.inc)}"></label></div>`}
-      ${S.seasonal?`<div class="hours">${S.sm.map((v,i)=>`<label for="sm${i}">Month ${i+1} ($)<input type="number" min="0" step="1" id="sm${i}" data-sm="${i}" value="${esc(v)}"></label>`).join('')}</div><p class="hint">Average: <span class="total">${seasAvg()===null?'enter all 6 months':'$'+seasAvg().toLocaleString()}</span> (needs $580 or more)</p>`:''}${incMet()?srcRow('wr-inc'):''}</div>
+      ${S.seasonal?`<p class="hint">${seasMonths()?`Enter the household income for each of the 6 months from ${esc(fmtMonth(seasMonths()[0]))} through ${esc(fmtMonth(seasMonths()[5]))}.`:'Enter the household income for each of the 6 months before the application or review month.'}${S.type==='review'?' <span class="nd">[ND to confirm which 6 months to use at review.]</span>':''}</p><div class="hours">${S.sm.map((v,i)=>`<label for="sm${i}">${seasMonths()?esc(fmtMonth(seasMonths()[i])):'Month '+(i+1)} ($)<input type="number" min="0" step="0.01" id="sm${i}" data-sm="${i}" value="${esc(v)}"></label>`).join('')}</div><p class="hint">Total: <span class="total">${money(seasTotal())}</span> &#247; 6 = average <span class="total">${seasAvg()===null?'(enter all 6 months, use 0 for no income)':'$'+seasAvg().toLocaleString()}</span> a month (needs $580 or more)</p>`:''}${incMet()?srcRow('wr-inc'):''}</div>
     <div class="or">OR</div>
     <div class="opt"><div class="opthead"><label for="school"><input type="checkbox" id="school" data-k="school" ${S.school?'checked':''}><span><b>Student Test:</b> enrolled in school at least half-time</span></label>${badge(S.school,'','')}</div>${S.school?srcRow('wr-school'):''}</div>
     <div class="or">OR</div>
-    <div class="opt"><div class="opthead"><label for="hrsOk"><input type="checkbox" id="hrsOk" data-k="hrsOk" ${hrsMet()?'checked':''} ${hrsEntered()?'disabled':''}><span><b>80-Hour Test:</b> 80 hours combined (work, work program, education or training, community service)</span></label>${badge(hrsMet(),hoursTotal()?hoursTotal()+' hours':'','80 hours')}</div>
+    <div class="opt"><div class="opthead"><label for="hrsOk"><input type="checkbox" id="hrsOk" data-k="hrsOk" ${hrsMet()?'checked':''} ${hrsEntered()?'disabled':''}><span><b>80-Hour Test:</b> 80 hours combined (work, work program, education or training, community service)</span></label>${badge(hrsMet(),hoursTotal()?fmtHrs(hoursTotal())+' hours':'','80 hours')}</div>
       <p class="hint">Check the box if you already know, or enter hours and it adds them up. If the person has no income, check whether their activities add up to 80 hours.</p>
-      <div class="hours">${[['work','Work'],['prog','Work program'],['edu','Education or training'],['comm','Community service']].map(([k,l])=>`<label for="h_${k}">${l}<input type="number" min="0" step="1" id="h_${k}" data-h="${k}" value="${esc(S.h[k])}"></label>`).join('')}</div>
-      <p class="hint">Total: <span class="total">${t}</span> of 80 hours</p>${hrsMet()?srcRow('wr-hrs'):''}</div>
+      <div class="hours">${[['work','Work'],['prog','Work program'],['comm','Community service']].map(([k,l])=>`<label for="h_${k}">${l}<input type="number" min="0" step="1" id="h_${k}" data-h="${k}" value="${esc(S.h[k])}"></label>`).join('')}</div>
+      <div class="edu"><span class="flabel">Education or training</span>
+      <div class="row seg" role="group" aria-label="How to count education"><button type="button" class="btn" data-edumode="hours" aria-pressed="${S.eduMode!=='credits'}">Actual hours <span class="btn-sub">Class and educational activities</span></button><span class="or" aria-hidden="true">or</span><button type="button" class="btn" data-edumode="credits" aria-pressed="${S.eduMode==='credits'}">Credit hours <span class="btn-sub">Enrolled less than half-time</span></button></div>
+      ${S.eduMode==='credits'?`<div class="row"><label class="f" for="cred" style="max-width:220px">Number of credit hours<input type="number" min="0" step="0.5" id="cred" data-cred="1" value="${esc(S.cred)}"></label></div><p class="hint">${S.cred!==''?`<span class="total">${esc(S.cred)} credit hour${num(S.cred)===1?'':'s'} &#215; 12.99 = ${fmtHrs(eduHrs())} hours a month</span>. `:''}One semester credit hour equals 3 hours of student work a week: 3 hours &#215; 4.33 weeks = 12.99 hours a month.</p>`:`<div class="row"><label class="f" for="h_edu" style="max-width:220px">Hours a month<input type="number" min="0" step="1" id="h_edu" data-h="edu" value="${esc(S.h.edu)}"></label></div><p class="hint">Use the actual hours in class and educational activities when credit hours are not used.</p>`}</div>
+      <p class="hint">Total: <span class="total">${fmtHrs(t)}</span> of 80 hours</p>${hrsMet()?srcRow('wr-hrs'):''}</div>
    </div>
-   ${wrMet().length?'':`<label class="choice none" style="border:1px solid var(--line);border-radius:8px"><input type="checkbox" id="wrNone" data-k="wrNone" ${S.wrNone?'checked':''}><span>Doesn&rsquo;t meet any of these, or verification is pending</span></label>${S.wrNone?srcRow('wrNone'):''}`}${wrMet().length||S.wrNone?srcNote:''}${inl(4)}${S.type==='review'&&(o.res==='unmet4'||(S.wrNone&&o.res!=='pendX'))&&win().length>1?`<div class="row"><button type="button" class="btn" id="testAnother">&#8635; Test another month</button><span class="hint" style="align-self:center">Keeps this month&rsquo;s results in the narrative.</span></div>`:''}
+   ${wrMet().length?'':`<label class="choice none" style="border:1px solid var(--line);border-radius:8px"><input type="checkbox" id="wrNone" data-k="wrNone" ${S.wrNone?'checked':''}><span>Doesn&rsquo;t meet any of these, or verification is pending</span></label>${S.wrNone?srcRow('wrNone'):''}`}${wrMet().length||S.wrNone?srcNote:''}${inl(4)}${S.type==='review'&&(o.res==='unmet4'||(S.wrNone&&o.res!=='pendX'))&&win().length>1?`<label class="f" for="nextMonth" style="max-width:420px">Test another month <span class="lbl-hint">Choose the next month to check. Months are listed newest first, so you can work backward. Steps 3 and 4 clear and the page moves to Step 3. This month&rsquo;s results stay in the narrative.</span><select id="nextMonth" data-k="nextMonth"><option value="">Choose a month</option>${win().slice().reverse().filter(v=>v!==S.renewMonth).map(v=>{const tr=S.tried.find(x=>x.m===v);return`<option value="${v}">${fmtMonth(v)}${tr?' (already checked)':''}</option>`;}).join('')}</select></label>`:''}
    ${POL.s4()}
    ${noteBox(4)}`);
  }
  if(o.rfv.includes(4))h+=rfvCard(4);
- if(o.res){const[c,t,d]=RES[o.res];h+=`<section class="result ${c}" aria-live="polite"><h2>${t}</h2><p>${d}</p></section>`;}
+ if(o.res)h+=notepad(o);
  const focusId=document.activeElement&&document.activeElement.id;
  document.getElementById('steps').innerHTML=h;
  if(focusId){const el=document.getElementById(focusId);if(el){el.focus();if(el.setSelectionRange&&el.type!=='number'&&el.type!=='month'){const v=el.value.length;try{el.setSelectionRange(v,v)}catch(e){}}}}
- writeNotes(o);
+ writeNotes(o);afterRender(o);
 }
 
-(function(){const b=document.getElementById('topReset'),bar=document.getElementById('stickyBar');
- const upd=()=>{const r=b.getBoundingClientRect();bar.hidden=r.bottom>0;};
- addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);})();
+(function(){const b=document.getElementById('topReset'),sp=document.getElementById('resetSpacer'),bar=document.getElementById('resetBar'),notes=document.getElementById('notesOut').closest('.notes'),col=notes.parentElement,grid=col.parentElement,wrap=b.closest('div.wrap')||grid.parentElement;
+ /* Narrative panel: sits in its column beside the steps, and once the page scrolls past it, it is held in
+    view with position:fixed (the same technique as the Quick Links box), stopping where the steps end.
+    The floating Start over button stays in view too. Works whether the window or a Flare skin container
+    scrolls, and uses only the guide's own elements. */
+ const scrollers=()=>{const a=[];let e=wrap.parentElement;while(e&&e!==document.body&&e!==document.documentElement){const o=getComputedStyle(e).overflowY;if((o==='auto'||o==='scroll')&&e.scrollHeight>e.clientHeight)a.push(e);e=e.parentElement;}return a;};
+ let bars=null;const findBars=()=>{bars=[...document.querySelectorAll('body *')].filter(x=>!wrap.contains(x)&&!x.contains(wrap)&&/fixed|sticky/.test(getComputedStyle(x).position));};
+ const viewTop=()=>{const a=scrollers();let vt=a.length?Math.max(0,a[0].getBoundingClientRect().top):0;if(!bars)findBars();let hb=0;
+  bars.forEach(x=>{const r=x.getBoundingClientRect(),cs=getComputedStyle(x);if(cs.visibility!=='hidden'&&cs.display!=='none'&&+cs.opacity>0.05&&r.height>0&&r.height<=160&&r.top<=1&&r.bottom>0&&r.width>=innerWidth*0.6)hb=Math.max(hb,r.bottom);});
+  return Math.min(Math.max(vt,hb),200);};
+ let pinned=false;
+ const unpin=()=>{if(pinned){pinned=false;document.getElementById('notesOut').style.height='';notes.classList.remove('pinned');notes.style.top=notes.style.left=notes.style.width='';col.style.minHeight='';}};
+ /* place a fixed element at viewport x,y even if a skin container shifts fixed positioning */
+ const place=(el,x,y)=>{el.style.top=y+'px';if(x!==null)el.style.left=x+'px';const r=el.getBoundingClientRect();
+  if(Math.abs(r.top-y)>0.5)el.style.top=(2*y-r.top)+'px';if(x!==null&&Math.abs(r.left-x)>0.5)el.style.left=(2*x-r.left)+'px';};
+ const pin=()=>{try{
+  const g=grid.getBoundingClientRect(),c=col.getBoundingClientRect();
+  if(!col.offsetParent||grid.classList.contains('allview')||c.left-g.left<50){unpin();return;} /* hidden, all-steps view, or stacked on a narrow screen */
+  const vt=viewTop()+(bar.classList.contains('on')?Math.max(0,bar.getBoundingClientRect().bottom-viewTop()):0);
+  if(c.top>=vt+12){unpin();return;}
+  /* keep the whole panel (cart, scenario, narrative, Copy button) on screen: shorten the narrative box if needed */
+  const ta=document.getElementById('notesOut');ta.style.height='';const over=notes.offsetHeight-(innerHeight-vt-24);if(over>0)ta.style.height=Math.max(110,ta.offsetHeight-over)+'px';
+  const h=notes.offsetHeight;
+  if(!pinned){col.style.minHeight=h+'px';notes.style.width=c.width+'px';notes.classList.add('pinned');pinned=true;}
+  col.style.minHeight=h+'px';notes.style.width=c.width+'px';
+  place(notes,c.left,Math.min(vt+12,g.bottom-h));
+ }catch(err){unpin();}};
+ const upd=()=>{const vt=viewTop();
+  if(!b.classList.contains('floating')){if(b.getBoundingClientRect().top<vt-10){sp.style.height=b.offsetHeight+'px';sp.classList.add('on');b.classList.add('floating');place(b,null,vt+10);bar.classList.add('on');place(bar,0,vt);}}
+  else if(sp.getBoundingClientRect().top>=vt-10){b.classList.remove('floating');sp.classList.remove('on');b.style.top='';bar.classList.remove('on');bar.style.top=bar.style.left='';}
+  else{place(b,null,vt+10);place(bar,0,vt);}
+  pin();};
+ window.NDWR_SCROLLTO=el=>{el.scrollIntoView({block:'start'});const d=el.getBoundingClientRect().top-(viewTop()+12);const a=scrollers();if(a.length)a[0].scrollTop+=d;else window.scrollBy(0,d);setTimeout(upd,0);};
+ window.NDWR_TOP=()=>{scrollers().forEach(x=>{x.scrollTop=0;});window.scrollTo(0,0);setTimeout(upd,0);};
+ document.addEventListener('scroll',upd,{passive:true,capture:true});addEventListener('resize',()=>{bars=null;upd();});
+ if(window.ResizeObserver){const ro=new ResizeObserver(upd);ro.observe(grid);ro.observe(notes);}
+ /* Diagnostics: press Ctrl+Alt+D to show or hide measurements (for troubleshooting inside Flare). */
+ document.addEventListener('keydown',ev=>{if(!(ev.ctrlKey&&ev.altKey&&(ev.key==='d'||ev.key==='D')))return;ev.preventDefault();
+  let d=document.getElementById('ndwrDiag');if(d){d.remove();return;}
+  const R=el=>{const r=el.getBoundingClientRect();return Math.round(r.left)+','+Math.round(r.top)+' '+Math.round(r.width)+'x'+Math.round(r.height);};
+  const S=el=>{const cs=getComputedStyle(el);return 'display:'+cs.display+' vis:'+cs.visibility+' pos:'+cs.position+' op:'+cs.opacity+' tf:'+cs.transform+' ovf:'+cs.overflowX+'/'+cs.overflowY+' z:'+cs.zIndex;};
+  const lines=['Guide diagnostics v5','window '+innerWidth+'x'+innerHeight+' scrollY '+Math.round(scrollY),'viewTop '+viewTop()+' pinned '+pinned+' bars '+(bars?bars.length:0),
+   'grid '+R(grid)+' | '+S(grid),'column '+R(col)+' | '+S(col),'panel '+R(notes)+' | '+S(notes),'scrollers: '+scrollers().map(x=>(x.id||x.className||x.tagName)+' '+R(x)).join('; '),'ancestors:'];
+  let e=col.parentElement;while(e&&e!==document.documentElement){const cs=getComputedStyle(e);if(cs.transform!=='none'||cs.filter!=='none'||cs.overflowX!=='visible'||cs.overflowY!=='visible'||cs.display==='none'||cs.visibility==='hidden'||cs.contain!=='none')lines.push('  '+(e.tagName+'.'+String(e.className).trim().replace(/\s+/g,'.'))+' | '+S(e)+' filter:'+cs.filter+' contain:'+cs.contain);e=e.parentElement;}
+  const fx=document.elementFromPoint(Math.round(notes.getBoundingClientRect().left+20),Math.round(Math.max(1,notes.getBoundingClientRect().top+20)));
+  lines.push('element on top of panel: '+(fx?(fx.tagName+'.'+String(fx.className)):'none'));
+  d=document.createElement('div');d.id='ndwrDiag';d.textContent=lines.join('\n');document.getElementById('ndwr').appendChild(d);});
+})();
 let EDITED=false;let LASTP=[];let LASTKEYS=new Set();
 function setEdited(v){EDITED=v;document.getElementById('editNote').hidden=!v;}
 function writeNotes(o){
@@ -495,14 +721,15 @@ function writeNotes(o){
  if(!S.type){if(!EDITED)document.getElementById('notesOut').value='Choose application or review to start.';return;}
  let sec='head';const PP=t=>P.push({k:sec,t});
  const rfvLines=st=>{if(!o.rfv.includes(st))return;const dt=S.rfvDate[st],r=S.rfv[st];if(!dt&&!r)return;
-  sec='rfv'+st;PP(notice().replace(/^r/,'R')+' sent'+(dt?' on '+fmtDay(dt):'')+'; verification due'+(dt?' '+fmtDay(addDays(dt,days())):' within '+days()+' calendar days')+'.');
+  sec='rfv'+st;PP(NOTICE().replace(/^r/,'R')+' sent'+(dt?' on '+fmtDay(dt):'')+'; verification due'+(dt?' '+fmtDay(addDays(dt,NDAYS())):' within '+NDAYS()+' calendar days')+(isRv()?' (30 calendar days).':' (30 days to respond plus 5 days for mailing).'));
   sec='rfv'+st+':'+r;const nm=st===2?'exclusion':st===3?'exception':'work requirement';
   if(r==='met')PP('Verification received; '+(st===4?'person meets work requirements.':nm+' verified.')+(st===S.lastRfvNote?'':'')+(st===o.rfv[o.rfv.length-1]?w(5):''));
   else if(r==='unmet')PP('Verification received; '+(st===4?'person does not meet work requirements. '+(S.type==='application'?'Application denied':'Coverage ends')+', with appeal rights.':nm+' not verified.')+(st===o.rfv[o.rfv.length-1]?w(5):''));
   else if(r==='none')PP('No response. '+(S.type==='application'?'Application denied':'Coverage ends')+', with appeal rights.'+(st===o.rfv[o.rfv.length-1]?w(5):''));};
- const wn=win();PP(`Work requirements decision (${S.type==='application'?'application':(S.rvKind==='desk'?'desk review':'review')}).`+(lb?` Lookback period: ${lb}${S.type==='application'?', the month before the person applied.':(wn.length?`, one month in ${rvManual()?'the lookback period':'the '+rvLen()+' months since the person was last certified'} (${fmtMonth(wn[0])} through ${fmtMonth(wn[wn.length-1])}).`:'.')}`:''));
- sec='s1';if(S.s1==='no'){PP('Person is not in Medicaid Expansion (ages 19 to 64), so they are not subject to work requirements.'+w(1));}
- else if(S.s1==='yes'){PP('Person is in Medicaid Expansion (ages 19 to 64), so work requirements may apply.'+w(1));}
+ const wn=win();PP(`Work requirements decision (${S.type==='application'?'application':(S.rvKind==='desk'?'desk review':'review')}).`+(lb?` Lookback period: ${lb}${S.type==='application'?', the month before the person applied.':S.rvKind==='desk'?', the month before the '+fmtMonth(S.deskMonth)+' desk review month.':(wn.length?`, one month in ${rvManual()?'the lookback period':'the '+rvLen()+' months before the '+fmtMonth(S.reviewMonth)+' review month'} (${fmtMonth(wn[0])} through ${fmtMonth(wn[wn.length-1])}).`:'.')}`:''));
+ if(S.notes[0])P[P.length-1].t+=w(0);
+ sec='s1';if(S.s1==='no'){PP('Person is not on Medicaid Expansion (ages 19 to 64), so they are not subject to work requirements.'+w(1));}
+ else if(S.s1==='yes'){PP('Person is on Medicaid Expansion (ages 19 to 64), so work requirements may apply.'+w(1));}
  sec='s2';if(o.reach[2]){
   if(S.excl.length){const names=S.excl.map(k=>EXCL.find(e=>e[0]===k)[1].split(' (')[0].replace(/^./,c=>c.toLowerCase())+src(S.src['excl-'+k]));
    PP(`Exclusion true for the ${exMonth()}: ${names.join('; ')}.`+(o.rfv.includes(2)?'':' Person is not subject to work requirements.')+w(2));}
@@ -517,12 +744,15 @@ function writeNotes(o){
  }
  rfvLines(3);
  sec='s4';if(o.reach[4]){const met=wrMet();
-  const parts=[];const hb=[['work','work'],['prog','work program'],['edu','education or training'],['comm','community service']].filter(([k])=>num(S.h[k])>0).map(([k,l])=>`${l} ${num(S.h[k])}`);
+  const hb=hbList();
+  const incDesc=()=>S.seasonal?(seasAvg()!==null?`seasonal worker average monthly household income $${seasAvg().toLocaleString()}, under $580; ${seasDetail()}`:(S.sm.some(x=>x!=='')?`seasonal worker income entered for some months; ${seasDetail()}`:'')):(S.inc!==''?`monthly ACA household income ${money(S.inc)}, under $580`:'');
+  const notMet=()=>{const d=[];if(!incMet()){const x=incDesc();if(x)d.push(x);}if(!hrsMet()&&hoursTotal())d.push(`${fmtHrs(hoursTotal())} hours reported (${hb.join(', ')}), under 80`);return d;};
   if(met.length){
-   const what=met.map(m=>(m.startsWith('80 hours')?'80-Hour Test: ':(m.startsWith('Enrolled')?'Student Test: ':'Income Test: '))+(m.startsWith('80 hours')?`80 hours combined (${hoursTotal()} hours: ${hb.join(', ')})`:m.replace('Monthly ACA household income $','monthly ACA household income of $').replace('Seasonal worker: average monthly household income $','seasonal worker with average monthly household income of $').replace('Enrolled in school at least half-time','enrolled in school at least half-time'))+src(S.src[m.startsWith('80 hours')?'wr-hrs':(m.startsWith('Enrolled')?'wr-school':'wr-inc')]));
+   const what=met.map(m=>(m.startsWith('80 hours')?'80-Hour Test: ':(m.startsWith('Enrolled')?'Student Test: ':'Income Test: '))+(m.startsWith('80 hours')?`80 hours combined (${fmtHrs(hoursTotal())} hours: ${hb.join(', ')})`:m.replace('Monthly ACA household income $','monthly ACA household income of $').replace('Seasonal worker: average monthly household income $','seasonal worker with average monthly household income of $').replace('Enrolled in school at least half-time','enrolled in school at least half-time'))+src(S.src[m.startsWith('80 hours')?'wr-hrs':(m.startsWith('Enrolled')?'wr-school':'wr-inc')]));
    if(o.rfv.includes(4))PP(`Person reported meeting work requirements in ${lb||'the lookback period'}: ${what.join('; ')}.`+w(4));
    else PP(`Person meets work requirements in ${lb||'the lookback period'}: ${what.join('; ')}.`+w(4));}
-  else if(S.wrNone){PP((S.src.wrNone==='Pending'?`No verification yet that the person met a work requirement in ${lb||'the lookback period'}`:`Person did not meet a work requirement in ${lb||'the lookback period'}`)+(hoursTotal()?` (${hoursTotal()} hours reported, under 80)`:'')+src(S.src.wrNone)+'.'+w(4));}
+  else if(S.wrNone){PP((S.src.wrNone==='Pending'?`No verification yet that the person met a work requirement in ${lb||'the lookback period'}`:`Person did not meet a work requirement in ${lb||'the lookback period'}`)+(notMet().length?` (${notMet().join('; ')})`:'')+src(S.src.wrNone)+'.'+w(4));}
+  else if(notMet().length||S.notes[4]){PP(`Work requirements in ${lb||'the lookback period'} not decided yet`+(notMet().length?`: ${notMet().join('; ')}`:'')+'.'+w(4));}
  }
  rfvLines(4);
  sec='result:'+o.res;if(o.res)PP('Result: '+RES[o.res][1].replace(/<[^>]+>/g,'')+'.');
@@ -534,38 +764,337 @@ function writeNotes(o){
 }
 
 function touch(){if(isExample){isExample=false;}}
-document.addEventListener('click',e=>{const vb=e.target.closest('[data-view]');if(vb){VIEW=vb.dataset.view;render();window.scrollTo(0,document.querySelector('.viewbar').offsetTop-10);return;}
+document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('#ndwr'))return;const vb=e.target.closest('[data-view]');if(vb){VIEW=vb.dataset.view;render();window.scrollTo(0,document.querySelector('#ndwr .viewbar').offsetTop-10);return;}
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.type){touch();S.type=b.dataset.type;render();}
  else if(b.dataset.rv){touch();S.rvKind=b.dataset.rv;S.renewMonth='';render();}
  else if(b.dataset.manual){touch();S.manual=b.dataset.manual==='1';S.renewMonth='';render();}
  else if(b.dataset.seas){touch();S.seasonal=b.dataset.seas==='1';render();}
+ else if(b.dataset.edumode){touch();S.eduMode=b.dataset.edumode;render();}
  else if(b.dataset.s1){touch();S.s1=b.dataset.s1;render();}
+ else if(b.dataset.certlen){touch();S.certLen=b.dataset.certlen;if(S.renewMonth&&!win().includes(S.renewMonth))S.renewMonth='';render();}
  else if(b.id==='testAnother'){const sel=document.getElementById('renewMonth');if(sel){sel.scrollIntoView({behavior:'smooth',block:'center'});sel.focus();sel.classList.add('flash');setTimeout(()=>sel.classList.remove('flash'),1600);}}
  else if(b.dataset.rfv){touch();const[st,v]=b.dataset.rfv.split(':');S.rfv[st]=v;render();}
  else if(b.id==='regenBtn'){setEdited(false);writeNotes(outcome());}
- else if(b.id==='newCase'||b.id==='resetBtn'||b.id==='topReset'||b.id==='barReset'){setEdited(false);S=blank();isExample=false;render();document.getElementById('copyStatus').textContent='';window.scrollTo({top:0});}
+ else if(b.id==='newCase'||b.id==='resetBtn'||b.id==='topReset'){setEdited(false);S=blank();isExample=false;VIEW=TAB==='all'?'all':'case';render();document.getElementById('copyStatus').textContent=isScen()?'Steps cleared. Your discussion notes and worksheet answers are still here.':'';document.getElementById('notesOut').scrollTop=0;window.NDWR_TOP();}
  else if(b.id==='copyBtn'){const txt=document.getElementById('notesOut').value;const st=document.getElementById('copyStatus');
   try{navigator.clipboard.writeText(txt).then(()=>{st.textContent='Copied. Paste into the system narrative.';},()=>fallback());}catch(err){fallback();}
   function fallback(){const ta=document.getElementById('notesOut');ta.focus();ta.select();st.textContent='Narrative selected. Press Ctrl+C (or Cmd+C) to copy.';}}
 });
-document.addEventListener('change',e=>{const t=e.target;
+document.addEventListener('change',e=>{const t=e.target;if(!t.closest||!t.closest('#ndwr'))return;
  if(t.dataset.excl){touch();const k=t.dataset.excl;S.excl=t.checked?[...S.excl,k]:S.excl.filter(x=>x!==k);if(t.checked)S.exclNone=false;render();}
  else if(t.dataset.src){touch();S.src[t.dataset.src]=t.value;render();}
  else if(t.dataset.pw){touch();const k=t.dataset.pw;S.pastWhich=t.checked?[...S.pastWhich,k]:S.pastWhich.filter(x=>x!==k);S.exc=S.exc.filter(x=>x!=='pastexcl');if(S.pastWhich.length){S.exc.push('pastexcl');S.excNone=false;}render();}
  else if(t.dataset.exc){touch();const k=t.dataset.exc;S.exc=t.checked?[...S.exc,k]:S.exc.filter(x=>x!==k);if(t.checked)S.excNone=false;render();}
  else if(t.dataset.none==='excl'){touch();S.exclNone=t.checked;if(t.checked)S.excl=[];render();}
  else if(t.dataset.none==='exc'){touch();S.excNone=t.checked;if(t.checked){S.exc=[];S.pastWhich=[];}render();}
- else if(t.dataset.mp){touch();const k=t.dataset.mp;S['_'+k+'_'+t.dataset.part]=t.value;const y=S['_'+k+'_y']??(S[k]||'-').split('-')[0],m=S['_'+k+'_m']??(S[k]||'-').split('-')[1];S[k]=(y&&m)?y+'-'+m:'';if(['certStart','certEnd','lastCert'].includes(k)&&S.renewMonth&&!win().includes(S.renewMonth))S.renewMonth='';render();}
+ else if(t.dataset.mp){touch();const k=t.dataset.mp;S['_'+k+'_'+t.dataset.part]=t.value;const y=S['_'+k+'_y']??(S[k]||'-').split('-')[0],m=S['_'+k+'_m']??(S[k]||'-').split('-')[1];S[k]=(y&&m)?y+'-'+m:'';if(['certStart','certEnd','reviewMonth','deskMonth'].includes(k)&&S.renewMonth&&!win().includes(S.renewMonth))S.renewMonth='';render();}
  else if(t.dataset.rfvd){touch();S.rfvDate[t.dataset.rfvd]=t.value;setTimeout(render,0);}
- else if(t.dataset.k==='renewMonth'){touch();const sw=switchMonth(t.value);setTimeout(()=>{render();if(sw){const el=document.getElementById('h3');if(el)el.closest('.step').scrollIntoView({behavior:'smooth',block:'start'});}},0);}
+ else if(t.dataset.k==='renewMonth'||t.dataset.k==='nextMonth'){touch();if(!t.value)return;const sw=switchMonth(t.value);setTimeout(()=>{render();if(sw){const el=document.getElementById('h3');if(el&&window.NDWR_SCROLLTO)window.NDWR_SCROLLTO(el.closest('.step'));}},0);}
+ else if(t.dataset.cred){touch();S.cred=t.value;setTimeout(render,0);}
  else if(t.dataset.k){touch();S[t.dataset.k]=t.type==='checkbox'?t.checked:t.value;setTimeout(render,0);}
  else if(t.dataset.h){touch();S.h[t.dataset.h]=t.value;setTimeout(render,0);}
  else if(t.dataset.sm){touch();S.sm[+t.dataset.sm]=t.value;setTimeout(render,0);}
 });
-document.addEventListener('input',e=>{const t=e.target;if(t.id==='notesOut'){setEdited(true);return;}
+document.addEventListener('input',e=>{const t=e.target;if(!t.closest||!t.closest('#ndwr'))return;if(t.id==='notesOut'){setEdited(true);return;}
  if(t.dataset.note){touch();S.notes[t.dataset.note]=t.value;writeNotes(outcome());}
 });
-render();
+/* ===== Training mode: tabs, practice scenarios, progress cart, medical notepad, worksheet, print ===== */
+const SCEN=[
+ {id:'t0',n:0,walk:true,name:'Tessa',type:'Review',facts:'<p><b>Review received:</b> March 8, 2027. Tessa (29) is covered under ACA Adult Expansion and is still eligible for it.</p><ul><li><b>Last certified:</b> April 2026, a 12-month certification period, before the switch to 6 months</li><li><b>Household:</b> lives with a roommate, Jordan, who works full-time and earns about $2,000 a month. No children. Tessa and Jordan are not married and do not file taxes together.</li><li><b>Other programs:</b> not enrolled in any</li><li><b>Work:</b> part-time barista at a coffee shop, $12 an hour</li><li><b>School:</b> one 2-credit online class each semester at a community college, which the college says is less than half-time</li><li><b>Volunteering:</b> walks dogs at the county animal shelter</li><li><b>Reports:</b> no disability, no treatment program, never incarcerated, not a tribal member, not a veteran</li></ul><table><thead><tr><th>Month</th><th>Work hours</th><th>Pay</th><th>Class credit hours</th><th>Volunteer hours</th></tr></thead><tbody><tr><td>February 2027</td><td>38</td><td>$456</td><td>2</td><td>6</td></tr><tr><td>November 2026</td><td>40</td><td>$480</td><td>2</td><td>16</td></tr></tbody></table><p><b>Verification on file:</b> pay stubs for both months, an enrollment letter for both semesters, and a volunteer log signed by the shelter coordinator.</p>',
+  hints:['Last certified April 2026 with a 12-month certification period. The review month is the first month of the new period, April 2027, so the guide lists April 2026 through March 2027.','The review came in March 8, so March isn&rsquo;t a full month yet. Start with February 2027, the most recent month with verification on file.','Jordan is a roommate, not part of Tessa&rsquo;s ACA household. Her 2 credits are less than half-time, so in Step 4 choose Credit hours (2 &times; 12.99).','If February comes up short, that isn&rsquo;t a denial. Use &ldquo;Test another month&rdquo; in Step 4 and try November 2026.'],
+  wsq:[['lb','Lookback: application or review? Lookback period?'],['s1','Step 1: In Medicaid Expansion, 19 to 64?'],['s2','Step 2: Any exclusion in the review month (April 2027)?'],['s3','Step 3: Any mandatory exception in the lookback period?'],['f_inc','Step 4, first month (February 2027): $580 household income?'],['f_sch','Step 4, first month (February 2027): School at least half-time?'],['f_hrs','Step 4, first month (February 2027): 80-Hour Test?'],['n_hrs','Step 4, second month (November 2026): 80-Hour Test?'],['result','Result and next action'],['narr','Narrative (2&ndash;3 sentences)']],
+  key:'<table><thead><tr><th>Step</th><th>Question</th><th>Answer</th></tr></thead><tbody><tr><td>Lookback</td><td>Application or review? Lookback?</td><td>Review. Last certified April 2026 (before January 1, 2027), so the lookback covers the 12-month certification period. The review month is April 2027, the first month of the new period, so the months you can check are April 2026 through March 2027. Any one month can meet.</td></tr><tr><td>1</td><td>In Medicaid Expansion, 19 to 64?</td><td>Yes: Adult Expansion, age 29, not pregnant, no Medicare.</td></tr><tr><td>2</td><td>Any exclusion in the review month (April 2027)?</td><td>No. No child under 14 and no one she cares for. No treatment program, SNAP or TANF. Not a tribal member or veteran.</td></tr><tr><td>3</td><td>Any mandatory exception in the lookback period?</td><td>No. Over 19, no Medicare, no other Medicaid coverage, no jail, no List 1 exclusion in any lookback month.</td></tr><tr><td>4, first month: February 2027</td><td>$580 household income?</td><td>No. Her household is just Tessa: $456. Jordan&rsquo;s income doesn&rsquo;t count, because a roommate isn&rsquo;t in her ACA household. (February is the most recent month with verification; the review came in March 8.)</td></tr><tr><td></td><td>School at least half-time?</td><td>No. The college says 2 credits is less than half-time.</td></tr><tr><td></td><td>80-Hour Test?</td><td>No. 38 work + 25.98 education (2 &times; 12.99) + 6 volunteer = 69.98 hours.</td></tr><tr><td>4, second month: November 2026</td><td>80-Hour Test?</td><td>Yes. 40 work + 25.98 education + 16 volunteer = 81.98 hours. Income was $480, still under $580.</td></tr><tr><td>Result</td><td></td><td>Tessa meets the work requirements. One month is enough, so stop here.</td></tr></tbody></table><p><b>Next action:</b> approve the review. Fewer than 80 hours in February doesn&rsquo;t mean denial. A short month is a reason to check another month in the lookback period, not to send an RFV notice.</p><p><b>Narrative the guide writes</b> (entering the amounts above, verified by hard copy):</p><pre>Work requirements decision (review). Lookback period: November 2026, one month in the 12 months before the April 2027 review month (April 2026 through March 2027).\n\nPerson is on Medicaid Expansion (ages 19 to 64), so work requirements may apply.\n\nNo exclusions are true for the review month, so the person is subject to work requirements.\n\nMonth already checked, February 2027: No mandatory exceptions in the lookback period. Person did not meet a work requirement in February 2027 (monthly ACA household income $456, under $580; 69.98 hours reported (work 38, education 25.98 (2 credit hours &times; 12.99, enrolled less than half-time), community service 6), under 80) (verified by hard copy).\n\nNow checking November 2026.\n\nNo mandatory exceptions in the lookback period.\n\nPerson meets work requirements in November 2026: 80-Hour Test: 80 hours combined (81.98 hours: work 40, education 25.98 (2 credit hours &times; 12.99, enrolled less than half-time), community service 16) (verified by hard copy).\n\nResult: Person meets the work requirements.</pre>'},
+ {id:'s1',n:1,name:'Kai',type:'Application',facts:'<p>Application received March 10, 2027. Kai (38) is potentially eligible for ACA Adult Expansion. He lived at a residential alcohol treatment facility from February 1 to February 20, 2027, and finished treatment when he was discharged. He isn&rsquo;t in any treatment program now, and he started a part-time job on March 1. He has a discharge letter from the facility.</p>',
+  hints:['Start with the application date. The lookback period is the whole calendar month before the month he applied.','Compare his treatment dates with the lookback month. Something true for even one day of a month counts for that month.','Step 2 asks about the application month. Something that was true only during the lookback period belongs in Step 3.']},
+ {id:'s2',n:2,name:'Sasha',type:'Application',facts:'<p>Application received May 12, 2027. Sasha (26) is potentially eligible for ACA Adult Expansion. She lives with her older sister, who files her own taxes. In April, she worked 20 hours at a movie theater and earned $260. She says she helps at her church&rsquo;s food pantry &ldquo;maybe 3 to 4 hours every week.&rdquo; She isn&rsquo;t in school or a work program. She says she has been applying for full-time jobs.</p>',
+  hints:['Think about who is in her ACA household. Her sister files her own taxes.','Add up her April hours: work plus community service. Turn the weekly pantry estimate into a monthly number.','Her statement is a good place to start. When something still needs proof, choose Pending under &ldquo;How do you know?&rdquo; and the guide takes you to Step 5.']},
+ {id:'s3',n:3,name:'Nora',type:'Review',facts:'<p>Review received May 3, 2027. Nora (36) lives alone and is covered under ACA Adult Expansion. She was last certified effective June 2026. The wage interface shows no earnings for any month since then. On her review, she wrote that she volunteers at the public library. An RFV notice was sent May 7. On May 24, she returned a letter from the library showing she volunteered about 26 hours a month from January through April 2027, and nothing before that. She reports no school, work program, or other activities.</p>',
+  hints:['Last certified effective June 2026 means a 12-month certification period (certified before January 1, 2027). The review month is the first month of the new period: June 2027.','Start with the data you already have, like the wage interface, before you look at what she reported.','Look at each month the library letter covers. Does any one month reach 80 hours? In Step 5, choose the button that matches what the verification shows.']},
+ {id:'s4',n:4,name:'Marcus',type:'Application',facts:'<p>Application received February 8, 2027. Marcus (33) is potentially eligible for ACA Adult Expansion. In January 2027 he was enrolled in a WIOA-funded welding certificate program through Job Service North Dakota, which logged 64 hours of participation. He also worked 18 hours at a hardware store in January, earning $243. An RFV Non-Compliance Notice was sent February 10, 2027. On February 22, he returned a letter from Job Service North Dakota showing 64 hours of participation in January and his January pay stub.</p>',
+  hints:['The lookback period is the calendar month before the month he applied.','A WIOA program through Job Service North Dakota counts as a work program. Work program hours and work hours add together.','The notice was sent February 10. Did the verification come back within 35 days?']},
+ {id:'s5',n:5,name:'Owen',type:'Application',facts:'<p>Application received March 15, 2027. Owen (47) lives alone and is potentially eligible for ACA Adult Expansion. He hurt his back in a fall at the warehouse where he worked in December 2026 and hasn&rsquo;t worked since. He says his doctor told him not to lift anything or stand for long periods. He isn&rsquo;t in school, doesn&rsquo;t volunteer, and has no other programs open.</p>',
+  hints:['Caseworkers don&rsquo;t make medical decisions. Which List 1 exclusion covers health conditions that may limit work?','If the exclusion can&rsquo;t be confirmed yet, choose Pending. Step 5 explains which form goes with the RFV Non-Compliance Notice.']},
+ {id:'s6',n:6,name:'Gina',type:'Application',facts:'<p>Application received February 16, 2027. Gina (29) lives alone and is potentially eligible for ACA Adult Expansion. She works seasonally at a sugar beet processing plant during the fall harvest. Her pay stubs for the six months before she applied show:</p><table><thead><tr><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th><th>Jan</th></tr></thead><tbody><tr><td>$0</td><td>$1,450</td><td>$1,070</td><td>$0</td><td>$0</td><td>$0</td></tr></tbody></table><p>She had no other activities in January. An RFV Non-Compliance Notice was sent. Within 35 days she sent back the same pay stubs and a note saying she is a seasonal worker.</p>',
+  hints:['Her January income alone is $0. Is there another way to look at income for someone who works seasonally?','In Step 4, choose Seasonal worker and enter all six months, including the $0 months.','Compare the 6-month average with $580. The average counts, not the best month.']},
+ {id:'s7',n:7,name:'Dmitri',type:'Review',facts:'<p>Review received June 4, 2027. Dmitri (52) is covered under ACA Adult Expansion. He was last certified effective July 2026. He lives alone and works full-time at a distribution warehouse, earning about $1,650 a month. The wage interface shows his earnings for every month of the past year.</p>',
+  hints:['Last certified effective July 2026 means a 12-month certification period. The review month is the first month of the new period: July 2027.','Start with the data on hand. What does the wage interface show for the most recent month?']},
+ {id:'s8',n:8,name:'Priya',type:'Review',facts:'<p>Review received April 6, 2027. Priya (31) lives alone and is covered under ACA Adult Expansion. She was last certified effective May 2026. On her review, she wrote that she has been a student at a state college since January 2027, taking 8 credits, which she says the college counts as half-time. There&rsquo;s no enrollment information on file, and the wage interface shows no earnings.</p>',
+  hints:['Last certified effective May 2026 means a 12-month certification period. The review month is the first month of the new period: May 2027.','Half-time is 6 or more credits. How do her 8 credits compare?','She told you about school, but nothing on file confirms it yet. How would you mark &ldquo;How do you know?&rdquo;']},
+ {id:'s9',n:9,name:'Wes',type:'Review',facts:'<p>Review received August 9, 2027. Wes (55) lives alone and is covered under ACA Adult Expansion. He was last certified effective March 2027. He works year-round as a part-time maintenance worker, about 30 hours a month at $15 an hour ($450). From April through June 2027, he volunteered as a coach for the city&rsquo;s youth baseball league, about 52 hours a month. The league ended in June. An RFV notice was sent August 12, 2027. On August 23, he returned his June pay stub and a letter from the league coordinator showing his June coaching hours.</p>',
+  hints:['Certified on or after January 1, 2027 means a 6-month certification period. Last certified effective March 2027, so the review month is September 2027.','Best practice: start with the most recent month and work backward. If a month comes up short, use &ldquo;Test another month&rdquo; in Step 4.','Coaching is volunteer work (community service). In which months did he coach?']}];
+const SCEN_ASSUME='Assumption: All reviews in these scenarios were received on time.';
+const WSQ=[['outcome','Outcome'],['step','Step that decided it (Steps 1&ndash;5)'],['verify','What to verify and how'],['next','Next action'],['narr','Narrative (2&ndash;3 sentences)']];
+const DBQ=[['clue','What was the first clue that pointed you to the outcome?'],['disagree','Where did your group disagree, and how did you settle it?'],['look','What would you verify, and where would you look first?'],['diff','What, if anything, will you do differently on a real case in January?']];
+const sKick=s=>s.walk?'Group walkthrough':'Scenario #'+s.n;
+let TAB='case';const STORE={};const WS={};
+const scen=t=>SCEN.find(x=>x.id===(t||TAB));
+const isScen=()=>!!scen();
+const wsOf=t=>WS[t]||(WS[t]={ws:{},disc:{},nudge:0});
+const tabLabel=t=>t==='case'?'Work through a case':t==='all'?'See all steps':(s=>`${sKick(s)}: ${s.type} &ndash; ${s.name}`)(scen(t));
+const plain=h=>String(h).replace(/<[^>]+>/g,'').replace(/&rsquo;/g,'’').replace(/&ldquo;/g,'“').replace(/&rdquo;/g,'”').replace(/&ndash;/g,'–').replace(/&amp;/g,'&');
+const discBox=n=>isScen()?`<label class="f disc" for="disc${n}">Discussion notes and decisions <span class="lbl-hint">For your group discussion: what you decided and why, questions, and anything you weren&rsquo;t sure about. Not added to the narrative; included when you print or save.</span><textarea id="disc${n}" data-disc="${n}">${esc(wsOf(TAB).disc[n]||'')}</textarea></label>`:'';
+
+function renderTabs(){const el=document.getElementById('tabs');if(!el)return;
+ const T=['case',...SCEN.map(s=>s.id),'all'];
+ el.innerHTML=T.map(t=>{const s=scen(t);const done=EXPECT[t]?okTab(t):(STORE[t]&&STORE[t].res&&STORE[t].res!=='pendX'||(t===TAB&&outcome().res&&outcome().res!=='pendX'));
+  return`<button type="button" role="tab" class="tab${done&&t!=='all'?' done':''}" id="tab_${t}" data-tab="${t}" aria-selected="${t===TAB}" tabindex="${t===TAB?0:-1}" aria-label="${plain(tabLabel(t))}">${s?`<span class="tk">${sKick(s)}<span class="tdone">&#10003; done</span></span><span class="tn">${s.type} &ndash; ${s.name}</span>`:`<span class="tk">${t==='case'?'Your case<span class="tdone">&#10003; done</span>':'Reference'}</span><span class="tn">${tabLabel(t)}</span>`}</button>`;}).join('');renderCert();}
+
+function cardHTML(inline){const s=scen();if(!s)return'';const W=wsOf(TAB);
+ const nud=s.hints.slice(0,W.nudge).map((h,i)=>`<p class="nudge"><b>Nudge ${i+1}:</b> ${h}</p>`).join('');
+ return`<details class="scen" open><summary><span class="sk">${sKick(s)} &middot; ${s.type}</span><span class="sn">${s.name}</span><span class="sx">Scenario facts. Click to show or hide.</span></summary><div class="scen-b">${s.facts}<p class="scen-ass">${SCEN_ASSUME}</p><div class="nudges">${nud}${W.nudge<s.hints.length?`<button type="button" class="linkbtn" data-nudge="1">${W.nudge?'Another nudge?':'Need a nudge?'}</button>`:'<p class="hint">That&rsquo;s every nudge for this one. You&rsquo;ve got this, and your group can help too.</p>'}</div></div></details>`;}
+function renderCard(){const c=document.getElementById('scenCard');const notes=document.getElementById('notesOut').closest('.notes');
+ const s=scen();notes.classList.toggle('has-scen',!!s);
+ if(!s){c.innerHTML='';c.hidden=true;return;}
+ const open=c.querySelector('details.scen');const wasOpen=open?open.open:true;const st=c.querySelector('.scen-b');const sc=st?st.scrollTop:0;
+ c.innerHTML=cardHTML(false);c.hidden=false;const d=c.querySelector('details.scen');d.open=wasOpen;const nb=c.querySelector('.scen-b');if(nb)nb.scrollTop=sc;}
+
+/* progress cart */
+const TRK=[['Start','Start: lookback period'],['Step 1','Step 1: Medicaid Expansion'],['Step 2','Step 2: exclusions'],['Step 3','Step 3: exceptions'],['Step 4','Step 4: requirements'],['Step 5','Step 5: verification'],['Result','Result']];
+const DECIDED={notsub1:1,notsub2:2,deemed:3,meets:4,unmet4:4,pendX:5,notsub5:5,deemed5:5,meets5:5,noteligible:5};
+const CARTSVG='<svg viewBox="0 0 34 28" aria-hidden="true" focusable="false"><path d="M2 6h4.5l2.5 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="8.5" y="8" width="22" height="13" rx="2.5" fill="#FFFFFF" stroke="currentColor" stroke-width="2.2"/><path d="M18 10h3v3h3v3h-3v3h-3v-3h-3v-3h3z" fill="#BF4F33"/><circle cx="13" cy="24.5" r="2.6" fill="currentColor"/><circle cx="26" cy="24.5" r="2.6" fill="currentColor"/></svg>';
+function trackPos(o){if(!S.type)return 0;if(o.res&&o.res!=='pendX')return 6;if(o.stop>=5)return 5;if(o.reach[4])return 4;if(o.reach[3])return 3;if(o.reach[2])return 2;if(o.stop>=1)return 1;return 0;}
+function buildTrack(){const w=document.getElementById('trackWrap');if(!w||w.dataset.built)return;w.dataset.built='1';
+ w.innerHTML=`<div class="track" role="group" aria-label="Your progress"><div class="trk-line"><div class="trk-fill"></div></div><div class="trk-cart">${CARTSVG}</div><ol class="trk-st">${TRK.map((t,i)=>`<li style="left:${(i*100/6).toFixed(3)}%"><button type="button" data-go="${i}" title="${t[1]}" aria-label="${t[1]}"><span class="dot"></span><span class="lb">${t[0]}</span></button></li>`).join('')}</ol></div><p class="trk-msg" aria-live="polite"></p>`;}
+let LASTPOS=-1;
+function updateTrack(o){buildTrack();const w=document.getElementById('trackWrap');if(!w)return;
+ const p=trackPos(o),fin=o.res&&o.res!=='pendX',dec=DECIDED[o.res]||0,usedRfv=o.rfv.length>0;
+ const inner=w.querySelector('.trk-st'),cart=w.querySelector('.trk-cart');
+ const x=i=>`calc(14px + (100% - 28px) * ${i/6})`;
+ cart.style.left=x(p);w.querySelector('.trk-fill').style.width=(p*100/6)+'%';
+ if(p!==LASTPOS&&LASTPOS!==-1){cart.classList.remove('arrived');void cart.offsetWidth;cart.classList.add('arrived');}LASTPOS=p;
+ inner.querySelectorAll('li').forEach((li,i)=>{const skip=fin&&i>0&&i<6&&(i>dec||(i===5&&!usedRfv));
+  li.className=(i===6&&fin)?'fin':(skip?'skip':(i<p?'done':(i===p?'cur':'')));
+  const b=li.querySelector('button');b.disabled=!(i<=p&&!skip);b.setAttribute('aria-current',i===p?'step':'false');});
+ const M=['Choose application or review to get rolling.','Step 1: is the person on Medicaid Expansion?','Step 2: look for List 1 exclusions in the '+exMonth()+'.','Step 3: look for mandatory exceptions in the lookback period.','Step 4: check the Income, Student, and 80-Hour Tests.',o.res==='pendX'?'Step 5: verification is pending. Choose what came back once you know.':'Step 5: record what came back from the '+NOTICE()+'.','<b>Screening done. Nice work!</b> '+(isScen()?'Your notepad and the group worksheet are below the steps.':'Your notepad is below the steps.')];
+ w.querySelector('.trk-msg').innerHTML=M[p];}
+
+/* medical notepad */
+const NEXT=o=>({notsub1:'Not subject to work requirements. Finish the rest of the eligibility decision; no work requirement action is needed.',notsub2:'Not subject to work requirements. Finish the rest of the eligibility decision; no work requirement action is needed.',notsub5:'The exclusion was verified. Finish the rest of the eligibility decision.',deemed:'Deemed compliant. Finish the rest of the eligibility decision; no verification of activities is needed.',deemed5:'The exception was verified. Finish the rest of the eligibility decision.',meets:'Meets work requirements. Finish the rest of the eligibility decision.',meets5:'Verification received and a requirement was met. Finish the rest of the eligibility decision.',pendX:`Send an ${NOTICE()}${(S.excl.includes('frail')||S.pastWhich.includes('frail'))?' with Form SFN 120':''}. Verification is due ${NDAYS()} days from the date it is sent${isRv()?'':' (30 days plus 5 days for mailing)'}.`,unmet4:S.type==='review'&&win().length>1?'Check another month in the lookback period (use &ldquo;Test another month&rdquo; in Step 4).':'<span class="nd">[ND to confirm the next step.]</span>',noteligible:S.type==='application'?'Deny the application, with appeal rights.':'End coverage, with appeal rights.'}[o.res]||'');
+const nm1=(arr,k)=>arr.find(e=>e[0]===k)[1].split(' (')[0];
+function padRows(o){const r=[];const lb=lookback();const W=win();
+ r.push(['Case',isScen()?plain(tabLabel(TAB)):'Practice case']);
+ r.push(['Action',S.type==='application'?'Application'+(S.appMonth?', applied in '+fmtMonth(S.appMonth):''):S.type==='review'?(S.rvKind==='desk'?'Desk review'+(S.deskMonth?', desk review month '+fmtMonth(S.deskMonth):''):'Review'+(S.reviewMonth&&!S.manual?', review month '+fmtMonth(S.reviewMonth):''))+(S.certLen&&S.rvKind==='regular'?', '+S.certLen+'-month period':''):'Not chosen yet']);
+ if(lb)r.push(['Lookback',lb+(S.type==='review'&&W.length>1?' (any one month, '+fmtMonth(W[0])+' through '+fmtMonth(W[W.length-1])+')':'')]);
+ if(S.tried.filter(t=>t.m!==S.renewMonth).length)r.push(['Also checked',S.tried.filter(t=>t.m!==S.renewMonth).map(t=>fmtMonth(t.m)+': '+t.r).join('; ')]);
+ if(S.s1)r.push(['Step 1',S.s1==='yes'?'On Medicaid Expansion, 19 to 64':'Not on Medicaid Expansion']);
+ if(o.reach[2])r.push(['Step 2',S.excl.length?'Exclusion: '+S.excl.map(k=>nm1(EXCL,k)+(S.src['excl-'+k]?' ('+S.src['excl-'+k]+')':'')).join('; '):(S.exclNone?'No exclusions':'Not answered yet')]);
+ if(o.reach[3])r.push(['Step 3',S.exc.length?'Exception: '+S.exc.map(k=>k==='pastexcl'?'List 1 exclusion in the lookback period ('+S.pastWhich.map(x=>nm1(EXCL,x)).join(', ')+')':nm1(EXC,k).split(',')[0]).join('; '):(S.excNone?'No exceptions':'Not answered yet')]);
+ if(o.reach[4]){const m=wrMet();r.push(['Step 4',m.length?m.join('; '):(S.wrNone?'No requirement met'+(S.src.wrNone==='Pending'?' yet (verification pending)':''):'Not answered yet')+(!m.length&&hoursTotal()?' ('+fmtHrs(hoursTotal())+' hours)':'')]);}
+ if(o.rfv.length){const st=o.rfv[o.rfv.length-1],dt=S.rfvDate[st],v=S.rfv[st];r.push(['Step 5',NOTICE()+(dt?' sent '+fmtDay(dt)+', due '+fmtDay(addDays(dt,NDAYS())):' ('+NDAYS()+' days)')+'; '+(v==='met'?'verification received, met':v==='unmet'?'verification received, not met':v==='none'?'no response':'waiting for verification')]);}
+ return r;}
+const PADICON='<svg viewBox="0 0 30 30" aria-hidden="true" focusable="false"><rect x="1" y="1" width="28" height="28" rx="6" fill="#FFFFFF"/><path d="M12 6h6v6h6v6h-6v6h-6v-6H6v-6h6z" fill="#BF4F33"/></svg>';
+function notepad(o){const[c,t,d0]=RES[o.res];const d=d0.replace('%N%',NOTICE());const dec=DECIDED[o.res];
+ return`<section class="pad" aria-live="polite" aria-label="Screening notepad" id="notepad"><div class="pad-top">${PADICON}<div><div class="pt">Work Requirements Screening</div><div class="ps">ND Medicaid &middot; ${isScen()?'Training scenario':'Practice notepad'}</div></div></div>
+  <div class="pad-body">${padRows(o).map(([k,v])=>`<p class="pl"><span class="pk">${k}</span><span class="pv">${esc(plain(v))}</span></p>`).join('')}<p class="pl"><span class="pk">Decided at</span><span class="pv">${o.res==='pendX'?'Pending at Step 5':'Step '+dec}</span></p><p class="pl"><span class="pk">Next action</span><span class="pv">${NEXT(o)}</span></p></div>
+  <div class="pad-res ${c}"><b>${t}</b>${d}</div>
+  <p class="pad-cheer">${cheer(o)}</p></section>`;}
+
+/* worksheet and print */
+function renderExtra(){const x=document.getElementById('extra');if(!x)return;
+ if(TAB==='all'){x.innerHTML='';return;}
+ const s=scen();const W=wsOf(TAB);const v=k=>esc(W.ws[k]||'');
+ const pb=`<div class="printbar"><label class="f" for="prWhich">What to include<select id="prWhich"><option value="this">${s?(s.walk?'This walkthrough':'This scenario'):'This case'}</option><option value="every">Every tab I worked on</option></select></label><button type="button" class="btn primary" id="printBtn">Print or save as PDF</button><button type="button" class="btn" id="wordBtn">Save as Word</button></div><p class="hint">Print or save includes your answers, notepad, step notes, discussion notes${s?', worksheet answers,':''} and narrative. In the print window, choose &ldquo;Save as PDF&rdquo; to keep a copy. The Word file opens in Word, where you can save it as a .docx.</p>`;
+ if(!s){x.innerHTML=`<section class="ws" aria-labelledby="wsH"><div class="ws-h"><h2 id="wsH">Print or save this case</h2></div><div class="ws-b">${pb}</div></section>`;return;}
+ x.innerHTML=`${s.key?`<details class="akey"><summary>Walkthrough answer key <span class="lbl-hint">Open it after your group works the case, or as the presenter walks through it.</span></summary><div class="akey-b">${s.key}</div></details>`:''}<section class="ws" id="worksheet" aria-labelledby="wsH"><div class="ws-h"><h2 id="wsH">Group worksheet: ${s.walk?"Walkthrough":"Scenario #"+s.n}, ${s.name}</h2></div><div class="ws-b">
+  <p class="hint">Fill these in as a group as you go. There are no wrong notes here: questions and &ldquo;we weren&rsquo;t sure&rdquo; moments make the best discussion. Your answers stay while you switch tabs, until you close the page.</p>
+  <label class="f" for="ws_room">Breakout room or group (optional)<input type="text" id="ws_room" data-ws="room" value="${v('room')}"></label>
+  <h3>Your answers</h3>${(s.wsq||WSQ).map(([k,l])=>`<label class="f" for="ws_${k}">${l}<textarea id="ws_${k}" data-ws="${k}">${v(k)}</textarea></label>`).join('')}
+  <h3>Debrief questions</h3>${DBQ.map(([k,l])=>`<label class="f" for="ws_${k}">${l}<textarea id="ws_${k}" data-ws="${k}">${v(k)}</textarea></label>`).join('')}
+  <label class="f" for="ws_other">Other discussion notes<textarea id="ws_other" data-ws="other">${v('other')}</textarea></label>
+  ${pb}</div></section>`;}
+
+function saveTab(){if(TAB==='all')return;const o=outcome();STORE[TAB]={S,EDITED,text:document.getElementById('notesOut').value,keys:LASTKEYS,lastp:LASTP,res:o.res,ok:okNow()};}
+function loadTab(t){const st=STORE[t];if(st){S=st.S;setEdited(st.EDITED);LASTKEYS=st.keys;LASTP=st.lastp;document.getElementById('notesOut').value=st.text;}else{S=blank();setEdited(false);LASTKEYS=new Set();LASTP=[];}}
+function switchTab(t){if(t===TAB)return;saveTab();const from=TAB;TAB=t;VIEW=t==='all'?'all':'case';if(t!=='all')loadTab(t);else if(from!=='all'){/* keep the last tab's answers in S while viewing all steps */}
+ document.getElementById('copyStatus').textContent='';LASTPOS=-1;render();renderExtra();renderTabs();const tb=document.getElementById('tab_'+t);if(tb)tb.focus();}
+
+function tabSnapshot(t){/* returns everything for the report for tab t */
+ const cur=(t===TAB);const keep=S;if(!cur){S=STORE[t]?STORE[t].S:blank();}
+ const saveTabId=TAB;TAB=t;let r=null;
+ try{const o=outcome();if(S.type||WS[t]){r={t,label:plain(tabLabel(t)),s:scen(t),o,rows:padRows(o),res:o.res?RES[o.res]:null,next:o.res?plain(NEXT(o)):'',dec:o.res?(o.res==='pendX'?'Pending at Step 5':'Step '+DECIDED[o.res]):'',
+  notes:Object.assign({},S.notes),disc:Object.assign({},(WS[t]||{}).disc||{}),ws:Object.assign({},(WS[t]||{}).ws||{}),narr:cur?document.getElementById('notesOut').value:(STORE[t]?STORE[t].text:''),ok:EXPECT[t]?okNow():null};}}
+ finally{TAB=saveTabId;S=keep;}return r;}
+function reportHTML(which){const tabs=which==='every'?['case',...SCEN.map(s=>s.id)].filter(t=>t===TAB||STORE[t]||WS[t]):[TAB==='all'?'case':TAB];
+ const snaps=tabs.map(tabSnapshot).filter(Boolean);
+ const e=x=>esc(plain(x||''));const para=x=>x?e(x).replace(/\n/g,'<br>'):'<span class="empty">(blank)</span>';
+ const today=new Date();const dstr=MONTHS[today.getMonth()]+' '+today.getDate()+', '+today.getFullYear();
+ const STEPN=['Start','Step 1','Step 2','Step 3','Step 4','Step 5'];
+ const body=snaps.map((r,i)=>`<div class="sec"${i?' style="page-break-before:always"':''}><h2>${e(r.label)}</h2>
+  ${r.ws.room?`<p><b>Breakout room or group:</b> ${e(r.ws.room)}</p>`:''}
+  ${r.s?`<h3>Scenario facts</h3>${r.s.facts}<p><i>${SCEN_ASSUME}</i></p>`:''}
+  <h3>Screening notepad</h3><table>${r.rows.map(([k,v])=>`<tr><th>${e(k)}</th><td>${e(v)}</td></tr>`).join('')}${r.res?`<tr><th>Result</th><td><b>${e(r.res[1])}</b></td></tr><tr><th>Decided at</th><td>${e(r.dec)}</td></tr><tr><th>Next action</th><td>${e(r.next)}</td></tr>`:'<tr><th>Result</th><td>Not finished yet</td></tr>'}${r.ok===null||!r.res?'':`<tr><th>Training answer</th><td>${r.ok?'Matches the training answer':'Different from the training answer (a good discussion point)'}</td></tr>`}</table>
+  <h3>Step notes and discussion</h3><table><tr><th>Step</th><th>Notes (added to the narrative)</th>${r.s?'<th>Discussion notes and decisions</th>':''}</tr>${STEPN.map((n,k)=>`<tr><th>${n}</th><td>${para(r.notes[k])}</td>${r.s?`<td>${para(r.disc[k])}</td>`:''}</tr>`).join('')}</table>
+  ${r.s?`<h3>Group answers</h3><table>${(r.s.wsq||WSQ).map(([k,l])=>`<tr><th>${l}</th><td>${para(r.ws[k])}</td></tr>`).join('')}</table><h3>Debrief questions</h3><table>${DBQ.map(([k,l])=>`<tr><th>${l}</th><td>${para(r.ws[k])}</td></tr>`).join('')}</table><h3>Other discussion notes</h3><p>${para(r.ws.other)}</p>`:''}
+  <h3>Narrative</h3><div class="narr">${para(r.narr)}</div></div>`).join('');
+ const css='body{font-family:Arial,Helvetica,sans-serif;font-size:11pt;color:#1F2328;line-height:1.4;margin:24px}h1{font-size:18pt;color:#1E3F67;margin:0 0 4px}h2{font-size:14pt;color:#FFFFFF;background:#1E3F67;padding:6px 10px;margin:18px 0 8px}h3{font-size:12pt;color:#BF4F33;margin:14px 0 6px}table{border-collapse:collapse;width:100%;margin:0 0 6px}th,td{border:1px solid #BBBBBB;padding:5px 8px;text-align:left;vertical-align:top}th{background:#EFEDE8;width:32%}.narr{border:1px solid #BBBBBB;padding:8px 10px;font-family:Consolas,monospace;font-size:10pt}.empty{color:#888888;font-style:italic}p{margin:4px 0}.meta{color:#555A60;font-size:10pt}';
+ return{css,html:`<h1>ND Medicaid Work Requirements: Training Worksheet</h1><p class="meta">Printed ${dstr}. For training discussion only. Don&rsquo;t include names, case numbers, or other identifying information.</p>${body}`,name:which==='every'?'Work_Requirements_Training_All':('Work_Requirements_'+(scen(TAB)?(scen(TAB).walk?'Walkthrough_':'Scenario_'+scen(TAB).n+'_')+scen(TAB).name:'Case'))};}
+function doPrint(which){const r=reportHTML(which);const f=document.createElement('iframe');f.setAttribute('title','Print');f.style.cssText='position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0';document.body.appendChild(f);
+ const d=f.contentWindow.document;d.open();d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+r.name.replace(/_/g,' ')+'</title><style>'+r.css+'</style></head><body>'+r.html+'</body></html>');d.close();
+ setTimeout(()=>{try{f.contentWindow.focus();f.contentWindow.print();}catch(err){}setTimeout(()=>f.remove(),60000);},250);}
+function doWord(which){const r=reportHTML(which);const doc='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>'+r.name.replace(/_/g,' ')+'</title><style>'+r.css+'</style></head><body>'+r.html+'</body></html>';
+ const blob=new Blob(['﻿',doc],{type:'application/msword'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=r.name+'.doc';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);}
+
+function afterRender(o){updateTrack(o);renderCard();renderTabs();}
+document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('#ndwr'))return;const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.tab){switchTab(b.dataset.tab);}
+ else if(b.dataset.nudge){wsOf(TAB).nudge++;render();}
+ else if(b.dataset.go){const i=+b.dataset.go;const el=i===6?document.getElementById('notepad'):i===5?document.querySelector('#steps [id^="h5-"]'):document.getElementById('h'+i);if(el&&window.NDWR_SCROLLTO)window.NDWR_SCROLLTO(el.closest('.step')||el);}
+ else if(b.dataset.gows){const el=document.getElementById('worksheet');if(el&&window.NDWR_SCROLLTO)window.NDWR_SCROLLTO(el);}
+ else if(b.id==='printBtn'){doPrint(document.getElementById('prWhich').value);}
+ else if(b.id==='wordBtn'){doWord(document.getElementById('prWhich').value);}
+});
+document.addEventListener('keydown',e=>{const t=e.target;if(!t.closest||!t.closest('#tabs')||!t.dataset.tab)return;if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'&&e.key!=='Home'&&e.key!=='End')return;e.preventDefault();
+ const all=[...document.querySelectorAll('#tabs [data-tab]')];let i=all.indexOf(t);i=e.key==='Home'?0:e.key==='End'?all.length-1:(i+(e.key==='ArrowRight'?1:-1)+all.length)%all.length;switchTab(all[i].dataset.tab);});
+document.addEventListener('input',e=>{const t=e.target;if(!t.closest||!t.closest('#ndwr'))return;
+ if(t.dataset.ws){wsOf(TAB).ws[t.dataset.ws]=t.value;}
+ else if(t.dataset.disc){wsOf(TAB).disc[t.dataset.disc]=t.value;}});
+
+/* ===== Scenario answer checks, progress, and certificate of completion ===== */
+const EXPECT={
+ t0:o=>S.type==='review'&&['meets','meets5'].includes(o.res),
+ s1:o=>S.type==='application'&&['deemed','deemed5'].includes(o.res),
+ s2:o=>S.type==='application'&&o.res==='pendX'&&o.pendFrom===4,
+ s3:o=>S.type==='review'&&o.res==='noteligible',
+ s4:o=>S.type==='application'&&['meets','meets5'].includes(o.res)&&hrsMet(),
+ s5:o=>S.type==='application'&&o.res==='pendX'&&o.pendFrom===2&&S.excl.includes('frail'),
+ s6:o=>S.type==='application'&&o.res==='noteligible'&&S.seasonal,
+ s7:o=>S.type==='review'&&['meets','meets5'].includes(o.res)&&incMet(),
+ s8:o=>S.type==='review'&&o.res==='pendX'&&o.pendFrom===4&&S.school,
+ s9:o=>S.type==='review'&&['meets','meets5'].includes(o.res)&&hrsMet()};
+const PRACTICE=['s1','s2','s3','s4','s5','s6','s7','s8','s9'];
+let CERT_EARNED=false,CERT_OPEN=false,CERTNAME='';
+function okNow(){const f=EXPECT[TAB];if(!f)return false;try{return!!f(outcome());}catch(e){return false;}}
+function okTab(t){if(t===TAB)return okNow();return!!(STORE[t]&&STORE[t].ok);}
+const okCount=()=>PRACTICE.filter(okTab).length;
+const CERTDATE=()=>{const d=new Date();return MONTHS[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();};
+
+const BAGSVG=`<g>
+ <ellipse cx="160" cy="236" rx="150" ry="10" fill="#000000" opacity=".12"/>
+ <path d="M112 74 Q160 8 208 74" fill="none" stroke="#4A2614" stroke-width="11" stroke-linecap="round"/>
+ <path d="M112 74 Q160 8 208 74" fill="none" stroke="#7A4626" stroke-width="4" stroke-linecap="round"/>
+ <ellipse cx="160" cy="92" rx="128" ry="17" fill="#2A1409"/>
+ <g transform="rotate(-18 92 60)"><rect x="86" y="14" width="10" height="82" rx="5" fill="#EAF2F6" stroke="#8FA3AE" stroke-width="1.5"/><rect x="89" y="30" width="4" height="58" fill="#C0392B"/><circle cx="91" cy="92" r="7" fill="#C0392B" stroke="#8FA3AE" stroke-width="1.5"/><path d="M89 40h4M89 50h4M89 60h4M89 70h4" stroke="#55606A" stroke-width="1"/></g>
+ <rect x="122" y="40" width="34" height="54" rx="5" fill="#B5651D" stroke="#7A3F0E" stroke-width="2"/><rect x="128" y="30" width="22" height="12" rx="2" fill="#2F3A45"/><rect x="126" y="56" width="26" height="20" rx="2" fill="#FFFDF6"/><path d="M135 60h8v4h4v8h-4v4h-8v-4h-4v-8h4z" transform="translate(0 -2) scale(1)" fill="#C0392B" opacity=".9"/>
+ <g transform="rotate(10 178 60)"><rect x="166" y="26" width="9" height="70" rx="4.5" fill="#E8C99A" stroke="#B08A5E" stroke-width="1.2"/><rect x="178" y="32" width="9" height="64" rx="4.5" fill="#EBD1A8" stroke="#B08A5E" stroke-width="1.2"/></g>
+ <g transform="rotate(16 222 60)"><rect x="219" y="22" width="6" height="74" rx="3" fill="#9AA3AD" stroke="#5F6872" stroke-width="1.2"/><path d="M206 22 L240 14 L238 28 Z" fill="#C0392B" stroke="#8E2A1F" stroke-width="1.5" stroke-linejoin="round"/></g>
+ <path d="M30 94 Q160 70 290 94 L306 220 Q306 232 294 232 L26 232 Q14 232 14 220 Z" fill="#6B3A1F" stroke="#3E2010" stroke-width="3"/>
+ <path d="M40 106 Q160 84 280 106 L292 214 Q292 220 286 220 L34 220 Q28 220 28 214 Z" fill="none" stroke="#B07A4F" stroke-width="2" stroke-dasharray="7 5"/>
+ <path d="M26 92 Q160 66 294 92 L294 102 Q160 78 26 102 Z" fill="#C9A24A" stroke="#8A6A22" stroke-width="2"/>
+ <rect x="146" y="80" width="28" height="22" rx="4" fill="#D9B45A" stroke="#8A6A22" stroke-width="2"/><circle cx="160" cy="91" r="4" fill="#8A6A22"/>
+ <rect x="92" y="140" width="136" height="32" rx="5" fill="#C9A24A" stroke="#8A6A22" stroke-width="2"/><text x="160" y="161" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#4A3510" letter-spacing="1" textLength="116" lengthAdjust="spacingAndGlyphs">HOUSE CALL</text>
+ <circle cx="34" cy="230" r="5" fill="#C9A24A"/><circle cx="286" cy="230" r="5" fill="#C9A24A"/>
+ <path d="M54 108 C 24 176, 70 212, 130 205 C 184 199, 216 216, 246 206" fill="none" stroke="#2B2F33" stroke-width="6" stroke-linecap="round"/>
+ <path d="M54 108 C 48 92, 40 86, 34 72 M54 108 C 62 92, 72 86, 76 70" fill="none" stroke="#A9B0B8" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="34" cy="70" r="4" fill="#2B2F33"/><circle cx="76" cy="68" r="4" fill="#2B2F33"/>
+ <circle cx="252" cy="206" r="15" fill="#D3D8DE" stroke="#6E767F" stroke-width="3"/><circle cx="252" cy="206" r="8" fill="#F4F6F8" stroke="#9AA2AB" stroke-width="2"/>
+</g>`;
+function certSVG(name){const nm=(name||'').trim()||'Your Name';const fs=Math.max(28,Math.min(54,Math.round(1500/Math.max(8,nm.length))));
+ const F="Georgia,'Times New Roman',serif";const S2="'Open Sans','Segoe UI',Arial,sans-serif";
+ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 850" width="1100" height="850" role="img" aria-label="Certificate of Completion for ${esc(nm)}">
+ <rect width="1100" height="850" fill="#FFFDF6"/>
+ <rect x="22" y="22" width="1056" height="806" fill="none" stroke="#1E3F67" stroke-width="10"/>
+ <rect x="42" y="42" width="1016" height="766" fill="none" stroke="#B08A3E" stroke-width="2"/>
+ <rect x="50" y="50" width="1000" height="750" fill="none" stroke="#B08A3E" stroke-width="1" stroke-dasharray="2 6"/>
+ ${[[42,42],[1058,42],[42,808],[1058,808]].map(([x,y])=>`<g transform="translate(${x} ${y})"><circle r="16" fill="#1E3F67"/><path d="M-5 -11h10v6h6v10h-6v6h-10v-6h-6v-10h6z" fill="#FFFDF6"/></g>`).join('')}
+ <text x="550" y="112" text-anchor="middle" font-family="${S2}" font-size="17" font-weight="700" letter-spacing="5" fill="#1E3F67">ND MEDICAID WORK REQUIREMENTS &#183; CASEWORKER TRAINING</text>
+ <text x="550" y="186" text-anchor="middle" font-family="${F}" font-size="62" fill="#1E3F67">Certificate of Completion</text>
+ <path d="M370 210 H730" stroke="#B08A3E" stroke-width="2"/><circle cx="550" cy="210" r="5" fill="#BF4F33"/>
+ <text x="550" y="256" text-anchor="middle" font-family="${F}" font-size="22" font-style="italic" fill="#555A60">This certifies that</text>
+ <text x="550" y="${300+Math.round(fs/3)}" text-anchor="middle" font-family="${F}" font-size="${fs}" font-style="italic" fill="#1F2328">${esc(nm)}</text>
+ <path d="M260 338 H840" stroke="#1F2328" stroke-width="1.2"/>
+ <text text-anchor="middle" font-family="${F}" font-size="21" fill="#1F2328"><tspan x="550" y="382">has successfully completed all nine practice scenarios in the</tspan><tspan x="550" y="410">ND Medicaid Work Requirements Caseworker Reference Guide, working each case</tspan><tspan x="550" y="438">from the lookback period to the final decision.</tspan></text>
+ <text x="550" y="488" text-anchor="middle" font-family="${F}" font-size="26" font-weight="700" fill="#BF4F33">Bag packed. Tools ready. House call approved.</text>
+ <g transform="translate(96 520) scale(.95)">${BAGSVG}</g>
+ <g transform="translate(870 640)"><polygon points="${Array.from({length:48},(_,i)=>{const a=i*Math.PI/24,r=i%2?92:100;return(r*Math.sin(a)).toFixed(1)+','+(-r*Math.cos(a)).toFixed(1);}).join(' ')}" fill="#C9A24A" stroke="#8A6A22" stroke-width="2"/><circle r="80" fill="#1E3F67"/><circle r="72" fill="none" stroke="#C9A24A" stroke-width="2"/>
+  <text y="-30" text-anchor="middle" font-family="${S2}" font-size="13" font-weight="700" letter-spacing="3" fill="#FFFDF6">SCENARIOS</text>
+  <text y="16" text-anchor="middle" font-family="${F}" font-size="44" font-weight="700" fill="#FFFDF6">9 of 9</text>
+  <text y="44" text-anchor="middle" font-family="${S2}" font-size="13" font-weight="700" letter-spacing="3" fill="#FFFDF6">COMPLETE</text></g>
+ <text x="550" y="690" text-anchor="middle" font-family="${F}" font-size="20" fill="#1F2328">Completed ${esc(CERTDATE())}</text>
+ <path d="M430 702 H670" stroke="#B08A3E" stroke-width="1.2"/>
+ <text x="550" y="730" text-anchor="middle" font-family="${S2}" font-size="15" fill="#555A60">EA/ME Learning &amp; Development Team</text>
+ <text x="550" y="752" text-anchor="middle" font-family="${S2}" font-size="13" fill="#555A60">ND Health and Human Services &#183; Economic Assistance</text>
+</svg>`;}
+const BAGMINI=`<svg viewBox="0 0 320 245" width="40" height="31" aria-hidden="true" focusable="false">${BAGSVG}</svg>`;
+function certBar(){const n=okCount();const done=n===PRACTICE.length;if(done)CERT_EARNED=true;
+ const dots=PRACTICE.map(t=>`<span class="cdot${okTab(t)?' on':''}" title="${plain(tabLabel(t))}${okTab(t)?': matches the training answer':''}"></span>`).join('');
+ return`<div class="certbar${CERT_EARNED?' earned':''}">${BAGMINI}<div class="cb-t"><b>${CERT_EARNED?'Your certificate is ready!':'Practice scenarios: '+n+' of 9 complete'}</b><span class="cb-s">${CERT_EARNED?'You worked all nine scenarios to the training answer. Add your name and download or print it.':'Each scenario that matches the training answer packs another tool in the bag. Finish all 9 to earn your certificate of completion.'}</span></div><div class="cdots" aria-hidden="true">${dots}</div>${CERT_EARNED?`<button type="button" class="btn primary" data-cert="toggle" aria-expanded="${CERT_OPEN}">${CERT_OPEN?'Hide certificate':'View my certificate'}</button>`:''}</div>${resumeHTML()}
+ ${CERT_EARNED&&CERT_OPEN?`<section class="certpanel" aria-labelledby="certH"><h2 id="certH">Certificate of completion</h2><p class="hint">Congratulations! Type your name the way you want it on the certificate. Your name is used only here and isn&rsquo;t saved or sent.</p>
+ <div class="row" style="align-items:flex-end"><label class="f" for="certName" style="max-width:360px;flex:1">Your name<input type="text" id="certName" data-certname="1" maxlength="60" value="${esc(CERTNAME)}" autocomplete="name"></label><button type="button" class="btn primary" data-cert="png">Download certificate (image)</button><button type="button" class="btn" data-cert="print">Print or save as PDF</button></div>
+ <div class="certprev" id="certPrev">${certSVG(CERTNAME)}</div></section>`:''}`;}
+function renderCert(){const el=document.getElementById('certArea');if(!el)return;const a=document.activeElement&&document.activeElement.id;const f=a==='certName'||a==='resumeIn'?a:'';el.innerHTML=certBar();if(f){const i=document.getElementById(f);if(i){i.focus();try{i.setSelectionRange(i.value.length,i.value.length);}catch(e){}}}}
+function certFile(){return'Certificate_of_Completion'+(CERTNAME.trim()?'_'+CERTNAME.trim().replace(/[^A-Za-z0-9]+/g,'_'):'')}
+function certPNG(){const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=2200;c.height=1700;const x=c.getContext('2d');x.drawImage(img,0,0,2200,1700);
+  const go=b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=certFile()+'.png';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);};
+  if(c.toBlob)c.toBlob(b=>{if(b)go(b);},'image/png');};
+ img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(certSVG(CERTNAME));}
+function certPrint(){const f=document.createElement('iframe');f.setAttribute('title','Print certificate');f.style.cssText='position:fixed;right:0;bottom:0;width:1px;height:1px;border:0;opacity:0';document.body.appendChild(f);
+ const d=f.contentWindow.document;d.open();d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+certFile().replace(/_/g,' ')+'</title><style>@page{size:landscape;margin:.35in}html,body{margin:0;padding:0}svg{display:block;width:100%;height:auto;max-height:100vh}</style></head><body>'+certSVG(CERTNAME)+'</body></html>');d.close();
+ setTimeout(()=>{try{f.contentWindow.focus();f.contentWindow.print();}catch(err){}setTimeout(()=>f.remove(),60000);},250);}
+document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('#ndwr'))return;const b=e.target.closest('[data-cert]');if(!b)return;const v=b.dataset.cert;
+ if(v==='toggle'||v==='open'){CERT_OPEN=v==='open'?true:!CERT_OPEN;renderCert();if(CERT_OPEN){const el=document.getElementById('certArea');if(el&&window.NDWR_SCROLLTO)window.NDWR_SCROLLTO(el);}}
+ else if(v==='png')certPNG();else if(v==='print')certPrint();});
+document.addEventListener('input',e=>{const t=e.target;if(!t.closest||!t.closest('#ndwr')||!t.dataset.certname)return;CERTNAME=t.value;const p=document.getElementById('certPrev');if(p)p.innerHTML=certSVG(CERTNAME);});
+
+/* ===== Resume code: the learner keeps their own progress as a code; the page saves nothing ===== */
+let RESUME_MODE='',RESUME_CODE='',RESUME_IN='',RESUME_MSG='',RESUME_OK=false;
+const fnv=s=>{let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return h.toString(36).padStart(7,'0').slice(-6).toUpperCase();};
+const b64u=bytes=>{let s='';for(let i=0;i<bytes.length;i+=0x8000)s+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
+const unb64u=str=>{const s=atob(str.replace(/-/g,'+').replace(/_/g,'/'));const b=new Uint8Array(s.length);for(let i=0;i<s.length;i++)b[i]=s.charCodeAt(i);return b;};
+async function pipe(bytes,stream){const r=new Blob([bytes]).stream().pipeThrough(stream);return new Uint8Array(await new Response(r).arrayBuffer());}
+function snapshotAll(){if(TAB!=='all')saveTab();const st={};
+ Object.keys(STORE).filter(t=>!!scen(t)).forEach(t=>{const x=STORE[t];if(!x||!x.S||!x.S.type)return;st[t]={S:x.S,E:x.EDITED?1:0,x:x.EDITED?x.text:'',k:x.EDITED?[...x.keys]:[]};});
+ const ws={};Object.keys(WS).filter(t=>!!scen(t)).forEach(t=>{const w=WS[t];if(w&&(Object.values(w.ws||{}).some(Boolean)||Object.values(w.disc||{}).some(Boolean)||w.nudge))ws[t]=w;});
+ return{v:1,t:scen(TAB)?TAB:'',st,ws,c:CERT_EARNED?1:0};}
+async function makeCode(){const json=JSON.stringify(snapshotAll());const raw=new TextEncoder().encode(json);let kind='J',bytes=raw;
+ try{if(window.CompressionStream){bytes=await pipe(raw,new CompressionStream('deflate-raw'));kind='Z';}}catch(e){bytes=raw;kind='J';}
+ const body=kind+b64u(bytes);return'MWR1-'+body+'-'+fnv(body);}
+async function readCode(code){code=String(code||'').replace(/\s+/g,'');const m=code.match(/^MWR1-([JZ][A-Za-z0-9_-]+)-([0-9A-Z]{6})$/);if(!m)throw new Error('format');
+ if(fnv(m[1])!==m[2])throw new Error('check');let bytes=unb64u(m[1].slice(1));
+ if(m[1][0]==='Z'){if(!window.DecompressionStream)throw new Error('browser');bytes=await pipe(bytes,new DecompressionStream('deflate-raw'));}
+ const d=JSON.parse(new TextDecoder().decode(bytes));if(!d||d.v!==1||typeof d.st!=='object')throw new Error('format');return d;}
+function applySnapshot(d){const ok=t=>!!scen(t); /* scenarios only: the Work through a case tab is never saved in or replaced by a code */
+ if(TAB!=='all')saveTab();
+ Object.keys(STORE).filter(ok).forEach(k=>delete STORE[k]);Object.keys(WS).filter(ok).forEach(k=>delete WS[k]);
+ Object.keys(d.st).filter(ok).forEach(t=>{const x=d.st[t];const S0=Object.assign(blank(),x.S||{});STORE[t]={S:S0,EDITED:!!x.E,text:x.x||'',keys:new Set(x.k||[]),lastp:[],res:null,ok:false};});
+ Object.keys(d.ws||{}).filter(ok).forEach(t=>{const w=d.ws[t]||{};WS[t]={ws:w.ws||{},disc:w.disc||{},nudge:+w.nudge||0};});
+ /* recompute each tab's result and answer check from the restored answers */
+ const keepTab=TAB,keepS=S;Object.keys(STORE).filter(ok).forEach(t=>{TAB=t;S=STORE[t].S;const o=outcome();STORE[t].res=o.res;STORE[t].ok=okNow();});TAB=keepTab;S=keepS;
+ if(d.c)CERT_EARNED=true;
+ const t=ok(d.t)?d.t:(PRACTICE.find(x=>!(STORE[x]&&STORE[x].ok))||'t0');
+ /* load the saved tab; tabs never worked open blank */
+ TAB=t;VIEW='case';const st=STORE[t];if(st){S=st.S;setEdited(st.EDITED);LASTKEYS=st.keys;LASTP=[];if(!st.EDITED){document.getElementById('notesOut').value='';}else document.getElementById('notesOut').value=st.text;}else{S=blank();setEdited(false);LASTKEYS=new Set();LASTP=[];}
+ LASTPOS=-1;render();renderExtra();renderTabs();}
+function resumeHTML(){const btns=`<div class="row resume-btns"><span class="resume-lbl">Taking a break?</span><button type="button" class="btn" data-resume="get" aria-expanded="${RESUME_MODE==='get'}">Get my resume code</button><button type="button" class="btn" data-resume="enter" aria-expanded="${RESUME_MODE==='enter'}">Enter a resume code</button></div>`;
+ let panel='';
+ if(RESUME_MODE==='get')panel=`<div class="resume-p"><p class="hint">This code holds your work on the group walkthrough and the 9 practice scenarios: answers, notes, worksheet answers, and progress. It never includes the Work through a case tab or your name. Copy it or download it, and keep it somewhere safe, like an email to yourself. Next time, choose <b>Enter a resume code</b> and paste it in to pick up right where you left off. Get a new code each time you stop, so it includes your latest work.</p>
+  <label class="f" for="resumeOut">Your resume code<textarea id="resumeOut" readonly="readonly" rows="3">${esc(RESUME_CODE||'Making your code…')}</textarea></label>
+  <div class="row"><button type="button" class="btn primary" data-resume="copy">Copy code</button><button type="button" class="btn" data-resume="download">Download code (.txt)</button><span class="status" id="resumeStatus">${RESUME_MSG}</span></div></div>`;
+ else if(RESUME_MODE==='enter')panel=`<div class="resume-p"><p class="hint">Paste the whole code, starting with MWR1. Resuming replaces the walkthrough and scenario work on the page now with the work saved in the code. The Work through a case tab isn&rsquo;t changed.</p>
+  <label class="f" for="resumeIn">Resume code<textarea id="resumeIn" data-resumein="1" rows="3" spellcheck="false">${esc(RESUME_IN)}</textarea></label>
+  <div class="row"><button type="button" class="btn primary" data-resume="apply">Pick up where I left off</button><span class="status${RESUME_OK?'':' soft'}" id="resumeStatus">${RESUME_MSG}</span></div></div>`;
+ else if(RESUME_MSG)panel=`<p class="status">${RESUME_MSG}</p>`;
+ return`<div class="resume">${btns}${panel}</div>`;}
+document.addEventListener('click',async e=>{if(!e.target.closest||!e.target.closest('#ndwr'))return;const b=e.target.closest('[data-resume]');if(!b)return;const v=b.dataset.resume;
+ if(v==='get'){RESUME_MODE=RESUME_MODE==='get'?'':'get';RESUME_MSG='';RESUME_CODE='';renderCert();if(RESUME_MODE==='get'){try{RESUME_CODE=await makeCode();}catch(err){RESUME_CODE='';RESUME_MSG='Sorry, a code couldn’t be made in this browser.';}renderCert();}}
+ else if(v==='enter'){RESUME_MODE=RESUME_MODE==='enter'?'':'enter';RESUME_MSG='';RESUME_OK=false;renderCert();const i=document.getElementById('resumeIn');if(i)i.focus();}
+ else if(v==='copy'){const ta=document.getElementById('resumeOut');const done=()=>{RESUME_MSG='Copied. Paste it somewhere safe.';const s=document.getElementById('resumeStatus');if(s)s.textContent=RESUME_MSG;};
+  try{navigator.clipboard.writeText(RESUME_CODE).then(done,()=>{ta.focus();ta.select();RESUME_MSG='Code selected. Press Ctrl+C (or Cmd+C) to copy.';const s=document.getElementById('resumeStatus');if(s)s.textContent=RESUME_MSG;});}catch(err){ta.focus();ta.select();}}
+ else if(v==='download'){const d=new Date();const name='Work_Requirements_Resume_Code_'+d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+'.txt';
+  const txt='ND Medicaid Work Requirements Caseworker Reference Guide\r\nResume code ('+CERTDATE()+'). Scenarios complete: '+okCount()+' of 9.\r\nTo pick up where you left off, open the guide, choose "Enter a resume code", and paste the whole code below.\r\n\r\n'+RESUME_CODE+'\r\n';
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);}
+ else if(v==='apply'){const txt=(document.getElementById('resumeIn')||{}).value||RESUME_IN;
+  try{const d=await readCode(txt);applySnapshot(d);RESUME_MODE='';RESUME_IN='';RESUME_OK=true;RESUME_MSG='Welcome back! Your work is restored. Scenarios complete: '+okCount()+' of 9.';renderCert();}
+  catch(err){RESUME_OK=false;RESUME_MSG=err.message==='browser'?'This browser can’t open the code. Try Microsoft Edge or Google Chrome.':'That code didn’t work yet. Make sure you copied the whole code, from MWR1 to the last character, and try again.';renderCert();}}});
+document.addEventListener('input',e=>{const t=e.target;if(!t.closest||!t.closest('#ndwr'))return;if(t.dataset.resumein)RESUME_IN=t.value;});
+
+function cheer(o){
+ if(EXPECT[TAB]){
+  if(okNow()){const n=okCount();return`<b>Nice work! Your result matches the training answer.</b> ${TAB==='t0'?'':(n===9?`That&rsquo;s all 9 scenarios. <button type="button" class="linkbtn" data-cert="open">Your certificate is ready!</button> `:`That&rsquo;s ${n} of 9 scenarios complete. `)}Fill in the <button type="button" class="linkbtn" data-gows="1">group worksheet</button> below, then compare notes with your group.`;}
+  return(o.res==='pendX'?'Verification is pending here. If the scenario says what came back, choose it in Step 5. ':'')+`Your result is a little different from the training answer, and that makes it a great one to talk through. Try a nudge in the scenario box, open the policy details for each step, or change any answer above. The checkmark on the tab appears once it matches.`;}
+ return o.res==='pendX'?'You&rsquo;re in good shape. When you know what came back, choose it in Step 5 and the notepad updates.':'Nice work. Copy the narrative into the system narrative when you&rsquo;re ready.';}
+
+render();renderExtra();
+/*]]>*/
 </script>
 </body></html>
